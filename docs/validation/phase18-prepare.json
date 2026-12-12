@@ -74,6 +74,6 @@
   "128": 4687,
   "256": 1180
  },
- "stack_format": "zarr",
- "stack": "layers01_63.zarr (outside Git)"
+ "stack_format": "npy",
+ "stack": "layers01_63.npy (outside Git)"
 }

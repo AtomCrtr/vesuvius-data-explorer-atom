@@ -1,0 +1,108 @@
+{
+ "protocol_sha256": "1c115794a0eecaf496b4c2b5107c43a98e54bcfad5d66f4f87771deea1aebe26",
+ "statement": "score maps hashed before any label or infrared download",
+ "run": {
+  "weights_sha256": "36dd0de84b7b7aa6590184192c7415466cd8a1ba7c1e59f42c6373846373c3e0",
+  "torch": "2.8.0+cu126",
+  "cuda": "12.6",
+  "gpu": "NVIDIA GeForce RTX 4080 Laptop GPU",
+  "inference": "eval_fp32_no_tf32_deterministic_cudnn",
+  "maps": {
+   "Z_out_s128": {
+    "tiles": 4687,
+    "seconds": 1371.0,
+    "repeat_max_abs_diff": 0.0
+   },
+   "Z_in_s128": {
+    "tiles": 4687,
+    "seconds": 1377.1,
+    "repeat_max_abs_diff": 0.0
+   },
+   "Z_out_s256": {
+    "tiles": 1180,
+    "seconds": 343.5,
+    "repeat_max_abs_diff": 0.0
+   },
+   "Z_in_s256": {
+    "tiles": 1180,
+    "seconds": 343.4,
+    "repeat_max_abs_diff": 0.0
+   },
+   "Z_out_s128_w0162": {
+    "tiles": 4687,
+    "seconds": 1357.1,
+    "repeat_max_abs_diff": 0.0
+   },
+   "Z_in_s128_w0162": {
+    "tiles": 4687,
+    "seconds": 1353.4,
+    "repeat_max_abs_diff": 0.0
+   }
+  }
+ },
+ "maps": {
+  "Z_out_s128": {
+   "sha256": "a41bbc8eca745e0dab420c5b211e1223950ead605add6b706986af60556c355b",
+   "finite_share_in_mask": 1.0,
+   "mean": 0.20369644463062286,
+   "p99": 0.9275543689727783,
+   "share_above_0.5": 0.08765278969663495
+  },
+  "Z_in_s128": {
+   "sha256": "d5fcbdd9d76c37994527d58b13d8eb2ea20acba53932008f75d6c137f7c3304f",
+   "finite_share_in_mask": 1.0,
+   "mean": 0.2075652778148651,
+   "p99": 0.9041072130203247,
+   "share_above_0.5": 0.0719156467814893
+  },
+  "Z_out_s256": {
+   "sha256": "463e4bd8b1cab2a2dabf8d28a62118519fcfcd34428e3c8009dc0b973da003f7",
+   "finite_share_in_mask": 1.0,
+   "mean": 0.20978474617004395,
+   "p99": 0.9295652508735657,
+   "share_above_0.5": 0.08904611360178143
+  },
+  "Z_in_s256": {
+   "sha256": "52d1c35ae9ebc059f5dd0cde754b58297e94007862890086a7b708bc6d2e06bf",
+   "finite_share_in_mask": 1.0,
+   "mean": 0.21430182456970215,
+   "p99": 0.9088084101676941,
+   "share_above_0.5": 0.07658993264120233
+  },
+  "Z_out_s128_w0162": {
+   "sha256": "067f1676a8a909941d6412a8f76bddf08b12ef598054f5213d73cc183720b96d",
+   "finite_share_in_mask": 1.0,
+   "mean": 0.20595301687717438,
+   "p99": 0.9295855760574341,
+   "share_above_0.5": 0.0904218874571059
+  },
+  "Z_in_s128_w0162": {
+   "sha256": "7054b0d901231db6952f1620c0b5cc30deff94bea308c026b2b0cc1e1ff9ca52",
+   "finite_share_in_mask": 1.0,
+   "mean": 0.2084418684244156,
+   "p99": 0.904371440410614,
+   "share_above_0.5": 0.07192219311189231
+  },
+  "B1": {
+   "sha256": "434d8fee8f6d5b260c1ae6dae69f3816a99465737e76bd6cf49f631c29db5bcf",
+   "finite_share_in_mask": 1.0,
+   "mean": 0.6910698413848877,
+   "p99": 0.8784313797950745,
+   "share_above_0.5": 0.9111465985965992
+  },
+  "B2": {
+   "sha256": "7b347ddcec5c0e872490d027575c4dd4ef25e0f05db31ff36864df9e1cac0b09",
+   "finite_share_in_mask": 1.0,
+   "mean": 0.025929078459739685,
+   "p99": 0.09964033961296082,
+   "share_above_0.5": 0.0
+  },
+  "weight_s128": {
+   "sha256": "e22eb2c7597420f9181ddf51eaa89ddc349542a11e38d8192cbf0303f9a23a71",
+   "finite_share_in_mask": 1.0,
+   "mean": 1.0077770948410034,
+   "p99": 1.012161374092102,
+   "share_above_0.5": 0.9999875693276618
+  }
+ }
+}
