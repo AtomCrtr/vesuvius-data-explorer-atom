@@ -1,5 +1,9 @@
 # Passation à Claude Opus
 
+## Phase 19 · Nouvelles zones sur six fragments
+
+Le 12 décembre 2026, 26 régions sur 33 sont évaluables. Z_out gagne 0,175 en moyenne au pas 128, avec une exception cohérente sur Frag3. Les fragments étaient connus. L’indépendance vis-à-vis de l’entraînement reste à démontrer. [Rapport](PHASE19_GENERALISATION.md) · [Brouillon non envoyé](PHASE19_COMMUNITY.md)
+
 ## Phase 18 · Les deux ordres sur PHerc0343P, supports N et E (mesures terminées)
 
 Commit 1 fait : protocole figé, script et tests, avant tout téléchargement de phase 18. [Protocole](validation/phase18-protocol.json) · [Script](validation/phase18_eval.py) · [Prompt et reprise](tasks/T12-reproduction-343p-nos-negatifs.md) · [Audit de la mesure d'EconLearn](AUDIT_ECONLEARN_2026-11-25.md)
