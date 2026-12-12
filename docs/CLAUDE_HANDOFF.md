@@ -1,6 +1,6 @@
 # Passation à Claude Opus
 
-## Phase 18 · Les deux ordres sur PHerc0343P, supports N et E (en cours)
+## Phase 18 · Les deux ordres sur PHerc0343P, supports N et E (mesures terminées)
 
 Commit 1 fait : protocole figé, script et tests, avant tout téléchargement de phase 18. [Protocole](validation/phase18-protocol.json) · [Script](validation/phase18_eval.py) · [Prompt et reprise](tasks/T12-reproduction-343p-nos-negatifs.md) · [Audit de la mesure d'EconLearn](AUDIT_ECONLEARN_2026-11-25.md)
 
@@ -8,11 +8,11 @@ Commit 1 fait : protocole figé, script et tests, avant tout téléchargement de
 - **Supports.** N : négatifs au-delà de 301 µm (136 px de 2,215 µm). E : support d'EconLearn, choisi parmi 216 interprétations sur ses cinq effectifs publiés, avant toute ROC-AUC.
 - **Indépendance.** PHerc0343P n'est pas nommé dans `TRAIN_FRAGMENT_IDS`. Plusieurs identifiants sont opaques : indépendance probable, pas attestée.
 - **Préparation réalisée le 27 novembre.** 63 couches et le masque hachés, 4 687 tuiles au pas de 128 et 1 180 au pas de 256. La pile sans perte occupe 2,87 Go en Zarr pour 7,49 Go d'octets décodés. Les PNG restent dans le cache local. [Manifeste](validation/phase18-prepare.json)
-- **Vérifications sur PHerc0343P.** Les 27 empreintes communes à la phase 17 concordent. Sur la tuile d'origine `(v=5888, u=4352)`, les 62 plans lus en Zarr sont identiques aux PNG. Avec le checkpoint A vérifié, les deux ordres donnent des cartes finies sur processeur. Les témoins B1 et B2 ont été calculés sur le canevas entier. L'IR et les étiquettes attendent le gel des cartes CUDA.
+- **Vérifications sur PHerc0343P.** Les 27 empreintes communes à la phase 17 concordent. Sur la tuile d'origine `(v=5888, u=4352)`, les 62 plans lus en Zarr sont identiques aux PNG. Avec le checkpoint A vérifié, les deux ordres donnent des cartes finies sur processeur. Les témoins B1 et B2 ont été calculés sur le canevas entier. Les cartes ont été figées avant ouverture des annotations et de l’infrarouge.
 - **Pilote CPU croisé.** Sur 65 536 pixels communs, la corrélation de Spearman entre les deux ordres vaut 0,021 au pas 256 et −0,007 au pas 128. Le recouvrement parmi les 1 % des scores les plus élevés est de 0 et 15 pixels sur 656. Les quatre cartes du pilote ont demandé 18 inférences sur une seule région. [Résultats et reproduction](PHASE18_CPU_PILOT.md)
 - **Réplication CPU.** Deux cœurs disjoints supplémentaires montrent des corrélations entre ordres de −0,68 à −0,41 aux deux pas et des top 1 % sans pixel commun. Un décalage de 128 px de la grille à pas identique conserve de 0 à 2 pixels sur 656 selon l’ordre et la région. [Contrôles de tuilage](PHASE18_CPU_PILOT.md#réplication-et-contrôles-du-tuilage)
 - **Note mathématique et audit CPU.** Sur le cœur central, la fusion uniforme à pas 128 coïncide exactement avec la moyenne de quatre grilles au pas 256. Les six perturbations testées dépassent la marge suffisante pour garantir le top 1 %. La note relie ces mesures aux travaux sur l’équivariance, la calibration et la dépendance spatiale. [Note et mesures](PHASE18_MATHEMATIQUES_ML.md)
-- **Suite.** Inférence des six cartes sur CUDA, puis `--hash` avant l'ouverture de l'IR et des étiquettes. Suite hors réseau avec l’audit : 336 réussis, 13 ignorés, 8 désélectionnés.
+- **12 décembre 2026.** Sur N, ROC-AUC de 0,9250 en ordre décroissant contre 0,6229 en ordre croissant au pas 128. Sur E, 0,9306 contre 0,6208. E reste approximatif (écart maximal de 4,48 %). [Rapport](PHASE18_REPRODUCTION_343P.md) · [Brouillon non envoyé](PHASE18_COMMUNITY_FOLLOWUP.md). Prochaine vérification proposée sur un fragment indépendant.
 
 ## Phase 17 · Orientation des piles frontales
 
