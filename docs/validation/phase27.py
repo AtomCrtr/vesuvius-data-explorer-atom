@@ -70,7 +70,7 @@ def origin(key):
     return pos
 
 
-def geometry(root):
+def geometry(root, r=R):
     url = META["url"].replace("inklabels.png", "ir.png")
     path = a.p.fetch(url, Path("data/phase27/ir.png"), [100000000])
     digest = a.p.sha(path)
@@ -89,23 +89,26 @@ def geometry(root):
     for key in CASES:
         y, x = origin(key)
         box = np.s_[y : y + 706, x : x + 706]
-        support = ndi.minimum_filter(mask[box].astype("u1"), size=97, mode="constant") > 0
+        support = (
+            ndi.minimum_filter(mask[box].astype("u1"), size=2 * (r + 16) + 1, mode="constant") > 0
+        )
         ct = np.mean(layers, axis=0)[int(key[-1])]
         row = dict(pixels=int(support[137:569, 137:569].sum()))
         for sigma in (2, 4):
             features = [
                 ndi.gaussian_gradient_magnitude(v.astype(float), sigma) for v in (ct, ir[box])
             ]
-            full = surface(*features, support, (137, 137, 432))
+            full = surface(*features, support, (137, 137, 432), r)
             parts = [
-                peak(surface(*features, support, (i, j, 216)))
+                peak(surface(*features, support, (i, j, 216), r))
                 for i in (137, 353)
                 for j in (137, 353)
             ]
             row[str(sigma)] = dict(main=peak(full), quadrants=parts)
-        row["accepted"] = consistent(row["2"]["main"], row["4"]["main"], row["2"]["quadrants"])
+        if r == R:
+            row["accepted"] = consistent(row["2"]["main"], row["4"]["main"], row["2"]["quadrants"])
         result[key] = row
-    save("geometry", dict(url=url, sha256=digest, regions=result))
+    save("geometry" if r == R else "wide", dict(url=url, sha256=digest, regions=result))
 
 
 if __name__ == "__main__":
@@ -115,5 +118,5 @@ if __name__ == "__main__":
         != "7ee5654e04563cc9270e769858392a86a16542283adf3b99fcf2448d00d05ca1"
     ):
         raise ValueError("Protocol changed")
-    if sys.argv[1] == "geometry":
-        geometry(Path(sys.argv[2]))
+    if sys.argv[1] in ("geometry", "wide"):
+        geometry(Path(sys.argv[2]), R if sys.argv[1] == "geometry" else 96)
