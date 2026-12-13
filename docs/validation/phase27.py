@@ -111,6 +111,73 @@ def geometry(root, r=R):
     save("geometry" if r == R else "wide", dict(url=url, sha256=digest, regions=result))
 
 
+def changes(labels, y, x, r=R):
+    # Repeated coordinates count once per original model pixel.
+    truth = labels[y, x]
+    lo, hi = int(min(x.min(), y.min())), int(max(x.max(), y.max())) + 1
+    window = labels[lo - r : hi + r, lo - r : hi + r].astype(float)
+    counts = []
+    for group in (~truth, truth):
+        weights = np.zeros((hi - lo, hi - lo))
+        np.add.at(weights, (y[group] - lo, x[group] - lo), 1)
+        hits = np.rint(corr(window, weights)).astype(int)
+        counts.append(hits)
+    return np.stack([counts[0], truth.sum() - counts[1]])
+
+
+def at(m, dy, dx):
+    gain, loss = map(int, m[:, R + dy, R + dx])
+    return dict(dy=dy, dx=dx, gain=gain, loss=loss, net=gain - loss)
+
+
+def bounds(m):
+    result = {}
+    for radius in (4, 8, 16, 32):
+        s = slice(R - radius, R + radius + 1)
+        net = (m[0] - m[1])[s, s]
+        row = {}
+        for name, value in (("best", net.max()), ("worst", net.min())):
+            pts = np.argwhere(net == value) - radius
+            dy, dx = pts[np.sum(pts**2, axis=1).argmin()]
+            row[name] = at(m, int(dy), int(dx))
+        result[str(radius)] = row
+    return result
+
+
+def evaluate(root):
+    path = root / "phase14/frag6/inklabels.png"
+    if a.p.sha(path) != META["sha256"]:
+        raise ValueError("Wrong labels")
+    labels = np.asarray(Image.open(path).convert("L")) > 127
+    geom = a.read("phase27-geometry.json")["regions"]
+    result = {}
+    maps = {}
+    axis = 2 + np.arange(192, 832) * 2.215 / 3.24
+    core = np.s_[192:832, 192:832]
+    for key in CASES:
+        oy, ox = origin(key)
+        digest = a.read("phase24-scores.json")[key]["sha256"]
+        with b.checked(BASE / (key + ".npz"), digest) as z:
+            valid = z["valid"][core]
+            pred = (z["original"][core].astype(float) >= 0.221) & valid
+        yy, xx = [np.rint(o + axis).astype(int) - o for o in (oy, ox)]
+        local = labels[oy : oy + 706, ox : ox + 706]
+        t = local[np.ix_(yy, xx)]
+        before = np.bincount(2 * t[valid].astype(int) + pred[valid], minlength=4).tolist()
+        if before != a.read("phase26-eval.json")["regions"][key]["threshold"]["before"]:
+            raise ValueError("Phase 26 mismatch")
+        i, j = np.where(pred)
+        y, x = yy[i], xx[j]
+        m = changes(local, y, x)
+        if m[:, R, R].any():
+            raise ValueError("Origin mismatch")
+        maps[key] = m
+        p = geom[key]["2"]["main"]
+        result[key] = dict(before=before, peak=at(m, p["dy"], p["dx"]), bounds=bounds(m))
+    save("eval", dict(regions=result, common=bounds(sum(maps.values()))))
+    save("maps", {k: v.tolist() for k, v in maps.items()})
+
+
 if __name__ == "__main__":
     raw = (a.HERE / "phase27-protocol.md").read_text(encoding="utf8").encode()
     if (
@@ -120,3 +187,7 @@ if __name__ == "__main__":
         raise ValueError("Protocol changed")
     if sys.argv[1] in ("geometry", "wide"):
         geometry(Path(sys.argv[2]), R if sys.argv[1] == "geometry" else 96)
+    elif sys.argv[1] == "eval":
+        evaluate(Path(sys.argv[2]))
+    else:
+        raise ValueError("Expected geometry, wide or eval")
