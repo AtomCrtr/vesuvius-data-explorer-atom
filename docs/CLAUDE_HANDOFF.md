@@ -1,5 +1,9 @@
 # Passation à Claude Opus
 
+## Phase 25 · Diagnostic Frag1-0 et Frag5-0
+
+Aucune des trois variantes locales ne rétablit la détection. Frag1-0 a une ROC-AUC de 0,405 et Frag5-0 de 0,816 malgré seulement 0,69 % de précision au premier centile. La géométrie CT et IR reste à vérifier indépendamment. [Rapport](PHASE25_DIAGNOSTIC.md)
+
 ## Phase 24 · Seuil adaptatif
 
 Sur 20 zones, le seuil local donne 15,65 % de rappel contre 15,16 % à 0,235 et 16,33 % à 0,221. Il perd son avantage sans Frag6. Ne pas adopter la règle locale. [Rapport](PHASE24_SEUIL.md)
