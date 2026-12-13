@@ -1,5 +1,11 @@
 # Passation à Claude Opus
 
+## Phase 28 · Cas persistants
+
+Sur Frag6-1 et Frag6-2, 92 697 faux positifs restent hors tracé à ±32 pixels et dépassent le seuil sur les quatre grilles. Les trois amas touchent le bord du cœur. Recentrer les fenêtres avant revue et conserver les cas sans étiquette d’entraînement. [Rapport](PHASE28_CAS_PERSISTANTS.md) · [Tableau interactif](Diagnostic-Phase28.html)
+
+Les tableaux HTML se consultent localement après téléchargement du dépôt. [Phase 23](Comparatif-Phase23.html) · [Phase 24](Comparatif-Phase24.html) · [Phase 25](Diagnostic-Phase25.html) · [Phase 26](Diagnostic-Phase26.html) · [Phase 27](Diagnostic-Phase27.html). Le [lanceur napari de phase 22](Ouvrir-Phase22.ps1) suppose les cartes locales et un environnement Python actif.
+
 ## Phase 27 · Recalage scanner et infrarouge
 
 Aucune translation fiable sur Frag6-1 et Frag6-2. À ±8 pixels natifs par axe, la réduction nette maximale des faux positifs avec une translation commune vaut 5,35 %. Cette borne utilise les annotations. Ne pas corriger les images sur cette base. [Rapport](PHASE27_RECALAGE_IR.md)
