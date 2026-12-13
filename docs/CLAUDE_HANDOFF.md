@@ -1,5 +1,9 @@
 # Passation à Claude Opus
 
+## Phase 22 · Fiabilité locale
+
+Sur 22 zones évaluables, les 20 % les plus proches du seuil captent 38,0 % des erreurs contre 32,6 % pour le retournement. Rappel global de l’encre à 0,5 sur les 26 zones de 7,0 %. Vérifier la calibration sur données séparées. [Rapport](PHASE22_FIABILITE.md)
+
 ## Phase 21 · Recalage local à partir du scanner
 
 Conserver la surface nominale. Sur 17 nouvelles zones de six fragments, la correction locale donne un écart de ROC-AUC de −0,0036 [−0,0151 à +0,0073]. Sur Frag3, Z_in perd 0,0991. [Rapport](PHASE21_RECALAGE.md)

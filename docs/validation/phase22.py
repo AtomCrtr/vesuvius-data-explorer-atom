@@ -300,7 +300,7 @@ def show(key):
                 colormap="cyan" if mode == "margin" else "magenta",
                 blending="additive",
                 opacity=0.55,
-                visible=mode == "mirror",
+                visible=mode == "margin",
             )
     napari.run()
 
