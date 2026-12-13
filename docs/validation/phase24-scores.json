@@ -1,0 +1,82 @@
+{
+ "Frag1-0": {
+  "sha256": "6dec573e99d1d7c149f8df49bb7f5cadde53440bca68a741b4c10713c31a322e",
+  "valid": 744671
+ },
+ "Frag2-0": {
+  "sha256": "9dbb9067e9e3eda210b32fad32073400c305a12cd10d8baa7ca6449caa7b4369",
+  "valid": 876272
+ },
+ "Frag2-1": {
+  "sha256": "2605b99a373d0595c4c9ee192e5fc39f279dbaae0525e0c2cf823a58097321c7",
+  "valid": 876272
+ },
+ "Frag2-2": {
+  "sha256": "daf9dbf0c2984502ef85be482f163b36f63979609ccb43307fffc623ec048c59",
+  "valid": 876272
+ },
+ "Frag2-3": {
+  "sha256": "ebfcb4ef6a3251308ec80caf662c5025a49c96660f6566ccf3cb059ebfa756bb",
+  "valid": 876272
+ },
+ "Frag2-4": {
+  "sha256": "f590fbdbdf8bd3d51c9a275a421aae4f5dbfd06d1c808f77b582cd44bd95162d",
+  "valid": 876272
+ },
+ "Frag2-5": {
+  "sha256": "8f898c15c8f9b22fbd5a27a4f88cd9c25965e8a80a9927c94f2634f0afd3a0a3",
+  "valid": 876272
+ },
+ "Frag3-0": {
+  "sha256": "39f57b90f35353f52ea0c4646f7dac0bc7ebfa2f8b2db71ae039dd13a2167779",
+  "valid": 855377
+ },
+ "Frag4-0": {
+  "sha256": "c4ceec268fc0e558a190e6e8f7bf8acc02b4936e2d7eb1d5a6a2db27bbe50754",
+  "valid": 876272
+ },
+ "Frag4-1": {
+  "sha256": "0ed65fa4dde6ee5b942edb419d526c0979d814c7f0c5217f499be6d876c0c8e6",
+  "valid": 876272
+ },
+ "Frag4-2": {
+  "sha256": "bf8bbef5e33c43afe8675826477ac811f92f048f994cb82fe93f724c73e559e8",
+  "valid": 876272
+ },
+ "Frag4-3": {
+  "sha256": "6c20013fe908c81e3d7b14164290b2db6adbf3bd086fe7aaa195746583c3e38f",
+  "valid": 876272
+ },
+ "Frag4-4": {
+  "sha256": "dc99a61c075a4b350d26e51396da279e4d38c7f7f09c75561087ec2e21cf9d44",
+  "valid": 838250
+ },
+ "Frag4-5": {
+  "sha256": "bf457bc29374f00506e19947e904274c585e1ff5c59492343246e70992a7e2fb",
+  "valid": 712816
+ },
+ "Frag5-0": {
+  "sha256": "2e935a3fad3ca82c671fca724e0ebd259805b672108dc6474658da62071c033b",
+  "valid": 793608
+ },
+ "Frag6-0": {
+  "sha256": "3bd30db6620e52966eb2420fdb4b4f033014274dfddff37c751f941b00c67cc0",
+  "valid": 876272
+ },
+ "Frag6-1": {
+  "sha256": "d715b565470e7ef599c3988c4079a9a386ef968cf1c15562dc8c7dbc1387110d",
+  "valid": 876272
+ },
+ "Frag6-2": {
+  "sha256": "488ac42eb7f92a1a45efe4ce36479ec64da95f2ef0a17e0c22fa5277e196a6e9",
+  "valid": 856149
+ },
+ "Frag6-3": {
+  "sha256": "574a3946121e52539aefdda7704cab5d8c4d50b7522b7896d49f778decc97398",
+  "valid": 876272
+ },
+ "Frag6-4": {
+  "sha256": "9342d61ec494db98d15a72ab6fe6e1c8d1a83b4558d5a40cf08d1bba0941d496",
+  "valid": 785442
+ }
+}
