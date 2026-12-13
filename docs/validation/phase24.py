@@ -269,10 +269,96 @@ def fit(root):
     save("fit", out)
 
 
+def gains(groups):
+    keys = list(groups)
+    counts = np.array(list(groups.values()))
+    pos = counts[:, 0, 2:].sum(axis=1)
+    if not np.array_equal(pos, counts[:, 1, 2:].sum(axis=1)):
+        raise ValueError("Different evaluation populations")
+    delta = counts[:, 1, 3] - counts[:, 0, 3]
+    draws = np.random.default_rng(324).integers(0, len(keys), (9999, len(keys)))
+    denominator = pos[draws].sum(axis=1)
+    ok = denominator > 0
+    values = delta[draws].sum(axis=1)[ok] / denominator[ok]
+    without = {
+        k: float((delta.sum() - delta[i]) / (pos.sum() - pos[i])) if pos.sum() > pos[i] else None
+        for i, k in enumerate(keys)
+    }
+    return dict(
+        positive_fragments=int((pos > 0).sum()),
+        defined_draws=int(ok.sum()),
+        gain=float(delta.sum() / pos.sum()) if pos.sum() else None,
+        ci=np.percentile(values, [2.5, 97.5]).tolist() if len(values) else None,
+        without=without,
+        macro_recall=[float(np.mean(counts[pos > 0, i, 3] / pos[pos > 0])) for i in range(2)]
+        if pos.sum()
+        else None,
+    )
+
+
+def decisions():
+    import hashlib
+
+    raw = (a.HERE / "phase24-fit.json").read_bytes().replace(b"\r\n", b"\n")
+    if (
+        hashlib.sha256(raw).hexdigest()
+        != "c624586ae837aadd49cf549a7998049da83d452f48e6a34cc652b707301d81a1"
+    ):
+        raise ValueError("Phase 24 fit changed")
+    model = json.loads(raw)["model"]
+    return {
+        key: dict(features=x.tolist(), thresholds=choices(x, model))
+        for f, key, x in inputs("phase24")
+    }
+
+
+def freeze(root):
+    save("thresholds", decisions())
+
+
+def evaluate(root):
+    locked = a.read("phase24-thresholds.json")
+    if locked != decisions():
+        raise ValueError("Frozen thresholds differ from the label-free calculation")
+    groups = {}
+    regions = {}
+    for f, k, s, y in prev.samples(root, "phase24"):
+        counts = {
+            mode: prev.classify(s, y, t / 1000) for mode, t in locked[k]["thresholds"].items()
+        }
+        regions[k] = metrics(counts)
+        groups.setdefault(f, []).append(counts)
+    totals = {f: pool(values) for f, values in groups.items()}
+    combined = metrics(pool(list(totals.values())))
+    boot = gains({f: [r["reference"], r["adaptive"]] for f, r in totals.items()})
+    candidate = (
+        boot["positive_fragments"] >= 4
+        and prev.acceptable(combined["adaptive"])
+        and boot["ci"][0] > 0
+        and min(boot["without"].values()) > 0
+        and combined["adaptive"]["tp"] > combined["fixed"]["tp"]
+    )
+    out = dict(
+        candidate=candidate,
+        pooled=combined,
+        bootstrap=boot,
+        fragments={f: metrics(r) for f, r in totals.items()},
+        regions=regions,
+    )
+    print(combined, boot, candidate)
+    save("eval", out)
+
+
 if __name__ == "__main__":
     WORK.mkdir(exist_ok=True, parents=True)
     if sys.argv[1] != "plan":
         frozen()
-    {"plan": plan, "download": download, "prepare": prepare, "run": run, "fit": fit}[sys.argv[1]](
-        Path(sys.argv[2])
-    )
+    {
+        "plan": plan,
+        "download": download,
+        "prepare": prepare,
+        "run": run,
+        "fit": fit,
+        "freeze": freeze,
+        "eval": evaluate,
+    }[sys.argv[1]](Path(sys.argv[2]))
