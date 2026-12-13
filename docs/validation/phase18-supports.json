@@ -1,0 +1,4793 @@
+{
+ "protocol_sha256": "1c115794a0eecaf496b4c2b5107c43a98e54bcfad5d66f4f87771deea1aebe26",
+ "statement": "supports and counts only, no ROC-AUC",
+ "files_sha256": {
+  "343P_mask.png": "ecadf1d585ef5068095f1cbd47e8b9186ee817db2f4f58352450700ca2a76b3d",
+  "343P_ir.png": "2bb863c283ad3594b1b47dc74386b946d05928bdca151592e7d472c118e1171a",
+  "343P_inklabels.png": "6293a82394f787f06022d50cc437b43a371dca88c4d6647fb1c802ab5ee8e22f",
+  "500P2_mask.png": "f4725c224cc82a76a2a08946431406ce540e2c26b6c99ad7ac61c5862630291c",
+  "500P2_ir.png": "9f3f65611026adeb4de278ece69e58840ece11167e30785890d559666e730049",
+  "500P2_inklabels.png": "a1d10fce16f88fb105bb8f8ea6fdc89318838ab8471314f4a071c60d3c53e5c7"
+ },
+ "support_N": {
+  "counts_in_included_rois": {
+   "T301um": {
+    "valid": 66652166,
+    "positives": 3732761,
+    "negatives": 31239093
+   },
+   "T100um": {
+    "valid": 66652166,
+    "positives": 3732761,
+    "negatives": 34523943
+   },
+   "T0um": {
+    "valid": 66652166,
+    "positives": 3732761,
+    "negatives": 36145001
+   }
+  },
+  "rois": {
+   "candidates": 17,
+   "kept": 11
+  }
+ },
+ "support_E": {
+  "combinations": [
+   {
+    "index": 0,
+    "grid_size": "round",
+    "label_and_mask_reduction": "nearest",
+    "infrared_reduction": "area",
+    "morphology_grid": "grid",
+    "metric": "euclidean",
+    "median_population": "region",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 243970,
+      "clean": 1974744,
+      "valid": 4279394
+     },
+     "PHerc0500P2": {
+      "ink": 991402,
+      "clean": 7571491,
+      "valid": 15661118
+     }
+    },
+    "max_relative_error": 0.059755254181806036
+   },
+   {
+    "index": 1,
+    "grid_size": "round",
+    "label_and_mask_reduction": "nearest",
+    "infrared_reduction": "area",
+    "morphology_grid": "grid",
+    "metric": "euclidean",
+    "median_population": "mask",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 243970,
+      "clean": 2027383,
+      "valid": 4279394
+     },
+     "PHerc0500P2": {
+      "ink": 991402,
+      "clean": 7571491,
+      "valid": 15661118
+     }
+    },
+    "max_relative_error": 0.059755254181806036
+   },
+   {
+    "index": 2,
+    "grid_size": "round",
+    "label_and_mask_reduction": "nearest",
+    "infrared_reduction": "area",
+    "morphology_grid": "grid",
+    "metric": "euclidean",
+    "median_population": "region_non_ink",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 243970,
+      "clean": 1958908,
+      "valid": 4279394
+     },
+     "PHerc0500P2": {
+      "ink": 991402,
+      "clean": 7215794,
+      "valid": 15661118
+     }
+    },
+    "max_relative_error": 0.10392650596739147
+   },
+   {
+    "index": 3,
+    "grid_size": "round",
+    "label_and_mask_reduction": "nearest",
+    "infrared_reduction": "area",
+    "morphology_grid": "grid",
+    "metric": "taxicab",
+    "median_population": "region",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 243970,
+      "clean": 1985576,
+      "valid": 4292811
+     },
+     "PHerc0500P2": {
+      "ink": 992151,
+      "clean": 7613190,
+      "valid": 15720607
+     }
+    },
+    "max_relative_error": 0.05457697877265969
+   },
+   {
+    "index": 4,
+    "grid_size": "round",
+    "label_and_mask_reduction": "nearest",
+    "infrared_reduction": "area",
+    "morphology_grid": "grid",
+    "metric": "taxicab",
+    "median_population": "mask",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 243970,
+      "clean": 2038594,
+      "valid": 4292811
+     },
+     "PHerc0500P2": {
+      "ink": 992151,
+      "clean": 7613190,
+      "valid": 15720607
+     }
+    },
+    "max_relative_error": 0.05457697877265969
+   },
+   {
+    "index": 5,
+    "grid_size": "round",
+    "label_and_mask_reduction": "nearest",
+    "infrared_reduction": "area",
+    "morphology_grid": "grid",
+    "metric": "taxicab",
+    "median_population": "region_non_ink",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 243970,
+      "clean": 1971801,
+      "valid": 4292811
+     },
+     "PHerc0500P2": {
+      "ink": 992151,
+      "clean": 7255385,
+      "valid": 15720607
+     }
+    },
+    "max_relative_error": 0.09901000672943583
+   },
+   {
+    "index": 6,
+    "grid_size": "round",
+    "label_and_mask_reduction": "nearest",
+    "infrared_reduction": "area",
+    "morphology_grid": "grid",
+    "metric": "chessboard",
+    "median_population": "region",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 237635,
+      "clean": 1956784,
+      "valid": 4248153
+     },
+     "PHerc0500P2": {
+      "ink": 967847,
+      "clean": 7502741,
+      "valid": 15569823
+     }
+    },
+    "max_relative_error": 0.06829278348415888
+   },
+   {
+    "index": 7,
+    "grid_size": "round",
+    "label_and_mask_reduction": "nearest",
+    "infrared_reduction": "area",
+    "morphology_grid": "grid",
+    "metric": "chessboard",
+    "median_population": "mask",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 237635,
+      "clean": 2008845,
+      "valid": 4248153
+     },
+     "PHerc0500P2": {
+      "ink": 967847,
+      "clean": 7502741,
+      "valid": 15569823
+     }
+    },
+    "max_relative_error": 0.06829278348415888
+   },
+   {
+    "index": 8,
+    "grid_size": "round",
+    "label_and_mask_reduction": "nearest",
+    "infrared_reduction": "area",
+    "morphology_grid": "grid",
+    "metric": "chessboard",
+    "median_population": "region_non_ink",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 237635,
+      "clean": 1934226,
+      "valid": 4248153
+     },
+     "PHerc0500P2": {
+      "ink": 967847,
+      "clean": 7150256,
+      "valid": 15569823
+     }
+    },
+    "max_relative_error": 0.1120651619007384
+   },
+   {
+    "index": 9,
+    "grid_size": "round",
+    "label_and_mask_reduction": "nearest",
+    "infrared_reduction": "area",
+    "morphology_grid": "canvas",
+    "metric": "euclidean",
+    "median_population": "region",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 243370,
+      "clean": 1970546,
+      "valid": 4273634
+     },
+     "PHerc0500P2": {
+      "ink": 986051,
+      "clean": 7480862,
+      "valid": 15465828
+     }
+    },
+    "max_relative_error": 0.07100976680933965
+   },
+   {
+    "index": 10,
+    "grid_size": "round",
+    "label_and_mask_reduction": "nearest",
+    "infrared_reduction": "area",
+    "morphology_grid": "canvas",
+    "metric": "euclidean",
+    "median_population": "mask",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 243370,
+      "clean": 2023022,
+      "valid": 4273634
+     },
+     "PHerc0500P2": {
+      "ink": 986051,
+      "clean": 7480862,
+      "valid": 15465828
+     }
+    },
+    "max_relative_error": 0.07100976680933965
+   },
+   {
+    "index": 11,
+    "grid_size": "round",
+    "label_and_mask_reduction": "nearest",
+    "infrared_reduction": "area",
+    "morphology_grid": "canvas",
+    "metric": "euclidean",
+    "median_population": "region_non_ink",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 243370,
+      "clean": 1953118,
+      "valid": 4273634
+     },
+     "PHerc0500P2": {
+      "ink": 986051,
+      "clean": 7128509,
+      "valid": 15465828
+     }
+    },
+    "max_relative_error": 0.11476575316965865
+   },
+   {
+    "index": 12,
+    "grid_size": "round",
+    "label_and_mask_reduction": "nearest",
+    "infrared_reduction": "area",
+    "morphology_grid": "canvas",
+    "metric": "taxicab",
+    "median_population": "region",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 245764,
+      "clean": 1981158,
+      "valid": 4289567
+     },
+     "PHerc0500P2": {
+      "ink": 996307,
+      "clean": 7535392,
+      "valid": 15562594
+     }
+    },
+    "max_relative_error": 0.06423810902232437
+   },
+   {
+    "index": 13,
+    "grid_size": "round",
+    "label_and_mask_reduction": "nearest",
+    "infrared_reduction": "area",
+    "morphology_grid": "canvas",
+    "metric": "taxicab",
+    "median_population": "mask",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 245764,
+      "clean": 2034017,
+      "valid": 4289567
+     },
+     "PHerc0500P2": {
+      "ink": 996307,
+      "clean": 7535392,
+      "valid": 15562594
+     }
+    },
+    "max_relative_error": 0.06423810902232437
+   },
+   {
+    "index": 14,
+    "grid_size": "round",
+    "label_and_mask_reduction": "nearest",
+    "infrared_reduction": "area",
+    "morphology_grid": "canvas",
+    "metric": "taxicab",
+    "median_population": "region_non_ink",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 245764,
+      "clean": 1967427,
+      "valid": 4289567
+     },
+     "PHerc0500P2": {
+      "ink": 996307,
+      "clean": 7180520,
+      "valid": 15562594
+     }
+    },
+    "max_relative_error": 0.10830691045628157
+   },
+   {
+    "index": 15,
+    "grid_size": "round",
+    "label_and_mask_reduction": "nearest",
+    "infrared_reduction": "area",
+    "morphology_grid": "canvas",
+    "metric": "chessboard",
+    "median_population": "region",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 240101,
+      "clean": 1950992,
+      "valid": 4245313
+     },
+     "PHerc0500P2": {
+      "ink": 972975,
+      "clean": 7405634,
+      "valid": 15365243
+     }
+    },
+    "max_relative_error": 0.08035174869090182
+   },
+   {
+    "index": 16,
+    "grid_size": "round",
+    "label_and_mask_reduction": "nearest",
+    "infrared_reduction": "area",
+    "morphology_grid": "canvas",
+    "metric": "chessboard",
+    "median_population": "mask",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 240101,
+      "clean": 2002869,
+      "valid": 4245313
+     },
+     "PHerc0500P2": {
+      "ink": 972975,
+      "clean": 7405634,
+      "valid": 15365243
+     }
+    },
+    "max_relative_error": 0.08035174869090182
+   },
+   {
+    "index": 17,
+    "grid_size": "round",
+    "label_and_mask_reduction": "nearest",
+    "infrared_reduction": "area",
+    "morphology_grid": "canvas",
+    "metric": "chessboard",
+    "median_population": "region_non_ink",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 240101,
+      "clean": 1928526,
+      "valid": 4245313
+     },
+     "PHerc0500P2": {
+      "ink": 972975,
+      "clean": 7057470,
+      "valid": 15365243
+     }
+    },
+    "max_relative_error": 0.1235875356294382
+   },
+   {
+    "index": 18,
+    "grid_size": "round",
+    "label_and_mask_reduction": "nearest",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "grid",
+    "metric": "euclidean",
+    "median_population": "region",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 243970,
+      "clean": 1954610,
+      "valid": 4279394
+     },
+     "PHerc0500P2": {
+      "ink": 991402,
+      "clean": 7417424,
+      "valid": 15661118
+     }
+    },
+    "max_relative_error": 0.07888764002945106
+   },
+   {
+    "index": 19,
+    "grid_size": "round",
+    "label_and_mask_reduction": "nearest",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "grid",
+    "metric": "euclidean",
+    "median_population": "mask",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 243970,
+      "clean": 2020238,
+      "valid": 4279394
+     },
+     "PHerc0500P2": {
+      "ink": 991402,
+      "clean": 7417424,
+      "valid": 15661118
+     }
+    },
+    "max_relative_error": 0.07888764002945106
+   },
+   {
+    "index": 20,
+    "grid_size": "round",
+    "label_and_mask_reduction": "nearest",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "grid",
+    "metric": "euclidean",
+    "median_population": "region_non_ink",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 243970,
+      "clean": 1954610,
+      "valid": 4279394
+     },
+     "PHerc0500P2": {
+      "ink": 991402,
+      "clean": 7100278,
+      "valid": 15661118
+     }
+    },
+    "max_relative_error": 0.11827154211125462
+   },
+   {
+    "index": 21,
+    "grid_size": "round",
+    "label_and_mask_reduction": "nearest",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "grid",
+    "metric": "taxicab",
+    "median_population": "region",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 243970,
+      "clean": 1965270,
+      "valid": 4292811
+     },
+     "PHerc0500P2": {
+      "ink": 992151,
+      "clean": 7458010,
+      "valid": 15720607
+     }
+    },
+    "max_relative_error": 0.07384757945831953
+   },
+   {
+    "index": 22,
+    "grid_size": "round",
+    "label_and_mask_reduction": "nearest",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "grid",
+    "metric": "taxicab",
+    "median_population": "mask",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 243970,
+      "clean": 2031392,
+      "valid": 4292811
+     },
+     "PHerc0500P2": {
+      "ink": 992151,
+      "clean": 7458010,
+      "valid": 15720607
+     }
+    },
+    "max_relative_error": 0.07384757945831953
+   },
+   {
+    "index": 23,
+    "grid_size": "round",
+    "label_and_mask_reduction": "nearest",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "grid",
+    "metric": "taxicab",
+    "median_population": "region_non_ink",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 243970,
+      "clean": 1965270,
+      "valid": 4292811
+     },
+     "PHerc0500P2": {
+      "ink": 992151,
+      "clean": 7139199,
+      "valid": 15720607
+     }
+    },
+    "max_relative_error": 0.11343824497704554
+   },
+   {
+    "index": 24,
+    "grid_size": "round",
+    "label_and_mask_reduction": "nearest",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "grid",
+    "metric": "chessboard",
+    "median_population": "region",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 237635,
+      "clean": 1936884,
+      "valid": 4248153
+     },
+     "PHerc0500P2": {
+      "ink": 967847,
+      "clean": 7350254,
+      "valid": 15569823
+     }
+    },
+    "max_relative_error": 0.0872289613856553
+   },
+   {
+    "index": 25,
+    "grid_size": "round",
+    "label_and_mask_reduction": "nearest",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "grid",
+    "metric": "chessboard",
+    "median_population": "mask",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 237635,
+      "clean": 2001789,
+      "valid": 4248153
+     },
+     "PHerc0500P2": {
+      "ink": 967847,
+      "clean": 7350254,
+      "valid": 15569823
+     }
+    },
+    "max_relative_error": 0.0872289613856553
+   },
+   {
+    "index": 26,
+    "grid_size": "round",
+    "label_and_mask_reduction": "nearest",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "grid",
+    "metric": "chessboard",
+    "median_population": "region_non_ink",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 237635,
+      "clean": 1867936,
+      "valid": 4248153
+     },
+     "PHerc0500P2": {
+      "ink": 967847,
+      "clean": 7035776,
+      "valid": 15569823
+     }
+    },
+    "max_relative_error": 0.12628154523940535
+   },
+   {
+    "index": 27,
+    "grid_size": "round",
+    "label_and_mask_reduction": "nearest",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "canvas",
+    "metric": "euclidean",
+    "median_population": "region",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 243370,
+      "clean": 1950469,
+      "valid": 4273634
+     },
+     "PHerc0500P2": {
+      "ink": 986051,
+      "clean": 7328484,
+      "valid": 15465828
+     }
+    },
+    "max_relative_error": 0.08993240884619669
+   },
+   {
+    "index": 28,
+    "grid_size": "round",
+    "label_and_mask_reduction": "nearest",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "canvas",
+    "metric": "euclidean",
+    "median_population": "mask",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 243370,
+      "clean": 2015907,
+      "valid": 4273634
+     },
+     "PHerc0500P2": {
+      "ink": 986051,
+      "clean": 7328484,
+      "valid": 15465828
+     }
+    },
+    "max_relative_error": 0.08993240884619669
+   },
+   {
+    "index": 29,
+    "grid_size": "round",
+    "label_and_mask_reduction": "nearest",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "canvas",
+    "metric": "euclidean",
+    "median_population": "region_non_ink",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 243370,
+      "clean": 1950469,
+      "valid": 4273634
+     },
+     "PHerc0500P2": {
+      "ink": 986051,
+      "clean": 7014201,
+      "valid": 15465828
+     }
+    },
+    "max_relative_error": 0.12896077716228918
+   },
+   {
+    "index": 30,
+    "grid_size": "round",
+    "label_and_mask_reduction": "nearest",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "canvas",
+    "metric": "taxicab",
+    "median_population": "region",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 245764,
+      "clean": 1960912,
+      "valid": 4289567
+     },
+     "PHerc0500P2": {
+      "ink": 996307,
+      "clean": 7381741,
+      "valid": 15562594
+     }
+    },
+    "max_relative_error": 0.08331883505629989
+   },
+   {
+    "index": 31,
+    "grid_size": "round",
+    "label_and_mask_reduction": "nearest",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "canvas",
+    "metric": "taxicab",
+    "median_population": "mask",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 245764,
+      "clean": 2026848,
+      "valid": 4289567
+     },
+     "PHerc0500P2": {
+      "ink": 996307,
+      "clean": 7381741,
+      "valid": 15562594
+     }
+    },
+    "max_relative_error": 0.08331883505629989
+   },
+   {
+    "index": 32,
+    "grid_size": "round",
+    "label_and_mask_reduction": "nearest",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "canvas",
+    "metric": "taxicab",
+    "median_population": "region_non_ink",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 245764,
+      "clean": 1960912,
+      "valid": 4289567
+     },
+     "PHerc0500P2": {
+      "ink": 996307,
+      "clean": 7065407,
+      "valid": 15562594
+     }
+    },
+    "max_relative_error": 0.12260190115565238
+   },
+   {
+    "index": 33,
+    "grid_size": "round",
+    "label_and_mask_reduction": "nearest",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "canvas",
+    "metric": "chessboard",
+    "median_population": "region",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 240101,
+      "clean": 1931167,
+      "valid": 4245313
+     },
+     "PHerc0500P2": {
+      "ink": 972975,
+      "clean": 7255330,
+      "valid": 15365243
+     }
+    },
+    "max_relative_error": 0.0990168367528777
+   },
+   {
+    "index": 34,
+    "grid_size": "round",
+    "label_and_mask_reduction": "nearest",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "canvas",
+    "metric": "chessboard",
+    "median_population": "mask",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 240101,
+      "clean": 1995847,
+      "valid": 4245313
+     },
+     "PHerc0500P2": {
+      "ink": 972975,
+      "clean": 7255330,
+      "valid": 15365243
+     }
+    },
+    "max_relative_error": 0.0990168367528777
+   },
+   {
+    "index": 35,
+    "grid_size": "round",
+    "label_and_mask_reduction": "nearest",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "canvas",
+    "metric": "chessboard",
+    "median_population": "region_non_ink",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 240101,
+      "clean": 1862475,
+      "valid": 4245313
+     },
+     "PHerc0500P2": {
+      "ink": 972975,
+      "clean": 6944494,
+      "valid": 15365243
+     }
+    },
+    "max_relative_error": 0.13761714887253076
+   },
+   {
+    "index": 36,
+    "grid_size": "round",
+    "label_and_mask_reduction": "area_half",
+    "infrared_reduction": "area",
+    "morphology_grid": "grid",
+    "metric": "euclidean",
+    "median_population": "region",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 244462,
+      "clean": 1975082,
+      "valid": 4282423
+     },
+     "PHerc0500P2": {
+      "ink": 993866,
+      "clean": 7626540,
+      "valid": 15770568
+     }
+    },
+    "max_relative_error": 0.05291914580994826
+   },
+   {
+    "index": 37,
+    "grid_size": "round",
+    "label_and_mask_reduction": "area_half",
+    "infrared_reduction": "area",
+    "morphology_grid": "grid",
+    "metric": "euclidean",
+    "median_population": "mask",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 244462,
+      "clean": 2027729,
+      "valid": 4282423
+     },
+     "PHerc0500P2": {
+      "ink": 993866,
+      "clean": 7626540,
+      "valid": 15770568
+     }
+    },
+    "max_relative_error": 0.05291914580994826
+   },
+   {
+    "index": 38,
+    "grid_size": "round",
+    "label_and_mask_reduction": "area_half",
+    "infrared_reduction": "area",
+    "morphology_grid": "grid",
+    "metric": "euclidean",
+    "median_population": "region_non_ink",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 244462,
+      "clean": 1959623,
+      "valid": 4282423
+     },
+     "PHerc0500P2": {
+      "ink": 993866,
+      "clean": 7269253,
+      "valid": 15770568
+     }
+    },
+    "max_relative_error": 0.09728784736412631
+   },
+   {
+    "index": 39,
+    "grid_size": "round",
+    "label_and_mask_reduction": "area_half",
+    "infrared_reduction": "area",
+    "morphology_grid": "grid",
+    "metric": "taxicab",
+    "median_population": "region",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 244462,
+      "clean": 1985924,
+      "valid": 4295567
+     },
+     "PHerc0500P2": {
+      "ink": 994447,
+      "clean": 7660173,
+      "valid": 15813088
+     }
+    },
+    "max_relative_error": 0.048742524384115055
+   },
+   {
+    "index": 40,
+    "grid_size": "round",
+    "label_and_mask_reduction": "area_half",
+    "infrared_reduction": "area",
+    "morphology_grid": "grid",
+    "metric": "taxicab",
+    "median_population": "mask",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 244462,
+      "clean": 2038956,
+      "valid": 4295567
+     },
+     "PHerc0500P2": {
+      "ink": 994447,
+      "clean": 7660173,
+      "valid": 15813088
+     }
+    },
+    "max_relative_error": 0.048742524384115055
+   },
+   {
+    "index": 41,
+    "grid_size": "round",
+    "label_and_mask_reduction": "area_half",
+    "infrared_reduction": "area",
+    "morphology_grid": "grid",
+    "metric": "taxicab",
+    "median_population": "region_non_ink",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 244462,
+      "clean": 1972971,
+      "valid": 4295567
+     },
+     "PHerc0500P2": {
+      "ink": 994447,
+      "clean": 7301075,
+      "valid": 15813088
+     }
+    },
+    "max_relative_error": 0.09333611998289762
+   },
+   {
+    "index": 42,
+    "grid_size": "round",
+    "label_and_mask_reduction": "area_half",
+    "infrared_reduction": "area",
+    "morphology_grid": "grid",
+    "metric": "chessboard",
+    "median_population": "region",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 238095,
+      "clean": 1957013,
+      "valid": 4251393
+     },
+     "PHerc0500P2": {
+      "ink": 970405,
+      "clean": 7564948,
+      "valid": 15696759
+     }
+    },
+    "max_relative_error": 0.060567778606901226
+   },
+   {
+    "index": 43,
+    "grid_size": "round",
+    "label_and_mask_reduction": "area_half",
+    "infrared_reduction": "area",
+    "morphology_grid": "grid",
+    "metric": "chessboard",
+    "median_population": "mask",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 238095,
+      "clean": 2009078,
+      "valid": 4251393
+     },
+     "PHerc0500P2": {
+      "ink": 970405,
+      "clean": 7564948,
+      "valid": 15696759
+     }
+    },
+    "max_relative_error": 0.060567778606901226
+   },
+   {
+    "index": 44,
+    "grid_size": "round",
+    "label_and_mask_reduction": "area_half",
+    "infrared_reduction": "area",
+    "morphology_grid": "grid",
+    "metric": "chessboard",
+    "median_population": "region_non_ink",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 238095,
+      "clean": 1934451,
+      "valid": 4251393
+     },
+     "PHerc0500P2": {
+      "ink": 970405,
+      "clean": 7210508,
+      "valid": 15696759
+     }
+    },
+    "max_relative_error": 0.10458293331127856
+   },
+   {
+    "index": 45,
+    "grid_size": "round",
+    "label_and_mask_reduction": "area_half",
+    "infrared_reduction": "area",
+    "morphology_grid": "canvas",
+    "metric": "euclidean",
+    "median_population": "region",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 243825,
+      "clean": 1970922,
+      "valid": 4274218
+     },
+     "PHerc0500P2": {
+      "ink": 987791,
+      "clean": 7482595,
+      "valid": 15468234
+     }
+    },
+    "max_relative_error": 0.07079455897979815
+   },
+   {
+    "index": 46,
+    "grid_size": "round",
+    "label_and_mask_reduction": "area_half",
+    "infrared_reduction": "area",
+    "morphology_grid": "canvas",
+    "metric": "euclidean",
+    "median_population": "mask",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 243825,
+      "clean": 2023411,
+      "valid": 4274218
+     },
+     "PHerc0500P2": {
+      "ink": 987791,
+      "clean": 7482595,
+      "valid": 15468234
+     }
+    },
+    "max_relative_error": 0.07079455897979815
+   },
+   {
+    "index": 47,
+    "grid_size": "round",
+    "label_and_mask_reduction": "area_half",
+    "infrared_reduction": "area",
+    "morphology_grid": "canvas",
+    "metric": "euclidean",
+    "median_population": "region_non_ink",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 243825,
+      "clean": 1953485,
+      "valid": 4274218
+     },
+     "PHerc0500P2": {
+      "ink": 987791,
+      "clean": 7130142,
+      "valid": 15468234
+     }
+    },
+    "max_relative_error": 0.11456296356455695
+   },
+   {
+    "index": 48,
+    "grid_size": "round",
+    "label_and_mask_reduction": "area_half",
+    "infrared_reduction": "area",
+    "morphology_grid": "canvas",
+    "metric": "taxicab",
+    "median_population": "region",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 246219,
+      "clean": 1981488,
+      "valid": 4290100
+     },
+     "PHerc0500P2": {
+      "ink": 998042,
+      "clean": 7536717,
+      "valid": 15564291
+     }
+    },
+    "max_relative_error": 0.0640735675484972
+   },
+   {
+    "index": 49,
+    "grid_size": "round",
+    "label_and_mask_reduction": "area_half",
+    "infrared_reduction": "area",
+    "morphology_grid": "canvas",
+    "metric": "taxicab",
+    "median_population": "mask",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 246219,
+      "clean": 2034362,
+      "valid": 4290100
+     },
+     "PHerc0500P2": {
+      "ink": 998042,
+      "clean": 7536717,
+      "valid": 15564291
+     }
+    },
+    "max_relative_error": 0.0640735675484972
+   },
+   {
+    "index": 50,
+    "grid_size": "round",
+    "label_and_mask_reduction": "area_half",
+    "infrared_reduction": "area",
+    "morphology_grid": "canvas",
+    "metric": "taxicab",
+    "median_population": "region_non_ink",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 246219,
+      "clean": 1967750,
+      "valid": 4290100
+     },
+     "PHerc0500P2": {
+      "ink": 998042,
+      "clean": 7181771,
+      "valid": 15564291
+     }
+    },
+    "max_relative_error": 0.10815155846853985
+   },
+   {
+    "index": 51,
+    "grid_size": "round",
+    "label_and_mask_reduction": "area_half",
+    "infrared_reduction": "area",
+    "morphology_grid": "canvas",
+    "metric": "chessboard",
+    "median_population": "region",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 240523,
+      "clean": 1951510,
+      "valid": 4246371
+     },
+     "PHerc0500P2": {
+      "ink": 974662,
+      "clean": 7409378,
+      "valid": 15371970
+     }
+    },
+    "max_relative_error": 0.07988681036787625
+   },
+   {
+    "index": 52,
+    "grid_size": "round",
+    "label_and_mask_reduction": "area_half",
+    "infrared_reduction": "area",
+    "morphology_grid": "canvas",
+    "metric": "chessboard",
+    "median_population": "mask",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 240523,
+      "clean": 2003396,
+      "valid": 4246371
+     },
+     "PHerc0500P2": {
+      "ink": 974662,
+      "clean": 7409378,
+      "valid": 15371970
+     }
+    },
+    "max_relative_error": 0.07988681036787625
+   },
+   {
+    "index": 53,
+    "grid_size": "round",
+    "label_and_mask_reduction": "area_half",
+    "infrared_reduction": "area",
+    "morphology_grid": "canvas",
+    "metric": "chessboard",
+    "median_population": "region_non_ink",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 240523,
+      "clean": 1929045,
+      "valid": 4246371
+     },
+     "PHerc0500P2": {
+      "ink": 974662,
+      "clean": 7061041,
+      "valid": 15371970
+     }
+    },
+    "max_relative_error": 0.12314408083469344
+   },
+   {
+    "index": 54,
+    "grid_size": "round",
+    "label_and_mask_reduction": "area_half",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "grid",
+    "metric": "euclidean",
+    "median_population": "region",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 244462,
+      "clean": 1954942,
+      "valid": 4282423
+     },
+     "PHerc0500P2": {
+      "ink": 993866,
+      "clean": 7471695,
+      "valid": 15770568
+     }
+    },
+    "max_relative_error": 0.07214814544373482
+   },
+   {
+    "index": 55,
+    "grid_size": "round",
+    "label_and_mask_reduction": "area_half",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "grid",
+    "metric": "euclidean",
+    "median_population": "mask",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 244462,
+      "clean": 2020585,
+      "valid": 4282423
+     },
+     "PHerc0500P2": {
+      "ink": 993866,
+      "clean": 7471695,
+      "valid": 15770568
+     }
+    },
+    "max_relative_error": 0.07214814544373482
+   },
+   {
+    "index": 56,
+    "grid_size": "round",
+    "label_and_mask_reduction": "area_half",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "grid",
+    "metric": "euclidean",
+    "median_population": "region_non_ink",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 244462,
+      "clean": 1954942,
+      "valid": 4282423
+     },
+     "PHerc0500P2": {
+      "ink": 993866,
+      "clean": 7153144,
+      "valid": 15770568
+     }
+    },
+    "max_relative_error": 0.11170652357891739
+   },
+   {
+    "index": 57,
+    "grid_size": "round",
+    "label_and_mask_reduction": "area_half",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "grid",
+    "metric": "taxicab",
+    "median_population": "region",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 244462,
+      "clean": 1965611,
+      "valid": 4295567
+     },
+     "PHerc0500P2": {
+      "ink": 994447,
+      "clean": 7504385,
+      "valid": 15813088
+     }
+    },
+    "max_relative_error": 0.0680886278743688
+   },
+   {
+    "index": 58,
+    "grid_size": "round",
+    "label_and_mask_reduction": "area_half",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "grid",
+    "metric": "taxicab",
+    "median_population": "mask",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 244462,
+      "clean": 2031753,
+      "valid": 4295567
+     },
+     "PHerc0500P2": {
+      "ink": 994447,
+      "clean": 7504385,
+      "valid": 15813088
+     }
+    },
+    "max_relative_error": 0.0680886278743688
+   },
+   {
+    "index": 59,
+    "grid_size": "round",
+    "label_and_mask_reduction": "area_half",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "grid",
+    "metric": "taxicab",
+    "median_population": "region_non_ink",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 244462,
+      "clean": 1965611,
+      "valid": 4295567
+     },
+     "PHerc0500P2": {
+      "ink": 994447,
+      "clean": 7184421,
+      "valid": 15813088
+     }
+    },
+    "max_relative_error": 0.10782247552088553
+   },
+   {
+    "index": 60,
+    "grid_size": "round",
+    "label_and_mask_reduction": "area_half",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "grid",
+    "metric": "chessboard",
+    "median_population": "region",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 238095,
+      "clean": 1937112,
+      "valid": 4251393
+     },
+     "PHerc0500P2": {
+      "ink": 970405,
+      "clean": 7411506,
+      "valid": 15696759
+     }
+    },
+    "max_relative_error": 0.0796225505517976
+   },
+   {
+    "index": 61,
+    "grid_size": "round",
+    "label_and_mask_reduction": "area_half",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "grid",
+    "metric": "chessboard",
+    "median_population": "mask",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 238095,
+      "clean": 2002020,
+      "valid": 4251393
+     },
+     "PHerc0500P2": {
+      "ink": 970405,
+      "clean": 7411506,
+      "valid": 15696759
+     }
+    },
+    "max_relative_error": 0.0796225505517976
+   },
+   {
+    "index": 62,
+    "grid_size": "round",
+    "label_and_mask_reduction": "area_half",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "grid",
+    "metric": "chessboard",
+    "median_population": "region_non_ink",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 238095,
+      "clean": 1868157,
+      "valid": 4251393
+     },
+     "PHerc0500P2": {
+      "ink": 970405,
+      "clean": 7095308,
+      "valid": 15696759
+     }
+    },
+    "max_relative_error": 0.11888872786591198
+   },
+   {
+    "index": 63,
+    "grid_size": "round",
+    "label_and_mask_reduction": "area_half",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "canvas",
+    "metric": "euclidean",
+    "median_population": "region",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 243825,
+      "clean": 1950839,
+      "valid": 4274218
+     },
+     "PHerc0500P2": {
+      "ink": 987791,
+      "clean": 7330156,
+      "valid": 15468234
+     }
+    },
+    "max_relative_error": 0.08972477613356347
+   },
+   {
+    "index": 64,
+    "grid_size": "round",
+    "label_and_mask_reduction": "area_half",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "canvas",
+    "metric": "euclidean",
+    "median_population": "mask",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 243825,
+      "clean": 2016289,
+      "valid": 4274218
+     },
+     "PHerc0500P2": {
+      "ink": 987791,
+      "clean": 7330156,
+      "valid": 15468234
+     }
+    },
+    "max_relative_error": 0.08972477613356347
+   },
+   {
+    "index": 65,
+    "grid_size": "round",
+    "label_and_mask_reduction": "area_half",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "canvas",
+    "metric": "euclidean",
+    "median_population": "region_non_ink",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 243825,
+      "clean": 1950839,
+      "valid": 4274218
+     },
+     "PHerc0500P2": {
+      "ink": 987791,
+      "clean": 7015772,
+      "valid": 15468234
+     }
+    },
+    "max_relative_error": 0.12876568685634016
+   },
+   {
+    "index": 66,
+    "grid_size": "round",
+    "label_and_mask_reduction": "area_half",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "canvas",
+    "metric": "taxicab",
+    "median_population": "region",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 246219,
+      "clean": 1961239,
+      "valid": 4290100
+     },
+     "PHerc0500P2": {
+      "ink": 998042,
+      "clean": 7383006,
+      "valid": 15564291
+     }
+    },
+    "max_relative_error": 0.0831617445171366
+   },
+   {
+    "index": 67,
+    "grid_size": "round",
+    "label_and_mask_reduction": "area_half",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "canvas",
+    "metric": "taxicab",
+    "median_population": "mask",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 246219,
+      "clean": 2027192,
+      "valid": 4290100
+     },
+     "PHerc0500P2": {
+      "ink": 998042,
+      "clean": 7383006,
+      "valid": 15564291
+     }
+    },
+    "max_relative_error": 0.0831617445171366
+   },
+   {
+    "index": 68,
+    "grid_size": "round",
+    "label_and_mask_reduction": "area_half",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "canvas",
+    "metric": "taxicab",
+    "median_population": "region_non_ink",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 246219,
+      "clean": 1961239,
+      "valid": 4290100
+     },
+     "PHerc0500P2": {
+      "ink": 998042,
+      "clean": 7066618,
+      "valid": 15564291
+     }
+    },
+    "max_relative_error": 0.12245151645768658
+   },
+   {
+    "index": 69,
+    "grid_size": "round",
+    "label_and_mask_reduction": "area_half",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "canvas",
+    "metric": "chessboard",
+    "median_population": "region",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 240523,
+      "clean": 1931685,
+      "valid": 4246371
+     },
+     "PHerc0500P2": {
+      "ink": 974662,
+      "clean": 7258973,
+      "valid": 15371970
+     }
+    },
+    "max_relative_error": 0.0985644408365363
+   },
+   {
+    "index": 70,
+    "grid_size": "round",
+    "label_and_mask_reduction": "area_half",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "canvas",
+    "metric": "chessboard",
+    "median_population": "mask",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 240523,
+      "clean": 1996372,
+      "valid": 4246371
+     },
+     "PHerc0500P2": {
+      "ink": 974662,
+      "clean": 7258973,
+      "valid": 15371970
+     }
+    },
+    "max_relative_error": 0.0985644408365363
+   },
+   {
+    "index": 71,
+    "grid_size": "round",
+    "label_and_mask_reduction": "area_half",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "canvas",
+    "metric": "chessboard",
+    "median_population": "region_non_ink",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 240523,
+      "clean": 1862986,
+      "valid": 4246371
+     },
+     "PHerc0500P2": {
+      "ink": 974662,
+      "clean": 6948006,
+      "valid": 15371970
+     }
+    },
+    "max_relative_error": 0.1371810208302055
+   },
+   {
+    "index": 72,
+    "grid_size": "round",
+    "label_and_mask_reduction": "any",
+    "infrared_reduction": "area",
+    "morphology_grid": "grid",
+    "metric": "euclidean",
+    "median_population": "region",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 248410,
+      "clean": 1975819,
+      "valid": 4293192
+     },
+     "PHerc0500P2": {
+      "ink": 1009949,
+      "clean": 7660526,
+      "valid": 15847638
+     }
+    },
+    "max_relative_error": 0.04869868805184261
+   },
+   {
+    "index": 73,
+    "grid_size": "round",
+    "label_and_mask_reduction": "any",
+    "infrared_reduction": "area",
+    "morphology_grid": "grid",
+    "metric": "euclidean",
+    "median_population": "mask",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 248410,
+      "clean": 2029993,
+      "valid": 4293192
+     },
+     "PHerc0500P2": {
+      "ink": 1009949,
+      "clean": 7660526,
+      "valid": 15847638
+     }
+    },
+    "max_relative_error": 0.04869868805184261
+   },
+   {
+    "index": 74,
+    "grid_size": "round",
+    "label_and_mask_reduction": "any",
+    "infrared_reduction": "area",
+    "morphology_grid": "grid",
+    "metric": "euclidean",
+    "median_population": "region_non_ink",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 248410,
+      "clean": 1962945,
+      "valid": 4293192
+     },
+     "PHerc0500P2": {
+      "ink": 1009949,
+      "clean": 7302671,
+      "valid": 15847638
+     }
+    },
+    "max_relative_error": 0.09313792512083864
+   },
+   {
+    "index": 75,
+    "grid_size": "round",
+    "label_and_mask_reduction": "any",
+    "infrared_reduction": "area",
+    "morphology_grid": "grid",
+    "metric": "taxicab",
+    "median_population": "region",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 248410,
+      "clean": 1986709,
+      "valid": 4306455
+     },
+     "PHerc0500P2": {
+      "ink": 1010316,
+      "clean": 7691754,
+      "valid": 15882444
+     }
+    },
+    "max_relative_error": 0.044820724923786255
+   },
+   {
+    "index": 76,
+    "grid_size": "round",
+    "label_and_mask_reduction": "any",
+    "infrared_reduction": "area",
+    "morphology_grid": "grid",
+    "metric": "taxicab",
+    "median_population": "mask",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 248410,
+      "clean": 2041272,
+      "valid": 4306455
+     },
+     "PHerc0500P2": {
+      "ink": 1010316,
+      "clean": 7691754,
+      "valid": 15882444
+     }
+    },
+    "max_relative_error": 0.044820724923786255
+   },
+   {
+    "index": 77,
+    "grid_size": "round",
+    "label_and_mask_reduction": "any",
+    "infrared_reduction": "area",
+    "morphology_grid": "grid",
+    "metric": "taxicab",
+    "median_population": "region_non_ink",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 248410,
+      "clean": 1975308,
+      "valid": 4306455
+     },
+     "PHerc0500P2": {
+      "ink": 1010316,
+      "clean": 7332194,
+      "valid": 15882444
+     }
+    },
+    "max_relative_error": 0.08947169271948063
+   },
+   {
+    "index": 78,
+    "grid_size": "round",
+    "label_and_mask_reduction": "any",
+    "infrared_reduction": "area",
+    "morphology_grid": "grid",
+    "metric": "chessboard",
+    "median_population": "region",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 242072,
+      "clean": 1957703,
+      "valid": 4262006
+     },
+     "PHerc0500P2": {
+      "ink": 986836,
+      "clean": 7600751,
+      "valid": 15781609
+     }
+    },
+    "max_relative_error": 0.056121681710724666
+   },
+   {
+    "index": 79,
+    "grid_size": "round",
+    "label_and_mask_reduction": "any",
+    "infrared_reduction": "area",
+    "morphology_grid": "grid",
+    "metric": "chessboard",
+    "median_population": "mask",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 242072,
+      "clean": 2011270,
+      "valid": 4262006
+     },
+     "PHerc0500P2": {
+      "ink": 986836,
+      "clean": 7600751,
+      "valid": 15781609
+     }
+    },
+    "max_relative_error": 0.056121681710724666
+   },
+   {
+    "index": 80,
+    "grid_size": "round",
+    "label_and_mask_reduction": "any",
+    "infrared_reduction": "area",
+    "morphology_grid": "grid",
+    "metric": "chessboard",
+    "median_population": "region_non_ink",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 242072,
+      "clean": 1935124,
+      "valid": 4262006
+     },
+     "PHerc0500P2": {
+      "ink": 986836,
+      "clean": 7245672,
+      "valid": 15781609
+     }
+    },
+    "max_relative_error": 0.10021618886927224
+   },
+   {
+    "index": 81,
+    "grid_size": "round",
+    "label_and_mask_reduction": "any",
+    "infrared_reduction": "area",
+    "morphology_grid": "canvas",
+    "metric": "euclidean",
+    "median_population": "region",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 247754,
+      "clean": 1974583,
+      "valid": 4280740
+     },
+     "PHerc0500P2": {
+      "ink": 1003360,
+      "clean": 7498573,
+      "valid": 15494034
+     }
+    },
+    "max_relative_error": 0.06881037507880916
+   },
+   {
+    "index": 82,
+    "grid_size": "round",
+    "label_and_mask_reduction": "any",
+    "infrared_reduction": "area",
+    "morphology_grid": "canvas",
+    "metric": "euclidean",
+    "median_population": "mask",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 247754,
+      "clean": 2028697,
+      "valid": 4280740
+     },
+     "PHerc0500P2": {
+      "ink": 1003360,
+      "clean": 7498573,
+      "valid": 15494034
+     }
+    },
+    "max_relative_error": 0.06881037507880916
+   },
+   {
+    "index": 83,
+    "grid_size": "round",
+    "label_and_mask_reduction": "any",
+    "infrared_reduction": "area",
+    "morphology_grid": "canvas",
+    "metric": "euclidean",
+    "median_population": "region_non_ink",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 247754,
+      "clean": 1959139,
+      "valid": 4280740
+     },
+     "PHerc0500P2": {
+      "ink": 1003360,
+      "clean": 7145315,
+      "valid": 15494034
+     }
+    },
+    "max_relative_error": 0.11267874637030822
+   },
+   {
+    "index": 84,
+    "grid_size": "round",
+    "label_and_mask_reduction": "any",
+    "infrared_reduction": "area",
+    "morphology_grid": "canvas",
+    "metric": "taxicab",
+    "median_population": "region",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 250176,
+      "clean": 1985420,
+      "valid": 4297394
+     },
+     "PHerc0500P2": {
+      "ink": 1013786,
+      "clean": 7555867,
+      "valid": 15596559
+     }
+    },
+    "max_relative_error": 0.061695477568278194
+   },
+   {
+    "index": 85,
+    "grid_size": "round",
+    "label_and_mask_reduction": "any",
+    "infrared_reduction": "area",
+    "morphology_grid": "canvas",
+    "metric": "taxicab",
+    "median_population": "mask",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 250176,
+      "clean": 2039961,
+      "valid": 4297394
+     },
+     "PHerc0500P2": {
+      "ink": 1013786,
+      "clean": 7555867,
+      "valid": 15596559
+     }
+    },
+    "max_relative_error": 0.061695477568278194
+   },
+   {
+    "index": 86,
+    "grid_size": "round",
+    "label_and_mask_reduction": "any",
+    "infrared_reduction": "area",
+    "morphology_grid": "canvas",
+    "metric": "taxicab",
+    "median_population": "region_non_ink",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 250176,
+      "clean": 1972472,
+      "valid": 4297394
+     },
+     "PHerc0500P2": {
+      "ink": 1013786,
+      "clean": 7200028,
+      "valid": 15596559
+     }
+    },
+    "max_relative_error": 0.10588436323256814
+   },
+   {
+    "index": 87,
+    "grid_size": "round",
+    "label_and_mask_reduction": "any",
+    "infrared_reduction": "area",
+    "morphology_grid": "canvas",
+    "metric": "chessboard",
+    "median_population": "region",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 244478,
+      "clean": 1954703,
+      "valid": 4251775
+     },
+     "PHerc0500P2": {
+      "ink": 990035,
+      "clean": 7423297,
+      "valid": 15390871
+     }
+    },
+    "max_relative_error": 0.07815831770810243
+   },
+   {
+    "index": 88,
+    "grid_size": "round",
+    "label_and_mask_reduction": "any",
+    "infrared_reduction": "area",
+    "morphology_grid": "canvas",
+    "metric": "chessboard",
+    "median_population": "mask",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 244478,
+      "clean": 2008163,
+      "valid": 4251775
+     },
+     "PHerc0500P2": {
+      "ink": 990035,
+      "clean": 7423297,
+      "valid": 15390871
+     }
+    },
+    "max_relative_error": 0.07815831770810243
+   },
+   {
+    "index": 89,
+    "grid_size": "round",
+    "label_and_mask_reduction": "any",
+    "infrared_reduction": "area",
+    "morphology_grid": "canvas",
+    "metric": "chessboard",
+    "median_population": "region_non_ink",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 244478,
+      "clean": 1932179,
+      "valid": 4251775
+     },
+     "PHerc0500P2": {
+      "ink": 990035,
+      "clean": 7074218,
+      "valid": 15390871
+     }
+    },
+    "max_relative_error": 0.12150773140026284
+   },
+   {
+    "index": 90,
+    "grid_size": "round",
+    "label_and_mask_reduction": "any",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "grid",
+    "metric": "euclidean",
+    "median_population": "region",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 248410,
+      "clean": 1955650,
+      "valid": 4293192
+     },
+     "PHerc0500P2": {
+      "ink": 1009949,
+      "clean": 7505388,
+      "valid": 15847638
+     }
+    },
+    "max_relative_error": 0.06796407308323775
+   },
+   {
+    "index": 91,
+    "grid_size": "round",
+    "label_and_mask_reduction": "any",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "grid",
+    "metric": "euclidean",
+    "median_population": "mask",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 248410,
+      "clean": 2021343,
+      "valid": 4293192
+     },
+     "PHerc0500P2": {
+      "ink": 1009949,
+      "clean": 7505388,
+      "valid": 15847638
+     }
+    },
+    "max_relative_error": 0.06796407308323775
+   },
+   {
+    "index": 92,
+    "grid_size": "round",
+    "label_and_mask_reduction": "any",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "grid",
+    "metric": "euclidean",
+    "median_population": "region_non_ink",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 248410,
+      "clean": 1955650,
+      "valid": 4293192
+     },
+     "PHerc0500P2": {
+      "ink": 1009949,
+      "clean": 7186383,
+      "valid": 15847638
+     }
+    },
+    "max_relative_error": 0.10757882995737693
+   },
+   {
+    "index": 93,
+    "grid_size": "round",
+    "label_and_mask_reduction": "any",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "grid",
+    "metric": "taxicab",
+    "median_population": "region",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 248410,
+      "clean": 1966389,
+      "valid": 4306455
+     },
+     "PHerc0500P2": {
+      "ink": 1010316,
+      "clean": 7535746,
+      "valid": 15882444
+     }
+    },
+    "max_relative_error": 0.06419414850780752
+   },
+   {
+    "index": 94,
+    "grid_size": "round",
+    "label_and_mask_reduction": "any",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "grid",
+    "metric": "taxicab",
+    "median_population": "mask",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 248410,
+      "clean": 2032557,
+      "valid": 4306455
+     },
+     "PHerc0500P2": {
+      "ink": 1010316,
+      "clean": 7535746,
+      "valid": 15882444
+     }
+    },
+    "max_relative_error": 0.06419414850780752
+   },
+   {
+    "index": 95,
+    "grid_size": "round",
+    "label_and_mask_reduction": "any",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "grid",
+    "metric": "taxicab",
+    "median_population": "region_non_ink",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 248410,
+      "clean": 1966389,
+      "valid": 4306455
+     },
+     "PHerc0500P2": {
+      "ink": 1010316,
+      "clean": 7215389,
+      "valid": 15882444
+     }
+    },
+    "max_relative_error": 0.10397679977637261
+   },
+   {
+    "index": 96,
+    "grid_size": "round",
+    "label_and_mask_reduction": "any",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "grid",
+    "metric": "chessboard",
+    "median_population": "region",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 242072,
+      "clean": 1937784,
+      "valid": 4262006
+     },
+     "PHerc0500P2": {
+      "ink": 986836,
+      "clean": 7446998,
+      "valid": 15781609
+     }
+    },
+    "max_relative_error": 0.07521507433362876
+   },
+   {
+    "index": 97,
+    "grid_size": "round",
+    "label_and_mask_reduction": "any",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "grid",
+    "metric": "chessboard",
+    "median_population": "mask",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 242072,
+      "clean": 2002729,
+      "valid": 4262006
+     },
+     "PHerc0500P2": {
+      "ink": 986836,
+      "clean": 7446998,
+      "valid": 15781609
+     }
+    },
+    "max_relative_error": 0.07521507433362876
+   },
+   {
+    "index": 98,
+    "grid_size": "round",
+    "label_and_mask_reduction": "any",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "grid",
+    "metric": "chessboard",
+    "median_population": "region_non_ink",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 242072,
+      "clean": 1937784,
+      "valid": 4262006
+     },
+     "PHerc0500P2": {
+      "ink": 986836,
+      "clean": 7130240,
+      "valid": 15781609
+     }
+    },
+    "max_relative_error": 0.11455079370460595
+   },
+   {
+    "index": 99,
+    "grid_size": "round",
+    "label_and_mask_reduction": "any",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "canvas",
+    "metric": "euclidean",
+    "median_population": "region",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 247754,
+      "clean": 1954458,
+      "valid": 4280740
+     },
+     "PHerc0500P2": {
+      "ink": 1003360,
+      "clean": 7345728,
+      "valid": 15494034
+     }
+    },
+    "max_relative_error": 0.0877910102238
+   },
+   {
+    "index": 100,
+    "grid_size": "round",
+    "label_and_mask_reduction": "any",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "canvas",
+    "metric": "euclidean",
+    "median_population": "mask",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 247754,
+      "clean": 2020061,
+      "valid": 4280740
+     },
+     "PHerc0500P2": {
+      "ink": 1003360,
+      "clean": 7345728,
+      "valid": 15494034
+     }
+    },
+    "max_relative_error": 0.0877910102238
+   },
+   {
+    "index": 101,
+    "grid_size": "round",
+    "label_and_mask_reduction": "any",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "canvas",
+    "metric": "euclidean",
+    "median_population": "region_non_ink",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 247754,
+      "clean": 1954458,
+      "valid": 4280740
+     },
+     "PHerc0500P2": {
+      "ink": 1003360,
+      "clean": 7030682,
+      "valid": 15494034
+     }
+    },
+    "max_relative_error": 0.12691412959236806
+   },
+   {
+    "index": 102,
+    "grid_size": "round",
+    "label_and_mask_reduction": "any",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "canvas",
+    "metric": "taxicab",
+    "median_population": "region",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 250176,
+      "clean": 1965113,
+      "valid": 4297394
+     },
+     "PHerc0500P2": {
+      "ink": 1013786,
+      "clean": 7401713,
+      "valid": 15596559
+     }
+    },
+    "max_relative_error": 0.08083866727118583
+   },
+   {
+    "index": 103,
+    "grid_size": "round",
+    "label_and_mask_reduction": "any",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "canvas",
+    "metric": "taxicab",
+    "median_population": "mask",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 250176,
+      "clean": 2031250,
+      "valid": 4297394
+     },
+     "PHerc0500P2": {
+      "ink": 1013786,
+      "clean": 7401713,
+      "valid": 15596559
+     }
+    },
+    "max_relative_error": 0.08083866727118583
+   },
+   {
+    "index": 104,
+    "grid_size": "round",
+    "label_and_mask_reduction": "any",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "canvas",
+    "metric": "taxicab",
+    "median_population": "region_non_ink",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 250176,
+      "clean": 1965113,
+      "valid": 4297394
+     },
+     "PHerc0500P2": {
+      "ink": 1013786,
+      "clean": 7084579,
+      "valid": 15596559
+     }
+    },
+    "max_relative_error": 0.12022107916605662
+   },
+   {
+    "index": 105,
+    "grid_size": "round",
+    "label_and_mask_reduction": "any",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "canvas",
+    "metric": "chessboard",
+    "median_population": "region",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 244478,
+      "clean": 1934830,
+      "valid": 4251775
+     },
+     "PHerc0500P2": {
+      "ink": 990035,
+      "clean": 7272529,
+      "valid": 15390871
+     }
+    },
+    "max_relative_error": 0.09688102633147892
+   },
+   {
+    "index": 106,
+    "grid_size": "round",
+    "label_and_mask_reduction": "any",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "canvas",
+    "metric": "chessboard",
+    "median_population": "mask",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 244478,
+      "clean": 1999647,
+      "valid": 4251775
+     },
+     "PHerc0500P2": {
+      "ink": 990035,
+      "clean": 7272529,
+      "valid": 15390871
+     }
+    },
+    "max_relative_error": 0.09688102633147892
+   },
+   {
+    "index": 107,
+    "grid_size": "round",
+    "label_and_mask_reduction": "any",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "canvas",
+    "metric": "chessboard",
+    "median_population": "region_non_ink",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 244478,
+      "clean": 1866003,
+      "valid": 4251775
+     },
+     "PHerc0500P2": {
+      "ink": 990035,
+      "clean": 6960911,
+      "valid": 15390871
+     }
+    },
+    "max_relative_error": 0.13557844896625112
+   },
+   {
+    "index": 108,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "nearest",
+    "infrared_reduction": "area",
+    "morphology_grid": "grid",
+    "metric": "euclidean",
+    "median_population": "region",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 243868,
+      "clean": 1973934,
+      "valid": 4277387
+     },
+     "PHerc0500P2": {
+      "ink": 991056,
+      "clean": 7571827,
+      "valid": 15663279
+     }
+    },
+    "max_relative_error": 0.05971352894768835
+   },
+   {
+    "index": 109,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "nearest",
+    "infrared_reduction": "area",
+    "morphology_grid": "grid",
+    "metric": "euclidean",
+    "median_population": "mask",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 243868,
+      "clean": 2026425,
+      "valid": 4277387
+     },
+     "PHerc0500P2": {
+      "ink": 991056,
+      "clean": 7571827,
+      "valid": 15663279
+     }
+    },
+    "max_relative_error": 0.05971352894768835
+   },
+   {
+    "index": 110,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "nearest",
+    "infrared_reduction": "area",
+    "morphology_grid": "grid",
+    "metric": "euclidean",
+    "median_population": "region_non_ink",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 243868,
+      "clean": 1956359,
+      "valid": 4277387
+     },
+     "PHerc0500P2": {
+      "ink": 991056,
+      "clean": 7216254,
+      "valid": 15663279
+     }
+    },
+    "max_relative_error": 0.10386938213496846
+   },
+   {
+    "index": 111,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "nearest",
+    "infrared_reduction": "area",
+    "morphology_grid": "grid",
+    "metric": "taxicab",
+    "median_population": "region",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 243868,
+      "clean": 1984828,
+      "valid": 4290796
+     },
+     "PHerc0500P2": {
+      "ink": 991815,
+      "clean": 7613228,
+      "valid": 15721428
+     }
+    },
+    "max_relative_error": 0.05457225984737257
+   },
+   {
+    "index": 112,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "nearest",
+    "infrared_reduction": "area",
+    "morphology_grid": "grid",
+    "metric": "taxicab",
+    "median_population": "mask",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 243868,
+      "clean": 2037685,
+      "valid": 4290796
+     },
+     "PHerc0500P2": {
+      "ink": 991815,
+      "clean": 7613228,
+      "valid": 15721428
+     }
+    },
+    "max_relative_error": 0.05457225984737257
+   },
+   {
+    "index": 113,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "nearest",
+    "infrared_reduction": "area",
+    "morphology_grid": "grid",
+    "metric": "taxicab",
+    "median_population": "region_non_ink",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 243868,
+      "clean": 1970886,
+      "valid": 4290796
+     },
+     "PHerc0500P2": {
+      "ink": 991815,
+      "clean": 7255581,
+      "valid": 15721428
+     }
+    },
+    "max_relative_error": 0.09898566700953385
+   },
+   {
+    "index": 114,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "nearest",
+    "infrared_reduction": "area",
+    "morphology_grid": "grid",
+    "metric": "chessboard",
+    "median_population": "region",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 237519,
+      "clean": 1955914,
+      "valid": 4246227
+     },
+     "PHerc0500P2": {
+      "ink": 967469,
+      "clean": 7503665,
+      "valid": 15574075
+     }
+    },
+    "max_relative_error": 0.06817803909033526
+   },
+   {
+    "index": 115,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "nearest",
+    "infrared_reduction": "area",
+    "morphology_grid": "grid",
+    "metric": "chessboard",
+    "median_population": "mask",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 237519,
+      "clean": 2007842,
+      "valid": 4246227
+     },
+     "PHerc0500P2": {
+      "ink": 967469,
+      "clean": 7503665,
+      "valid": 15574075
+     }
+    },
+    "max_relative_error": 0.06817803909033526
+   },
+   {
+    "index": 116,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "nearest",
+    "infrared_reduction": "area",
+    "morphology_grid": "grid",
+    "metric": "chessboard",
+    "median_population": "region_non_ink",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 237519,
+      "clean": 1933342,
+      "valid": 4246227
+     },
+     "PHerc0500P2": {
+      "ink": 967469,
+      "clean": 7151305,
+      "valid": 15574075
+     }
+    },
+    "max_relative_error": 0.11193489472636504
+   },
+   {
+    "index": 117,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "nearest",
+    "infrared_reduction": "area",
+    "morphology_grid": "canvas",
+    "metric": "euclidean",
+    "median_population": "region",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 243138,
+      "clean": 1969741,
+      "valid": 4271614
+     },
+     "PHerc0500P2": {
+      "ink": 985880,
+      "clean": 7479704,
+      "valid": 15463612
+     }
+    },
+    "max_relative_error": 0.07115356984835237
+   },
+   {
+    "index": 118,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "nearest",
+    "infrared_reduction": "area",
+    "morphology_grid": "canvas",
+    "metric": "euclidean",
+    "median_population": "mask",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 243138,
+      "clean": 2022089,
+      "valid": 4271614
+     },
+     "PHerc0500P2": {
+      "ink": 985880,
+      "clean": 7479704,
+      "valid": 15463612
+     }
+    },
+    "max_relative_error": 0.07115356984835237
+   },
+   {
+    "index": 119,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "nearest",
+    "infrared_reduction": "area",
+    "morphology_grid": "canvas",
+    "metric": "euclidean",
+    "median_population": "region_non_ink",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 243138,
+      "clean": 1952223,
+      "valid": 4271614
+     },
+     "PHerc0500P2": {
+      "ink": 985880,
+      "clean": 7127649,
+      "valid": 15463612
+     }
+    },
+    "max_relative_error": 0.11487254989984082
+   },
+   {
+    "index": 120,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "nearest",
+    "infrared_reduction": "area",
+    "morphology_grid": "canvas",
+    "metric": "taxicab",
+    "median_population": "region",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 245540,
+      "clean": 1980389,
+      "valid": 4287616
+     },
+     "PHerc0500P2": {
+      "ink": 996164,
+      "clean": 7534321,
+      "valid": 15560306
+     }
+    },
+    "max_relative_error": 0.06437110820607447
+   },
+   {
+    "index": 121,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "nearest",
+    "infrared_reduction": "area",
+    "morphology_grid": "canvas",
+    "metric": "taxicab",
+    "median_population": "mask",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 245540,
+      "clean": 2033112,
+      "valid": 4287616
+     },
+     "PHerc0500P2": {
+      "ink": 996164,
+      "clean": 7534321,
+      "valid": 15560306
+     }
+    },
+    "max_relative_error": 0.06437110820607447
+   },
+   {
+    "index": 122,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "nearest",
+    "infrared_reduction": "area",
+    "morphology_grid": "canvas",
+    "metric": "taxicab",
+    "median_population": "region_non_ink",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 245540,
+      "clean": 1966495,
+      "valid": 4287616
+     },
+     "PHerc0500P2": {
+      "ink": 996164,
+      "clean": 7179731,
+      "valid": 15560306
+     }
+    },
+    "max_relative_error": 0.10840489024711149
+   },
+   {
+    "index": 123,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "nearest",
+    "infrared_reduction": "area",
+    "morphology_grid": "canvas",
+    "metric": "chessboard",
+    "median_population": "region",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 239859,
+      "clean": 1950104,
+      "valid": 4243416
+     },
+     "PHerc0500P2": {
+      "ink": 972734,
+      "clean": 7404457,
+      "valid": 15363220
+     }
+    },
+    "max_relative_error": 0.0804979111925581
+   },
+   {
+    "index": 124,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "nearest",
+    "infrared_reduction": "area",
+    "morphology_grid": "canvas",
+    "metric": "chessboard",
+    "median_population": "mask",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 239859,
+      "clean": 2001841,
+      "valid": 4243416
+     },
+     "PHerc0500P2": {
+      "ink": 972734,
+      "clean": 7404457,
+      "valid": 15363220
+     }
+    },
+    "max_relative_error": 0.0804979111925581
+   },
+   {
+    "index": 125,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "nearest",
+    "infrared_reduction": "area",
+    "morphology_grid": "canvas",
+    "metric": "chessboard",
+    "median_population": "region_non_ink",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 239859,
+      "clean": 1927617,
+      "valid": 4243416
+     },
+     "PHerc0500P2": {
+      "ink": 972734,
+      "clean": 7056623,
+      "valid": 15363220
+     }
+    },
+    "max_relative_error": 0.12369271799044318
+   },
+   {
+    "index": 126,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "nearest",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "grid",
+    "metric": "euclidean",
+    "median_population": "region",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 243868,
+      "clean": 1953595,
+      "valid": 4277387
+     },
+     "PHerc0500P2": {
+      "ink": 991056,
+      "clean": 7417635,
+      "valid": 15663279
+     }
+    },
+    "max_relative_error": 0.07886143757588311
+   },
+   {
+    "index": 127,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "nearest",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "grid",
+    "metric": "euclidean",
+    "median_population": "mask",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 243868,
+      "clean": 2019467,
+      "valid": 4277387
+     },
+     "PHerc0500P2": {
+      "ink": 991056,
+      "clean": 7417635,
+      "valid": 15663279
+     }
+    },
+    "max_relative_error": 0.07886143757588311
+   },
+   {
+    "index": 128,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "nearest",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "grid",
+    "metric": "euclidean",
+    "median_population": "region_non_ink",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 243868,
+      "clean": 1953595,
+      "valid": 4277387
+     },
+     "PHerc0500P2": {
+      "ink": 991056,
+      "clean": 7100334,
+      "valid": 15663279
+     }
+    },
+    "max_relative_error": 0.11826458790556835
+   },
+   {
+    "index": 129,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "nearest",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "grid",
+    "metric": "taxicab",
+    "median_population": "region",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 243868,
+      "clean": 1964308,
+      "valid": 4290796
+     },
+     "PHerc0500P2": {
+      "ink": 991815,
+      "clean": 7457937,
+      "valid": 15721428
+     }
+    },
+    "max_relative_error": 0.07385664476216058
+   },
+   {
+    "index": 130,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "nearest",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "grid",
+    "metric": "taxicab",
+    "median_population": "mask",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 243868,
+      "clean": 2030682,
+      "valid": 4290796
+     },
+     "PHerc0500P2": {
+      "ink": 991815,
+      "clean": 7457937,
+      "valid": 15721428
+     }
+    },
+    "max_relative_error": 0.07385664476216058
+   },
+   {
+    "index": 131,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "nearest",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "grid",
+    "metric": "taxicab",
+    "median_population": "region_non_ink",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 243868,
+      "clean": 1964308,
+      "valid": 4290796
+     },
+     "PHerc0500P2": {
+      "ink": 991815,
+      "clean": 7138986,
+      "valid": 15721428
+     }
+    },
+    "max_relative_error": 0.11346469579510228
+   },
+   {
+    "index": 132,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "nearest",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "grid",
+    "metric": "chessboard",
+    "median_population": "region",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 237519,
+      "clean": 1935812,
+      "valid": 4246227
+     },
+     "PHerc0500P2": {
+      "ink": 967469,
+      "clean": 7351103,
+      "valid": 15574075
+     }
+    },
+    "max_relative_error": 0.0871235306601615
+   },
+   {
+    "index": 133,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "nearest",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "grid",
+    "metric": "chessboard",
+    "median_population": "mask",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 237519,
+      "clean": 2000969,
+      "valid": 4246227
+     },
+     "PHerc0500P2": {
+      "ink": 967469,
+      "clean": 7351103,
+      "valid": 15574075
+     }
+    },
+    "max_relative_error": 0.0871235306601615
+   },
+   {
+    "index": 134,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "nearest",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "grid",
+    "metric": "chessboard",
+    "median_population": "region_non_ink",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 237519,
+      "clean": 1866844,
+      "valid": 4246227
+     },
+     "PHerc0500P2": {
+      "ink": 967469,
+      "clean": 7036430,
+      "valid": 15574075
+     }
+    },
+    "max_relative_error": 0.12620033005156917
+   },
+   {
+    "index": 135,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "nearest",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "canvas",
+    "metric": "euclidean",
+    "median_population": "region",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 243138,
+      "clean": 1949459,
+      "valid": 4271614
+     },
+     "PHerc0500P2": {
+      "ink": 985880,
+      "clean": 7327243,
+      "valid": 15463612
+     }
+    },
+    "max_relative_error": 0.09008651901149443
+   },
+   {
+    "index": 136,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "nearest",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "canvas",
+    "metric": "euclidean",
+    "median_population": "mask",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 243138,
+      "clean": 2015151,
+      "valid": 4271614
+     },
+     "PHerc0500P2": {
+      "ink": 985880,
+      "clean": 7327243,
+      "valid": 15463612
+     }
+    },
+    "max_relative_error": 0.09008651901149443
+   },
+   {
+    "index": 137,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "nearest",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "canvas",
+    "metric": "euclidean",
+    "median_population": "region_non_ink",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 243138,
+      "clean": 1949459,
+      "valid": 4271614
+     },
+     "PHerc0500P2": {
+      "ink": 985880,
+      "clean": 7013018,
+      "valid": 15463612
+     }
+    },
+    "max_relative_error": 0.12910768475741186
+   },
+   {
+    "index": 138,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "nearest",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "canvas",
+    "metric": "taxicab",
+    "median_population": "region",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 245540,
+      "clean": 1959931,
+      "valid": 4287616
+     },
+     "PHerc0500P2": {
+      "ink": 996164,
+      "clean": 7380552,
+      "valid": 15560306
+     }
+    },
+    "max_relative_error": 0.08346648774488893
+   },
+   {
+    "index": 139,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "nearest",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "canvas",
+    "metric": "taxicab",
+    "median_population": "mask",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 245540,
+      "clean": 2026125,
+      "valid": 4287616
+     },
+     "PHerc0500P2": {
+      "ink": 996164,
+      "clean": 7380552,
+      "valid": 15560306
+     }
+    },
+    "max_relative_error": 0.08346648774488893
+   },
+   {
+    "index": 140,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "nearest",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "canvas",
+    "metric": "taxicab",
+    "median_population": "region_non_ink",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 245540,
+      "clean": 1959931,
+      "valid": 4287616
+     },
+     "PHerc0500P2": {
+      "ink": 996164,
+      "clean": 7064285,
+      "valid": 15560306
+     }
+    },
+    "max_relative_error": 0.12274123363386678
+   },
+   {
+    "index": 141,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "nearest",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "canvas",
+    "metric": "chessboard",
+    "median_population": "region",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 239859,
+      "clean": 1930076,
+      "valid": 4243416
+     },
+     "PHerc0500P2": {
+      "ink": 972734,
+      "clean": 7254130,
+      "valid": 15363220
+     }
+    },
+    "max_relative_error": 0.09916585544615514
+   },
+   {
+    "index": 142,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "nearest",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "canvas",
+    "metric": "chessboard",
+    "median_population": "mask",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 239859,
+      "clean": 1994993,
+      "valid": 4243416
+     },
+     "PHerc0500P2": {
+      "ink": 972734,
+      "clean": 7254130,
+      "valid": 15363220
+     }
+    },
+    "max_relative_error": 0.09916585544615514
+   },
+   {
+    "index": 143,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "nearest",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "canvas",
+    "metric": "chessboard",
+    "median_population": "region_non_ink",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 239859,
+      "clean": 1861355,
+      "valid": 4243416
+     },
+     "PHerc0500P2": {
+      "ink": 972734,
+      "clean": 6943364,
+      "valid": 15363220
+     }
+    },
+    "max_relative_error": 0.13775747480870035
+   },
+   {
+    "index": 144,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "area_half",
+    "infrared_reduction": "area",
+    "morphology_grid": "grid",
+    "metric": "euclidean",
+    "median_population": "region",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 244399,
+      "clean": 1974173,
+      "valid": 4280140
+     },
+     "PHerc0500P2": {
+      "ink": 994040,
+      "clean": 7626061,
+      "valid": 15770274
+     }
+    },
+    "max_relative_error": 0.052978629105014836
+   },
+   {
+    "index": 145,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "area_half",
+    "infrared_reduction": "area",
+    "morphology_grid": "grid",
+    "metric": "euclidean",
+    "median_population": "mask",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 244399,
+      "clean": 2026676,
+      "valid": 4280140
+     },
+     "PHerc0500P2": {
+      "ink": 994040,
+      "clean": 7626061,
+      "valid": 15770274
+     }
+    },
+    "max_relative_error": 0.052978629105014836
+   },
+   {
+    "index": 146,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "area_half",
+    "infrared_reduction": "area",
+    "morphology_grid": "grid",
+    "metric": "euclidean",
+    "median_population": "region_non_ink",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 244399,
+      "clean": 1958542,
+      "valid": 4280140
+     },
+     "PHerc0500P2": {
+      "ink": 994040,
+      "clean": 7269012,
+      "valid": 15770274
+     }
+    },
+    "max_relative_error": 0.09731777528502619
+   },
+   {
+    "index": 147,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "area_half",
+    "infrared_reduction": "area",
+    "morphology_grid": "grid",
+    "metric": "taxicab",
+    "median_population": "region",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 244399,
+      "clean": 1985033,
+      "valid": 4293408
+     },
+     "PHerc0500P2": {
+      "ink": 994519,
+      "clean": 7659464,
+      "valid": 15812305
+     }
+    },
+    "max_relative_error": 0.048830569595393135
+   },
+   {
+    "index": 148,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "area_half",
+    "infrared_reduction": "area",
+    "morphology_grid": "grid",
+    "metric": "taxicab",
+    "median_population": "mask",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 244399,
+      "clean": 2037898,
+      "valid": 4293408
+     },
+     "PHerc0500P2": {
+      "ink": 994519,
+      "clean": 7659464,
+      "valid": 15812305
+     }
+    },
+    "max_relative_error": 0.048830569595393135
+   },
+   {
+    "index": 149,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "area_half",
+    "infrared_reduction": "area",
+    "morphology_grid": "grid",
+    "metric": "taxicab",
+    "median_population": "region_non_ink",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 244399,
+      "clean": 1971892,
+      "valid": 4293408
+     },
+     "PHerc0500P2": {
+      "ink": 994519,
+      "clean": 7300588,
+      "valid": 15812305
+     }
+    },
+    "max_relative_error": 0.09339659673591938
+   },
+   {
+    "index": 150,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "area_half",
+    "infrared_reduction": "area",
+    "morphology_grid": "grid",
+    "metric": "chessboard",
+    "median_population": "region",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 238027,
+      "clean": 1956130,
+      "valid": 4249001
+     },
+     "PHerc0500P2": {
+      "ink": 970651,
+      "clean": 7564863,
+      "valid": 15697213
+     }
+    },
+    "max_relative_error": 0.060578334097675046
+   },
+   {
+    "index": 151,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "area_half",
+    "infrared_reduction": "area",
+    "morphology_grid": "grid",
+    "metric": "chessboard",
+    "median_population": "mask",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 238027,
+      "clean": 2008056,
+      "valid": 4249001
+     },
+     "PHerc0500P2": {
+      "ink": 970651,
+      "clean": 7564863,
+      "valid": 15697213
+     }
+    },
+    "max_relative_error": 0.060578334097675046
+   },
+   {
+    "index": 152,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "area_half",
+    "infrared_reduction": "area",
+    "morphology_grid": "grid",
+    "metric": "chessboard",
+    "median_population": "region_non_ink",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 238027,
+      "clean": 1933551,
+      "valid": 4249001
+     },
+     "PHerc0500P2": {
+      "ink": 970651,
+      "clean": 7210693,
+      "valid": 15697213
+     }
+    },
+    "max_relative_error": 0.10455995959606497
+   },
+   {
+    "index": 153,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "area_half",
+    "infrared_reduction": "area",
+    "morphology_grid": "canvas",
+    "metric": "euclidean",
+    "median_population": "region",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 243580,
+      "clean": 1970109,
+      "valid": 4272399
+     },
+     "PHerc0500P2": {
+      "ink": 987585,
+      "clean": 7481405,
+      "valid": 15466059
+     }
+    },
+    "max_relative_error": 0.07094233585063162
+   },
+   {
+    "index": 154,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "area_half",
+    "infrared_reduction": "area",
+    "morphology_grid": "canvas",
+    "metric": "euclidean",
+    "median_population": "mask",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 243580,
+      "clean": 2022488,
+      "valid": 4272399
+     },
+     "PHerc0500P2": {
+      "ink": 987585,
+      "clean": 7481405,
+      "valid": 15466059
+     }
+    },
+    "max_relative_error": 0.07094233585063162
+   },
+   {
+    "index": 155,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "area_half",
+    "infrared_reduction": "area",
+    "morphology_grid": "canvas",
+    "metric": "euclidean",
+    "median_population": "region_non_ink",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 243580,
+      "clean": 1952581,
+      "valid": 4272399
+     },
+     "PHerc0500P2": {
+      "ink": 987585,
+      "clean": 7129250,
+      "valid": 15466059
+     }
+    },
+    "max_relative_error": 0.11467373412655983
+   },
+   {
+    "index": 156,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "area_half",
+    "infrared_reduction": "area",
+    "morphology_grid": "canvas",
+    "metric": "taxicab",
+    "median_population": "region",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 245988,
+      "clean": 1980677,
+      "valid": 4288219
+     },
+     "PHerc0500P2": {
+      "ink": 997861,
+      "clean": 7535697,
+      "valid": 15562041
+     }
+    },
+    "max_relative_error": 0.06420023343778301
+   },
+   {
+    "index": 157,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "area_half",
+    "infrared_reduction": "area",
+    "morphology_grid": "canvas",
+    "metric": "taxicab",
+    "median_population": "mask",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 245988,
+      "clean": 2033420,
+      "valid": 4288219
+     },
+     "PHerc0500P2": {
+      "ink": 997861,
+      "clean": 7535697,
+      "valid": 15562041
+     }
+    },
+    "max_relative_error": 0.06420023343778301
+   },
+   {
+    "index": 158,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "area_half",
+    "infrared_reduction": "area",
+    "morphology_grid": "canvas",
+    "metric": "taxicab",
+    "median_population": "region_non_ink",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 245988,
+      "clean": 1966776,
+      "valid": 4288219
+     },
+     "PHerc0500P2": {
+      "ink": 997861,
+      "clean": 7181030,
+      "valid": 15562041
+     }
+    },
+    "max_relative_error": 0.10824357751163867
+   },
+   {
+    "index": 159,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "area_half",
+    "infrared_reduction": "area",
+    "morphology_grid": "canvas",
+    "metric": "chessboard",
+    "median_population": "region",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 240312,
+      "clean": 1950613,
+      "valid": 4244533
+     },
+     "PHerc0500P2": {
+      "ink": 974493,
+      "clean": 7408438,
+      "valid": 15370040
+     }
+    },
+    "max_relative_error": 0.08000354167761023
+   },
+   {
+    "index": 160,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "area_half",
+    "infrared_reduction": "area",
+    "morphology_grid": "canvas",
+    "metric": "chessboard",
+    "median_population": "mask",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 240312,
+      "clean": 2002372,
+      "valid": 4244533
+     },
+     "PHerc0500P2": {
+      "ink": 974493,
+      "clean": 7408438,
+      "valid": 15370040
+     }
+    },
+    "max_relative_error": 0.08000354167761023
+   },
+   {
+    "index": 161,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "area_half",
+    "infrared_reduction": "area",
+    "morphology_grid": "canvas",
+    "metric": "chessboard",
+    "median_population": "region_non_ink",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 240312,
+      "clean": 1928115,
+      "valid": 4244533
+     },
+     "PHerc0500P2": {
+      "ink": 974493,
+      "clean": 7060468,
+      "valid": 15370040
+     }
+    },
+    "max_relative_error": 0.12321523726073341
+   },
+   {
+    "index": 162,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "area_half",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "grid",
+    "metric": "euclidean",
+    "median_population": "region",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 244399,
+      "clean": 1953829,
+      "valid": 4280140
+     },
+     "PHerc0500P2": {
+      "ink": 994040,
+      "clean": 7471102,
+      "valid": 15770274
+     }
+    },
+    "max_relative_error": 0.07222178551466275
+   },
+   {
+    "index": 163,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "area_half",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "grid",
+    "metric": "euclidean",
+    "median_population": "mask",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 244399,
+      "clean": 2019715,
+      "valid": 4280140
+     },
+     "PHerc0500P2": {
+      "ink": 994040,
+      "clean": 7471102,
+      "valid": 15770274
+     }
+    },
+    "max_relative_error": 0.07222178551466275
+   },
+   {
+    "index": 164,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "area_half",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "grid",
+    "metric": "euclidean",
+    "median_population": "region_non_ink",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 244399,
+      "clean": 1953829,
+      "valid": 4280140
+     },
+     "PHerc0500P2": {
+      "ink": 994040,
+      "clean": 7152555,
+      "valid": 15770274
+     }
+    },
+    "max_relative_error": 0.11177966692086772
+   },
+   {
+    "index": 165,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "area_half",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "grid",
+    "metric": "taxicab",
+    "median_population": "region",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 244399,
+      "clean": 1964505,
+      "valid": 4293408
+     },
+     "PHerc0500P2": {
+      "ink": 994519,
+      "clean": 7503543,
+      "valid": 15812305
+     }
+    },
+    "max_relative_error": 0.06819318932415179
+   },
+   {
+    "index": 166,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "area_half",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "grid",
+    "metric": "taxicab",
+    "median_population": "mask",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 244399,
+      "clean": 2030893,
+      "valid": 4293408
+     },
+     "PHerc0500P2": {
+      "ink": 994519,
+      "clean": 7503543,
+      "valid": 15812305
+     }
+    },
+    "max_relative_error": 0.06819318932415179
+   },
+   {
+    "index": 167,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "area_half",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "grid",
+    "metric": "taxicab",
+    "median_population": "region_non_ink",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 244399,
+      "clean": 1964505,
+      "valid": 4293408
+     },
+     "PHerc0500P2": {
+      "ink": 994519,
+      "clean": 7183538,
+      "valid": 15812305
+     }
+    },
+    "max_relative_error": 0.10793212844268883
+   },
+   {
+    "index": 168,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "area_half",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "grid",
+    "metric": "chessboard",
+    "median_population": "region",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 238027,
+      "clean": 1936024,
+      "valid": 4249001
+     },
+     "PHerc0500P2": {
+      "ink": 970651,
+      "clean": 7411361,
+      "valid": 15697213
+     }
+    },
+    "max_relative_error": 0.07964055697723528
+   },
+   {
+    "index": 169,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "area_half",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "grid",
+    "metric": "chessboard",
+    "median_population": "mask",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 238027,
+      "clean": 2001179,
+      "valid": 4249001
+     },
+     "PHerc0500P2": {
+      "ink": 970651,
+      "clean": 7411361,
+      "valid": 15697213
+     }
+    },
+    "max_relative_error": 0.07964055697723528
+   },
+   {
+    "index": 170,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "area_half",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "grid",
+    "metric": "chessboard",
+    "median_population": "region_non_ink",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 238027,
+      "clean": 1867044,
+      "valid": 4249001
+     },
+     "PHerc0500P2": {
+      "ink": 970651,
+      "clean": 7095153,
+      "valid": 15697213
+     }
+    },
+    "max_relative_error": 0.11890797611379365
+   },
+   {
+    "index": 171,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "area_half",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "canvas",
+    "metric": "euclidean",
+    "median_population": "region",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 243580,
+      "clean": 1949822,
+      "valid": 4272399
+     },
+     "PHerc0500P2": {
+      "ink": 987585,
+      "clean": 7328865,
+      "valid": 15466059
+     }
+    },
+    "max_relative_error": 0.0898850954110811
+   },
+   {
+    "index": 172,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "area_half",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "canvas",
+    "metric": "euclidean",
+    "median_population": "mask",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 243580,
+      "clean": 2015545,
+      "valid": 4272399
+     },
+     "PHerc0500P2": {
+      "ink": 987585,
+      "clean": 7328865,
+      "valid": 15466059
+     }
+    },
+    "max_relative_error": 0.0898850954110811
+   },
+   {
+    "index": 173,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "area_half",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "canvas",
+    "metric": "euclidean",
+    "median_population": "region_non_ink",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 243580,
+      "clean": 1949822,
+      "valid": 4272399
+     },
+     "PHerc0500P2": {
+      "ink": 987585,
+      "clean": 7014571,
+      "valid": 15466059
+     }
+    },
+    "max_relative_error": 0.12891482973186197
+   },
+   {
+    "index": 174,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "area_half",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "canvas",
+    "metric": "taxicab",
+    "median_population": "region",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 245988,
+      "clean": 1960212,
+      "valid": 4288219
+     },
+     "PHerc0500P2": {
+      "ink": 997861,
+      "clean": 7381865,
+      "valid": 15562041
+     }
+    },
+    "max_relative_error": 0.08330343645799455
+   },
+   {
+    "index": 175,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "area_half",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "canvas",
+    "metric": "taxicab",
+    "median_population": "mask",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 245988,
+      "clean": 2026431,
+      "valid": 4288219
+     },
+     "PHerc0500P2": {
+      "ink": 997861,
+      "clean": 7381865,
+      "valid": 15562041
+     }
+    },
+    "max_relative_error": 0.08330343645799455
+   },
+   {
+    "index": 176,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "area_half",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "canvas",
+    "metric": "taxicab",
+    "median_population": "region_non_ink",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 245988,
+      "clean": 1960212,
+      "valid": 4288219
+     },
+     "PHerc0500P2": {
+      "ink": 997861,
+      "clean": 7065536,
+      "valid": 15562041
+     }
+    },
+    "max_relative_error": 0.12258588164612506
+   },
+   {
+    "index": 177,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "area_half",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "canvas",
+    "metric": "chessboard",
+    "median_population": "region",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 240312,
+      "clean": 1930575,
+      "valid": 4244533
+     },
+     "PHerc0500P2": {
+      "ink": 974493,
+      "clean": 7258016,
+      "valid": 15370040
+     }
+    },
+    "max_relative_error": 0.09868328324442506
+   },
+   {
+    "index": 178,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "area_half",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "canvas",
+    "metric": "chessboard",
+    "median_population": "mask",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 240312,
+      "clean": 1995519,
+      "valid": 4244533
+     },
+     "PHerc0500P2": {
+      "ink": 974493,
+      "clean": 7258016,
+      "valid": 15370040
+     }
+    },
+    "max_relative_error": 0.09868328324442506
+   },
+   {
+    "index": 179,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "area_half",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "canvas",
+    "metric": "chessboard",
+    "median_population": "region_non_ink",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 240312,
+      "clean": 1861842,
+      "valid": 4244533
+     },
+     "PHerc0500P2": {
+      "ink": 974493,
+      "clean": 6947135,
+      "valid": 15370040
+     }
+    },
+    "max_relative_error": 0.13728918356507602
+   },
+   {
+    "index": 180,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "any",
+    "infrared_reduction": "area",
+    "morphology_grid": "grid",
+    "metric": "euclidean",
+    "median_population": "region",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 248099,
+      "clean": 1975183,
+      "valid": 4291476
+     },
+     "PHerc0500P2": {
+      "ink": 1009766,
+      "clean": 7658226,
+      "valid": 15844180
+     }
+    },
+    "max_relative_error": 0.04898430721395769
+   },
+   {
+    "index": 181,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "any",
+    "infrared_reduction": "area",
+    "morphology_grid": "grid",
+    "metric": "euclidean",
+    "median_population": "mask",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 248099,
+      "clean": 2029233,
+      "valid": 4291476
+     },
+     "PHerc0500P2": {
+      "ink": 1009766,
+      "clean": 7658226,
+      "valid": 15844180
+     }
+    },
+    "max_relative_error": 0.04898430721395769
+   },
+   {
+    "index": 182,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "any",
+    "infrared_reduction": "area",
+    "morphology_grid": "grid",
+    "metric": "euclidean",
+    "median_population": "region_non_ink",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 248099,
+      "clean": 1962141,
+      "valid": 4291476
+     },
+     "PHerc0500P2": {
+      "ink": 1009766,
+      "clean": 7300680,
+      "valid": 15844180
+     }
+    },
+    "max_relative_error": 0.09338517196943477
+   },
+   {
+    "index": 183,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "any",
+    "infrared_reduction": "area",
+    "morphology_grid": "grid",
+    "metric": "taxicab",
+    "median_population": "region",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 248099,
+      "clean": 1986075,
+      "valid": 4304635
+     },
+     "PHerc0500P2": {
+      "ink": 1010158,
+      "clean": 7689627,
+      "valid": 15879083
+     }
+    },
+    "max_relative_error": 0.0450848605576205
+   },
+   {
+    "index": 184,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "any",
+    "infrared_reduction": "area",
+    "morphology_grid": "grid",
+    "metric": "taxicab",
+    "median_population": "mask",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 248099,
+      "clean": 2040481,
+      "valid": 4304635
+     },
+     "PHerc0500P2": {
+      "ink": 1010158,
+      "clean": 7689627,
+      "valid": 15879083
+     }
+    },
+    "max_relative_error": 0.0450848605576205
+   },
+   {
+    "index": 185,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "any",
+    "infrared_reduction": "area",
+    "morphology_grid": "grid",
+    "metric": "taxicab",
+    "median_population": "region_non_ink",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 248099,
+      "clean": 1974474,
+      "valid": 4304635
+     },
+     "PHerc0500P2": {
+      "ink": 1010158,
+      "clean": 7330311,
+      "valid": 15879083
+     }
+    },
+    "max_relative_error": 0.0897055278856818
+   },
+   {
+    "index": 186,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "any",
+    "infrared_reduction": "area",
+    "morphology_grid": "grid",
+    "metric": "chessboard",
+    "median_population": "region",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 241802,
+      "clean": 1957076,
+      "valid": 4260523
+     },
+     "PHerc0500P2": {
+      "ink": 986690,
+      "clean": 7598233,
+      "valid": 15778017
+     }
+    },
+    "max_relative_error": 0.05643437260211848
+   },
+   {
+    "index": 187,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "any",
+    "infrared_reduction": "area",
+    "morphology_grid": "grid",
+    "metric": "chessboard",
+    "median_population": "mask",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 241802,
+      "clean": 2010522,
+      "valid": 4260523
+     },
+     "PHerc0500P2": {
+      "ink": 986690,
+      "clean": 7598233,
+      "valid": 15778017
+     }
+    },
+    "max_relative_error": 0.05643437260211848
+   },
+   {
+    "index": 188,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "any",
+    "infrared_reduction": "area",
+    "morphology_grid": "grid",
+    "metric": "chessboard",
+    "median_population": "region_non_ink",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 241802,
+      "clean": 1934478,
+      "valid": 4260523
+     },
+     "PHerc0500P2": {
+      "ink": 986690,
+      "clean": 7243474,
+      "valid": 15778017
+     }
+    },
+    "max_relative_error": 0.10048914144245873
+   },
+   {
+    "index": 189,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "any",
+    "infrared_reduction": "area",
+    "morphology_grid": "canvas",
+    "metric": "euclidean",
+    "median_population": "region",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 247690,
+      "clean": 1973760,
+      "valid": 4278818
+     },
+     "PHerc0500P2": {
+      "ink": 1003217,
+      "clean": 7497362,
+      "valid": 15491624
+     }
+    },
+    "max_relative_error": 0.06896075977677496
+   },
+   {
+    "index": 190,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "any",
+    "infrared_reduction": "area",
+    "morphology_grid": "canvas",
+    "metric": "euclidean",
+    "median_population": "mask",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 247690,
+      "clean": 2027739,
+      "valid": 4278818
+     },
+     "PHerc0500P2": {
+      "ink": 1003217,
+      "clean": 7497362,
+      "valid": 15491624
+     }
+    },
+    "max_relative_error": 0.06896075977677496
+   },
+   {
+    "index": 191,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "any",
+    "infrared_reduction": "area",
+    "morphology_grid": "canvas",
+    "metric": "euclidean",
+    "median_population": "region_non_ink",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 247690,
+      "clean": 1958144,
+      "valid": 4278818
+     },
+     "PHerc0500P2": {
+      "ink": 1003217,
+      "clean": 7144373,
+      "valid": 15491624
+     }
+    },
+    "max_relative_error": 0.112795726044531
+   },
+   {
+    "index": 192,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "any",
+    "infrared_reduction": "area",
+    "morphology_grid": "canvas",
+    "metric": "taxicab",
+    "median_population": "region",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 250112,
+      "clean": 1984680,
+      "valid": 4295468
+     },
+     "PHerc0500P2": {
+      "ink": 1013552,
+      "clean": 7554536,
+      "valid": 15594130
+     }
+    },
+    "max_relative_error": 0.06186076413557174
+   },
+   {
+    "index": 193,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "any",
+    "infrared_reduction": "area",
+    "morphology_grid": "canvas",
+    "metric": "taxicab",
+    "median_population": "mask",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 250112,
+      "clean": 2039067,
+      "valid": 4295468
+     },
+     "PHerc0500P2": {
+      "ink": 1013552,
+      "clean": 7554536,
+      "valid": 15594130
+     }
+    },
+    "max_relative_error": 0.06186076413557174
+   },
+   {
+    "index": 194,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "any",
+    "infrared_reduction": "area",
+    "morphology_grid": "canvas",
+    "metric": "taxicab",
+    "median_population": "region_non_ink",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 250112,
+      "clean": 1971538,
+      "valid": 4295468
+     },
+     "PHerc0500P2": {
+      "ink": 1013552,
+      "clean": 7198984,
+      "valid": 15594130
+     }
+    },
+    "max_relative_error": 0.1060140094957195
+   },
+   {
+    "index": 195,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "any",
+    "infrared_reduction": "area",
+    "morphology_grid": "canvas",
+    "metric": "chessboard",
+    "median_population": "region",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 244427,
+      "clean": 1954005,
+      "valid": 4249957
+     },
+     "PHerc0500P2": {
+      "ink": 989963,
+      "clean": 7422006,
+      "valid": 15388744
+     }
+    },
+    "max_relative_error": 0.07831863698562007
+   },
+   {
+    "index": 196,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "any",
+    "infrared_reduction": "area",
+    "morphology_grid": "canvas",
+    "metric": "chessboard",
+    "median_population": "mask",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 244427,
+      "clean": 2007341,
+      "valid": 4249957
+     },
+     "PHerc0500P2": {
+      "ink": 989963,
+      "clean": 7422006,
+      "valid": 15388744
+     }
+    },
+    "max_relative_error": 0.07831863698562007
+   },
+   {
+    "index": 197,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "any",
+    "infrared_reduction": "area",
+    "morphology_grid": "canvas",
+    "metric": "chessboard",
+    "median_population": "region_non_ink",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 244427,
+      "clean": 1931450,
+      "valid": 4249957
+     },
+     "PHerc0500P2": {
+      "ink": 989963,
+      "clean": 7073239,
+      "valid": 15388744
+     }
+    },
+    "max_relative_error": 0.12162930581752834
+   },
+   {
+    "index": 198,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "any",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "grid",
+    "metric": "euclidean",
+    "median_population": "region",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 248099,
+      "clean": 1954809,
+      "valid": 4291476
+     },
+     "PHerc0500P2": {
+      "ink": 1009766,
+      "clean": 7503008,
+      "valid": 15844180
+     }
+    },
+    "max_relative_error": 0.06825962682490465
+   },
+   {
+    "index": 199,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "any",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "grid",
+    "metric": "euclidean",
+    "median_population": "mask",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 248099,
+      "clean": 2020775,
+      "valid": 4291476
+     },
+     "PHerc0500P2": {
+      "ink": 1009766,
+      "clean": 7503008,
+      "valid": 15844180
+     }
+    },
+    "max_relative_error": 0.06825962682490465
+   },
+   {
+    "index": 200,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "any",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "grid",
+    "metric": "euclidean",
+    "median_population": "region_non_ink",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 248099,
+      "clean": 1954809,
+      "valid": 4291476
+     },
+     "PHerc0500P2": {
+      "ink": 1009766,
+      "clean": 7184001,
+      "valid": 15844180
+     }
+    },
+    "max_relative_error": 0.10787463206353264
+   },
+   {
+    "index": 201,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "any",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "grid",
+    "metric": "taxicab",
+    "median_population": "region",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 248099,
+      "clean": 1965542,
+      "valid": 4304635
+     },
+     "PHerc0500P2": {
+      "ink": 1010158,
+      "clean": 7533492,
+      "valid": 15879083
+     }
+    },
+    "max_relative_error": 0.06447405528668029
+   },
+   {
+    "index": 202,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "any",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "grid",
+    "metric": "taxicab",
+    "median_population": "mask",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 248099,
+      "clean": 2031967,
+      "valid": 4304635
+     },
+     "PHerc0500P2": {
+      "ink": 1010158,
+      "clean": 7533492,
+      "valid": 15879083
+     }
+    },
+    "max_relative_error": 0.06447405528668029
+   },
+   {
+    "index": 203,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "any",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "grid",
+    "metric": "taxicab",
+    "median_population": "region_non_ink",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 248099,
+      "clean": 1965542,
+      "valid": 4304635
+     },
+     "PHerc0500P2": {
+      "ink": 1010158,
+      "clean": 7213102,
+      "valid": 15879083
+     }
+    },
+    "max_relative_error": 0.10426080456931051
+   },
+   {
+    "index": 204,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "any",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "grid",
+    "metric": "chessboard",
+    "median_population": "region",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 241802,
+      "clean": 1936955,
+      "valid": 4260523
+     },
+     "PHerc0500P2": {
+      "ink": 986690,
+      "clean": 7444451,
+      "valid": 15778017
+     }
+    },
+    "max_relative_error": 0.07553136651011011
+   },
+   {
+    "index": 205,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "any",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "grid",
+    "metric": "chessboard",
+    "median_population": "mask",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 241802,
+      "clean": 2002160,
+      "valid": 4260523
+     },
+     "PHerc0500P2": {
+      "ink": 986690,
+      "clean": 7444451,
+      "valid": 15778017
+     }
+    },
+    "max_relative_error": 0.07553136651011011
+   },
+   {
+    "index": 206,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "any",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "grid",
+    "metric": "chessboard",
+    "median_population": "region_non_ink",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 241802,
+      "clean": 1936955,
+      "valid": 4260523
+     },
+     "PHerc0500P2": {
+      "ink": 986690,
+      "clean": 7127705,
+      "valid": 15778017
+     }
+    },
+    "max_relative_error": 0.11486559569415453
+   },
+   {
+    "index": 207,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "any",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "canvas",
+    "metric": "euclidean",
+    "median_population": "region",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 247690,
+      "clean": 1953424,
+      "valid": 4278818
+     },
+     "PHerc0500P2": {
+      "ink": 1003217,
+      "clean": 7344389,
+      "valid": 15491624
+     }
+    },
+    "max_relative_error": 0.08795729024904873
+   },
+   {
+    "index": 208,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "any",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "canvas",
+    "metric": "euclidean",
+    "median_population": "mask",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 247690,
+      "clean": 2019294,
+      "valid": 4278818
+     },
+     "PHerc0500P2": {
+      "ink": 1003217,
+      "clean": 7344389,
+      "valid": 15491624
+     }
+    },
+    "max_relative_error": 0.08795729024904873
+   },
+   {
+    "index": 209,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "any",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "canvas",
+    "metric": "euclidean",
+    "median_population": "region_non_ink",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 247690,
+      "clean": 1953424,
+      "valid": 4278818
+     },
+     "PHerc0500P2": {
+      "ink": 1003217,
+      "clean": 7029431,
+      "valid": 15491624
+     }
+    },
+    "max_relative_error": 0.12706948158010978
+   },
+   {
+    "index": 210,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "any",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "canvas",
+    "metric": "taxicab",
+    "median_population": "region",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 250112,
+      "clean": 1964152,
+      "valid": 4295468
+     },
+     "PHerc0500P2": {
+      "ink": 1013552,
+      "clean": 7400241,
+      "valid": 15594130
+     }
+    },
+    "max_relative_error": 0.08102146353493948
+   },
+   {
+    "index": 211,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "any",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "canvas",
+    "metric": "taxicab",
+    "median_population": "mask",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 250112,
+      "clean": 2030562,
+      "valid": 4295468
+     },
+     "PHerc0500P2": {
+      "ink": 1013552,
+      "clean": 7400241,
+      "valid": 15594130
+     }
+    },
+    "max_relative_error": 0.08102146353493948
+   },
+   {
+    "index": 212,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "any",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "canvas",
+    "metric": "taxicab",
+    "median_population": "region_non_ink",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 250112,
+      "clean": 1964152,
+      "valid": 4295468
+     },
+     "PHerc0500P2": {
+      "ink": 1013552,
+      "clean": 7083169,
+      "valid": 15594130
+     }
+    },
+    "max_relative_error": 0.1203961761306576
+   },
+   {
+    "index": 213,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "any",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "canvas",
+    "metric": "chessboard",
+    "median_population": "region",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 244427,
+      "clean": 1933922,
+      "valid": 4249957
+     },
+     "PHerc0500P2": {
+      "ink": 989963,
+      "clean": 7271199,
+      "valid": 15388744
+     }
+    },
+    "max_relative_error": 0.09704618871652808
+   },
+   {
+    "index": 214,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "any",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "canvas",
+    "metric": "chessboard",
+    "median_population": "mask",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 244427,
+      "clean": 1999005,
+      "valid": 4249957
+     },
+     "PHerc0500P2": {
+      "ink": 989963,
+      "clean": 7271199,
+      "valid": 15388744
+     }
+    },
+    "max_relative_error": 0.09704618871652808
+   },
+   {
+    "index": 215,
+    "grid_size": "floor",
+    "label_and_mask_reduction": "any",
+    "infrared_reduction": "nearest",
+    "morphology_grid": "canvas",
+    "metric": "chessboard",
+    "median_population": "region_non_ink",
+    "counts": {
+     "PHerc0343P": {
+      "ink": 244427,
+      "clean": 1865053,
+      "valid": 4249957
+     },
+     "PHerc0500P2": {
+      "ink": 989963,
+      "clean": 6959645,
+      "valid": 15388744
+     }
+    },
+    "max_relative_error": 0.1357356636876588
+   }
+  ],
+  "selected": 75,
+  "status": "approximate"
+ }
+}

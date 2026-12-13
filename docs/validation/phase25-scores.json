@@ -1,0 +1,82 @@
+{
+ "Frag1-0": {
+  "sha256": "2f91f33c471c50e8ceabd077c5360ddefd7ee1c427de21b076011de678581f2d",
+  "repeat": 0.0
+ },
+ "Frag2-0": {
+  "sha256": "83b5892d3b3e07886c37105568055a639c8c59a580385c7b0289fda9713f62bd",
+  "repeat": null
+ },
+ "Frag2-1": {
+  "sha256": "f478336532e2f1a24122812bc04666385da868881d05ae60223f35211c6e75bd",
+  "repeat": null
+ },
+ "Frag2-2": {
+  "sha256": "c0543f9060bd695c50d63737381fd7709ca6ca0a2759fbb0aed18105099b4448",
+  "repeat": null
+ },
+ "Frag2-3": {
+  "sha256": "2552c0187f8474caa8746b44fc0ba6b25592bb29d7e98eaebf83915683ddf164",
+  "repeat": null
+ },
+ "Frag2-4": {
+  "sha256": "0e6e350a48ab6d27211e1db122f2c5c44d3b966aa3f239fa72cece6e7b5ced4d",
+  "repeat": null
+ },
+ "Frag2-5": {
+  "sha256": "21af4242661c06b1be4d29ec593fbc99db287862e69c745fb2882227d00f0932",
+  "repeat": null
+ },
+ "Frag3-0": {
+  "sha256": "214d557bf46e42af422de0496392adbcd8fe6acde45b165cf40d1eb9260bb041",
+  "repeat": null
+ },
+ "Frag4-0": {
+  "sha256": "78378ff3cb55959274882524f8bf744b803a9ed8cd57d926bb2c4d99a67adb01",
+  "repeat": null
+ },
+ "Frag4-1": {
+  "sha256": "ba024507a6a258c5d734be4c4fef0328b4e2393aecd1fb6b58c87641a6e4f7da",
+  "repeat": null
+ },
+ "Frag4-2": {
+  "sha256": "e64edb3bcf871cf0dfefa761501a58776e9b54030bb9f21f1764d9107a05b5cf",
+  "repeat": null
+ },
+ "Frag4-3": {
+  "sha256": "b06dc571d11e64b543f948f27eca9ebc838be8fabeb3bbdc6f4b2e307f3269b0",
+  "repeat": null
+ },
+ "Frag4-4": {
+  "sha256": "d32ae8b6ed4afec0489fd2928a7a56601024e38609923b102cfa2e049ec0c4c4",
+  "repeat": null
+ },
+ "Frag4-5": {
+  "sha256": "8276ee89311ca54b889d141ab06818985e0739de5c0f5c41db0bb162ddbd9ca8",
+  "repeat": null
+ },
+ "Frag5-0": {
+  "sha256": "3cfeeee5a3a5e39712b19fe84b8e7ae26884c801a9369d323cbdf4f1a45099e2",
+  "repeat": 0.0
+ },
+ "Frag6-0": {
+  "sha256": "fe197821e48a4fc3a62c2227b6285ead70c06ec5af54080e97963943b2b6c77d",
+  "repeat": null
+ },
+ "Frag6-1": {
+  "sha256": "d34068c25da1d03ba3fd178552ad422a53d1223a762bc343175aecb08937ac04",
+  "repeat": null
+ },
+ "Frag6-2": {
+  "sha256": "b25665c1aa82789c3997cb243417dd3a8111337c5ddb3fb987bc1836b3d5f410",
+  "repeat": null
+ },
+ "Frag6-3": {
+  "sha256": "eff1ee473a3803c04fe55794b7bdd5eea03ade2172e46675a6c4afa0895e3113",
+  "repeat": null
+ },
+ "Frag6-4": {
+  "sha256": "65d59558b5c2391d1767f249d1d29bb4c38ff32b0c628ac966fbcb029e2fd749",
+  "repeat": null
+ }
+}

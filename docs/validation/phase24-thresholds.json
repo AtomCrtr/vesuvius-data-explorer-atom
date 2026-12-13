@@ -1,0 +1,242 @@
+{
+ "Frag1-0": {
+  "features": [
+   82.0,
+   0.13312193751335144
+  ],
+  "thresholds": {
+   "reference": 235,
+   "adaptive": 314,
+   "fixed": 221,
+   "initial": 500
+  }
+ },
+ "Frag2-0": {
+  "features": [
+   87.5,
+   0.13769108206033706
+  ],
+  "thresholds": {
+   "reference": 235,
+   "adaptive": 320,
+   "fixed": 221,
+   "initial": 500
+  }
+ },
+ "Frag2-1": {
+  "features": [
+   84.5,
+   0.1317860685288906
+  ],
+  "thresholds": {
+   "reference": 235,
+   "adaptive": 318,
+   "fixed": 221,
+   "initial": 500
+  }
+ },
+ "Frag2-2": {
+  "features": [
+   85.0,
+   0.14178586751222608
+  ],
+  "thresholds": {
+   "reference": 235,
+   "adaptive": 315,
+   "fixed": 221,
+   "initial": 500
+  }
+ },
+ "Frag2-3": {
+  "features": [
+   86.0,
+   0.13389191702008246
+  ],
+  "thresholds": {
+   "reference": 235,
+   "adaptive": 319,
+   "fixed": 221,
+   "initial": 500
+  }
+ },
+ "Frag2-4": {
+  "features": [
+   97.0,
+   0.13149086311459537
+  ],
+  "thresholds": {
+   "reference": 235,
+   "adaptive": 337,
+   "fixed": 221,
+   "initial": 500
+  }
+ },
+ "Frag2-5": {
+  "features": [
+   75.0,
+   0.13175863623619077
+  ],
+  "thresholds": {
+   "reference": 235,
+   "adaptive": 303,
+   "fixed": 221,
+   "initial": 500
+  }
+ },
+ "Frag3-0": {
+  "features": [
+   87.5,
+   0.17891119420528404
+  ],
+  "thresholds": {
+   "reference": 235,
+   "adaptive": 304,
+   "fixed": 221,
+   "initial": 500
+  }
+ },
+ "Frag4-0": {
+  "features": [
+   79.5,
+   0.17045623958110806
+  ],
+  "thresholds": {
+   "reference": 235,
+   "adaptive": 295,
+   "fixed": 221,
+   "initial": 500
+  }
+ },
+ "Frag4-1": {
+  "features": [
+   91.5,
+   0.24593650996685001
+  ],
+  "thresholds": {
+   "reference": 235,
+   "adaptive": 284,
+   "fixed": 221,
+   "initial": 500
+  }
+ },
+ "Frag4-2": {
+  "features": [
+   87.0,
+   0.1553977452218532
+  ],
+  "thresholds": {
+   "reference": 235,
+   "adaptive": 312,
+   "fixed": 221,
+   "initial": 500
+  }
+ },
+ "Frag4-3": {
+  "features": [
+   79.5,
+   0.17081213146448135
+  ],
+  "thresholds": {
+   "reference": 235,
+   "adaptive": 295,
+   "fixed": 221,
+   "initial": 500
+  }
+ },
+ "Frag4-4": {
+  "features": [
+   83.0,
+   0.14042632281780243
+  ],
+  "thresholds": {
+   "reference": 235,
+   "adaptive": 312,
+   "fixed": 221,
+   "initial": 500
+  }
+ },
+ "Frag4-5": {
+  "features": [
+   66.5,
+   0.19715581089258194
+  ],
+  "thresholds": {
+   "reference": 235,
+   "adaptive": 265,
+   "fixed": 221,
+   "initial": 500
+  }
+ },
+ "Frag5-0": {
+  "features": [
+   75.5,
+   0.15435038954019542
+  ],
+  "thresholds": {
+   "reference": 235,
+   "adaptive": 295,
+   "fixed": 221,
+   "initial": 500
+  }
+ },
+ "Frag6-0": {
+  "features": [
+   93.5,
+   0.18486741483211516
+  ],
+  "thresholds": {
+   "reference": 235,
+   "adaptive": 311,
+   "fixed": 221,
+   "initial": 500
+  }
+ },
+ "Frag6-1": {
+  "features": [
+   87.0,
+   0.8425748854875563
+  ],
+  "thresholds": {
+   "reference": 235,
+   "adaptive": 188,
+   "fixed": 221,
+   "initial": 500
+  }
+ },
+ "Frag6-2": {
+  "features": [
+   78.0,
+   0.8009474277496337
+  ],
+  "thresholds": {
+   "reference": 235,
+   "adaptive": 174,
+   "fixed": 221,
+   "initial": 500
+  }
+ },
+ "Frag6-3": {
+  "features": [
+   79.5,
+   0.3482017397880552
+  ],
+  "thresholds": {
+   "reference": 235,
+   "adaptive": 225,
+   "fixed": 221,
+   "initial": 500
+  }
+ },
+ "Frag6-4": {
+  "features": [
+   77.0,
+   0.2584723204374313
+  ],
+  "thresholds": {
+   "reference": 235,
+   "adaptive": 257,
+   "fixed": 221,
+   "initial": 500
+  }
+ }
+}

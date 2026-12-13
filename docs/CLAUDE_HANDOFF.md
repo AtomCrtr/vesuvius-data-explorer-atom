@@ -1,6 +1,48 @@
 # Passation à Claude Opus
 
-## Phase 18 · Les deux ordres sur PHerc0343P, supports N et E (en cours)
+## Phase 28 · Cas persistants
+
+Sur Frag6-1 et Frag6-2, 92 697 faux positifs restent hors tracé à ±32 pixels et dépassent le seuil sur les quatre grilles. Les trois amas touchent le bord du cœur. Recentrer les fenêtres avant revue et conserver les cas sans étiquette d’entraînement. [Rapport](PHASE28_CAS_PERSISTANTS.md) · [Tableau interactif](Diagnostic-Phase28.html)
+
+Les tableaux HTML se consultent localement après téléchargement du dépôt. [Phase 23](Comparatif-Phase23.html) · [Phase 24](Comparatif-Phase24.html) · [Phase 25](Diagnostic-Phase25.html) · [Phase 26](Diagnostic-Phase26.html) · [Phase 27](Diagnostic-Phase27.html). Le [lanceur napari de phase 22](Ouvrir-Phase22.ps1) suppose les cartes locales et un environnement Python actif.
+
+## Phase 27 · Recalage scanner et infrarouge
+
+Aucune translation fiable sur Frag6-1 et Frag6-2. À ±8 pixels natifs par axe, la réduction nette maximale des faux positifs avec une translation commune vaut 5,35 %. Cette borne utilise les annotations. Ne pas corriger les images sur cette base. [Rapport](PHASE27_RECALAGE_IR.md)
+
+## Phase 26 · Faux positifs et tuilage
+
+Le vote sur trois grilles décalées élimine 11,94 % des faux positifs et fait baisser le F1 de 0,2868 à 0,2511. Filtre écarté. La texture ne permet pas de conclure sur les fibres. Vérifier le recalage sur Frag6-1 et Frag6-2. [Rapport](PHASE26_FAUX_POSITIFS.md)
+
+## Phase 25 · Diagnostic Frag1-0 et Frag5-0
+
+Aucune des trois variantes locales ne rétablit la détection. Frag1-0 a une ROC-AUC de 0,405 et Frag5-0 de 0,816 malgré seulement 0,69 % de précision au premier centile. La géométrie CT et IR reste à vérifier indépendamment. [Rapport](PHASE25_DIAGNOSTIC.md)
+
+## Phase 24 · Seuil adaptatif
+
+Sur 20 zones, le seuil local donne 15,65 % de rappel contre 15,16 % à 0,235 et 16,33 % à 0,221. Il perd son avantage sans Frag6. Ne pas adopter la règle locale. [Rapport](PHASE24_SEUIL.md)
+
+## Phase 23 · Calibration du seuil de détection
+
+Sur 22 zones réservées, le rappel passe de 9,17 % à 16,42 % au seuil de 0,235. Les critères globaux sont atteints, mais les écarts entre fragments imposent une validation indépendante. La calibration logistique est écartée. [Rapport](PHASE23_CALIBRATION.md)
+
+## Phase 22 · Fiabilité locale
+
+Sur 22 zones évaluables, les 20 % les plus proches du seuil captent 38,0 % des erreurs contre 32,6 % pour le retournement. Rappel global de l’encre à 0,5 sur les 26 zones de 7,0 %. Vérifier la calibration sur données séparées. [Rapport](PHASE22_FIABILITE.md)
+
+## Phase 21 · Recalage local à partir du scanner
+
+Conserver la surface nominale. Sur 17 nouvelles zones de six fragments, la correction locale donne un écart de ROC-AUC de −0,0036 [−0,0151 à +0,0073]. Sur Frag3, Z_in perd 0,0991. [Rapport](PHASE21_RECALAGE.md)
+
+## Phase 20 · Choix de l’ordre et diagnostic de Frag3
+
+La stabilité au déplacement de grille perd 0,135 de ROC-AUC face à Z_out. Sur Frag3, Z_in garde l’avantage moyen aux trois profondeurs, avec des changements locaux de préférence. [Rapport](PHASE20_SELECTION.md)
+
+## Phase 19 · Nouvelles zones sur six fragments
+
+Le 12 décembre 2026, 26 régions sur 33 sont évaluables. Z_out gagne 0,175 en moyenne au pas 128, avec une exception cohérente sur Frag3. Les fragments étaient connus. L’indépendance vis-à-vis de l’entraînement reste à démontrer. [Rapport](PHASE19_GENERALISATION.md) · [Brouillon non envoyé](PHASE19_COMMUNITY.md)
+
+## Phase 18 · Les deux ordres sur PHerc0343P, supports N et E (mesures terminées)
 
 Commit 1 fait : protocole figé, script et tests, avant tout téléchargement de phase 18. [Protocole](validation/phase18-protocol.json) · [Script](validation/phase18_eval.py) · [Prompt et reprise](tasks/T12-reproduction-343p-nos-negatifs.md) · [Audit de la mesure d'EconLearn](AUDIT_ECONLEARN_2026-11-25.md)
 
@@ -8,11 +50,11 @@ Commit 1 fait : protocole figé, script et tests, avant tout téléchargement de
 - **Supports.** N : négatifs au-delà de 301 µm (136 px de 2,215 µm). E : support d'EconLearn, choisi parmi 216 interprétations sur ses cinq effectifs publiés, avant toute ROC-AUC.
 - **Indépendance.** PHerc0343P n'est pas nommé dans `TRAIN_FRAGMENT_IDS`. Plusieurs identifiants sont opaques : indépendance probable, pas attestée.
 - **Préparation réalisée le 27 novembre.** 63 couches et le masque hachés, 4 687 tuiles au pas de 128 et 1 180 au pas de 256. La pile sans perte occupe 2,87 Go en Zarr pour 7,49 Go d'octets décodés. Les PNG restent dans le cache local. [Manifeste](validation/phase18-prepare.json)
-- **Vérifications sur PHerc0343P.** Les 27 empreintes communes à la phase 17 concordent. Sur la tuile d'origine `(v=5888, u=4352)`, les 62 plans lus en Zarr sont identiques aux PNG. Avec le checkpoint A vérifié, les deux ordres donnent des cartes finies sur processeur. Les témoins B1 et B2 ont été calculés sur le canevas entier. L'IR et les étiquettes attendent le gel des cartes CUDA.
+- **Vérifications sur PHerc0343P.** Les 27 empreintes communes à la phase 17 concordent. Sur la tuile d'origine `(v=5888, u=4352)`, les 62 plans lus en Zarr sont identiques aux PNG. Avec le checkpoint A vérifié, les deux ordres donnent des cartes finies sur processeur. Les témoins B1 et B2 ont été calculés sur le canevas entier. Les cartes ont été figées avant ouverture des annotations et de l’infrarouge.
 - **Pilote CPU croisé.** Sur 65 536 pixels communs, la corrélation de Spearman entre les deux ordres vaut 0,021 au pas 256 et −0,007 au pas 128. Le recouvrement parmi les 1 % des scores les plus élevés est de 0 et 15 pixels sur 656. Les quatre cartes du pilote ont demandé 18 inférences sur une seule région. [Résultats et reproduction](PHASE18_CPU_PILOT.md)
 - **Réplication CPU.** Deux cœurs disjoints supplémentaires montrent des corrélations entre ordres de −0,68 à −0,41 aux deux pas et des top 1 % sans pixel commun. Un décalage de 128 px de la grille à pas identique conserve de 0 à 2 pixels sur 656 selon l’ordre et la région. [Contrôles de tuilage](PHASE18_CPU_PILOT.md#réplication-et-contrôles-du-tuilage)
 - **Note mathématique et audit CPU.** Sur le cœur central, la fusion uniforme à pas 128 coïncide exactement avec la moyenne de quatre grilles au pas 256. Les six perturbations testées dépassent la marge suffisante pour garantir le top 1 %. La note relie ces mesures aux travaux sur l’équivariance, la calibration et la dépendance spatiale. [Note et mesures](PHASE18_MATHEMATIQUES_ML.md)
-- **Suite.** Inférence des six cartes sur CUDA, puis `--hash` avant l'ouverture de l'IR et des étiquettes. Suite hors réseau avec l’audit : 336 réussis, 13 ignorés, 8 désélectionnés.
+- **12 décembre 2026.** Sur N, ROC-AUC de 0,9250 en ordre décroissant contre 0,6229 en ordre croissant au pas 128. Sur E, 0,9306 contre 0,6208. E reste approximatif (écart maximal de 4,48 %). [Rapport](PHASE18_REPRODUCTION_343P.md) · [Brouillon non envoyé](PHASE18_COMMUNITY_FOLLOWUP.md). Prochaine vérification proposée sur un fragment indépendant.
 
 ## Phase 17 · Orientation des piles frontales
 

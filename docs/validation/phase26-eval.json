@@ -1,0 +1,4833 @@
+{
+ "regions": {
+  "Frag1-0": {
+   "valid": 404499,
+   "whole": 7446,
+   "whole_hits": 1069,
+   "whole_in_core": 3569,
+   "whole_in_core_hits": 0,
+   "threshold": {
+    "before": [
+     163178,
+     0,
+     241321,
+     0
+    ],
+    "after": [
+     163178,
+     0,
+     241321,
+     0
+    ],
+    "far_fp": 0,
+    "far_kept": 0,
+    "largest_fp": null,
+    "largest_kept_fp": null,
+    "fp_votes": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "tp_votes": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "by_grid": {
+     "x": {
+      "fp": 0,
+      "tp": 0
+     },
+     "y": {
+      "fp": 0,
+      "tp": 0
+     },
+     "xy": {
+      "fp": 0,
+      "tp": 0
+     }
+    },
+    "matched": {
+     "weight": 0,
+     "strata": 0,
+     "covered": [
+      0,
+      0
+     ]
+    },
+    "background": {
+     "weight": 0,
+     "strata": 0,
+     "covered": [
+      0,
+      0
+     ]
+    }
+   },
+   "top": {
+    "before": [
+     159140,
+     4038,
+     241315,
+     6
+    ],
+    "after": [
+     163092,
+     86,
+     241321,
+     0
+    ],
+    "far_fp": 0,
+    "far_kept": 0,
+    "largest_fp": 0.9814264487369985,
+    "largest_kept_fp": 0.7558139534883721,
+    "fp_votes": [
+     711,
+     3241,
+     86,
+     0
+    ],
+    "tp_votes": [
+     0,
+     6,
+     0,
+     0
+    ],
+    "by_grid": {
+     "x": {
+      "fp": 99,
+      "tp": 6
+     },
+     "y": {
+      "fp": 3249,
+      "tp": 0
+     },
+     "xy": {
+      "fp": 65,
+      "tp": 0
+     }
+    },
+    "matched": {
+     "weight": 0,
+     "strata": 0,
+     "covered": [
+      0,
+      0
+     ]
+    },
+    "background": {
+     "weight": 0,
+     "strata": 0,
+     "covered": [
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "Frag2-0": {
+   "valid": 409600,
+   "whole": 8762,
+   "whole_hits": 6408,
+   "whole_in_core": 1636,
+   "whole_in_core_hits": 1499,
+   "threshold": {
+    "before": [
+     405621,
+     0,
+     3979,
+     0
+    ],
+    "after": [
+     405621,
+     0,
+     3979,
+     0
+    ],
+    "far_fp": 0,
+    "far_kept": 0,
+    "largest_fp": null,
+    "largest_kept_fp": null,
+    "fp_votes": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "tp_votes": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "by_grid": {
+     "x": {
+      "fp": 0,
+      "tp": 0
+     },
+     "y": {
+      "fp": 0,
+      "tp": 0
+     },
+     "xy": {
+      "fp": 0,
+      "tp": 0
+     }
+    },
+    "matched": {
+     "weight": 0,
+     "strata": 0,
+     "covered": [
+      0,
+      0
+     ]
+    },
+    "background": {
+     "weight": 0,
+     "strata": 0,
+     "covered": [
+      0,
+      0
+     ]
+    }
+   },
+   "top": {
+    "before": [
+     404038,
+     1583,
+     1466,
+     2513
+    ],
+    "after": [
+     405610,
+     11,
+     3311,
+     668
+    ],
+    "far_fp": 212,
+    "far_kept": 0,
+    "largest_fp": 0.8660770688566014,
+    "largest_kept_fp": 1.0,
+    "fp_votes": [
+     925,
+     647,
+     11,
+     0
+    ],
+    "tp_votes": [
+     0,
+     1845,
+     668,
+     0
+    ],
+    "by_grid": {
+     "x": {
+      "fp": 67,
+      "tp": 1828
+     },
+     "y": {
+      "fp": 602,
+      "tp": 1353
+     },
+     "xy": {
+      "fp": 0,
+      "tp": 0
+     }
+    },
+    "matched": {
+     "weight": 1314,
+     "strata": 2,
+     "covered": [
+      1583,
+      1858
+     ],
+     "coherence": [
+      0.45129567949852567,
+      0.36832876134384945
+     ],
+     "gradient": [
+      3.7340287378583525,
+      3.6455304927185574
+     ],
+     "contrast": [
+      19.153822973972208,
+      18.24174255919771
+     ]
+    },
+    "background": {
+     "weight": 212,
+     "strata": 1,
+     "covered": [
+      212,
+      358351
+     ],
+     "coherence": [
+      0.8472696352770998,
+      0.47033583930526257
+     ],
+     "gradient": [
+      4.181494638505405,
+      5.260682823974647
+     ],
+     "contrast": [
+      15.69725305378813,
+      22.87371019041054
+     ]
+    }
+   }
+  },
+  "Frag2-1": {
+   "valid": 409600,
+   "whole": 8762,
+   "whole_hits": 3734,
+   "whole_in_core": 139,
+   "whole_in_core_hits": 0,
+   "threshold": {
+    "before": [
+     406832,
+     0,
+     2768,
+     0
+    ],
+    "after": [
+     406832,
+     0,
+     2768,
+     0
+    ],
+    "far_fp": 0,
+    "far_kept": 0,
+    "largest_fp": null,
+    "largest_kept_fp": null,
+    "fp_votes": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "tp_votes": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "by_grid": {
+     "x": {
+      "fp": 0,
+      "tp": 0
+     },
+     "y": {
+      "fp": 0,
+      "tp": 0
+     },
+     "xy": {
+      "fp": 0,
+      "tp": 0
+     }
+    },
+    "matched": {
+     "weight": 0,
+     "strata": 0,
+     "covered": [
+      0,
+      0
+     ]
+    },
+    "background": {
+     "weight": 0,
+     "strata": 0,
+     "covered": [
+      0,
+      0
+     ]
+    }
+   },
+   "top": {
+    "before": [
+     402736,
+     4096,
+     2768,
+     0
+    ],
+    "after": [
+     405344,
+     1488,
+     2768,
+     0
+    ],
+    "far_fp": 3849,
+    "far_kept": 1488,
+    "largest_fp": 0.81884765625,
+    "largest_kept_fp": 0.9079301075268817,
+    "fp_votes": [
+     503,
+     2105,
+     1172,
+     316
+    ],
+    "tp_votes": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "by_grid": {
+     "x": {
+      "fp": 535,
+      "tp": 0
+     },
+     "y": {
+      "fp": 3373,
+      "tp": 0
+     },
+     "xy": {
+      "fp": 1489,
+      "tp": 0
+     }
+    },
+    "matched": {
+     "weight": 0,
+     "strata": 0,
+     "covered": [
+      0,
+      0
+     ]
+    },
+    "background": {
+     "weight": 3849,
+     "strata": 1,
+     "covered": [
+      3849,
+      340283
+     ],
+     "coherence": [
+      0.4444188951121649,
+      0.453210408034219
+     ],
+     "gradient": [
+      5.3450034162315845,
+      5.449063992507259
+     ],
+     "contrast": [
+      24.80021933561518,
+      22.351098551714685
+     ]
+    }
+   }
+  },
+  "Frag2-2": {
+   "valid": 409600,
+   "whole": 8762,
+   "whole_hits": 2638,
+   "whole_in_core": 0,
+   "whole_in_core_hits": 0,
+   "threshold": {
+    "before": [
+     351649,
+     0,
+     57951,
+     0
+    ],
+    "after": [
+     351649,
+     0,
+     57951,
+     0
+    ],
+    "far_fp": 0,
+    "far_kept": 0,
+    "largest_fp": null,
+    "largest_kept_fp": null,
+    "fp_votes": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "tp_votes": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "by_grid": {
+     "x": {
+      "fp": 0,
+      "tp": 0
+     },
+     "y": {
+      "fp": 0,
+      "tp": 0
+     },
+     "xy": {
+      "fp": 0,
+      "tp": 0
+     }
+    },
+    "matched": {
+     "weight": 0,
+     "strata": 0,
+     "covered": [
+      0,
+      0
+     ]
+    },
+    "background": {
+     "weight": 0,
+     "strata": 0,
+     "covered": [
+      0,
+      0
+     ]
+    }
+   },
+   "top": {
+    "before": [
+     347553,
+     4096,
+     57951,
+     0
+    ],
+    "after": [
+     350325,
+     1324,
+     57951,
+     0
+    ],
+    "far_fp": 4096,
+    "far_kept": 1324,
+    "largest_fp": 0.991943359375,
+    "largest_kept_fp": 0.8595166163141994,
+    "fp_votes": [
+     1005,
+     1767,
+     1324,
+     0
+    ],
+    "tp_votes": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "by_grid": {
+     "x": {
+      "fp": 316,
+      "tp": 0
+     },
+     "y": {
+      "fp": 2762,
+      "tp": 0
+     },
+     "xy": {
+      "fp": 1337,
+      "tp": 0
+     }
+    },
+    "matched": {
+     "weight": 0,
+     "strata": 0,
+     "covered": [
+      0,
+      0
+     ]
+    },
+    "background": {
+     "weight": 4096,
+     "strata": 1,
+     "covered": [
+      4096,
+      215783
+     ],
+     "coherence": [
+      0.42771828026605263,
+      0.4470374895427944
+     ],
+     "gradient": [
+      4.3876797181603315,
+      5.847805160518867
+     ],
+     "contrast": [
+      22.602837155296577,
+      24.758226406461862
+     ]
+    }
+   }
+  },
+  "Frag2-3": {
+   "valid": 409600,
+   "whole": 8762,
+   "whole_hits": 0,
+   "whole_in_core": 3491,
+   "whole_in_core_hits": 0,
+   "threshold": {
+    "before": [
+     409600,
+     0,
+     0,
+     0
+    ],
+    "after": [
+     409600,
+     0,
+     0,
+     0
+    ],
+    "far_fp": 0,
+    "far_kept": 0,
+    "largest_fp": null,
+    "largest_kept_fp": null,
+    "fp_votes": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "tp_votes": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "by_grid": {
+     "x": {
+      "fp": 0,
+      "tp": 0
+     },
+     "y": {
+      "fp": 0,
+      "tp": 0
+     },
+     "xy": {
+      "fp": 0,
+      "tp": 0
+     }
+    },
+    "matched": {
+     "weight": 0,
+     "strata": 0,
+     "covered": [
+      0,
+      0
+     ]
+    },
+    "background": {
+     "weight": 0,
+     "strata": 0,
+     "covered": [
+      0,
+      0
+     ]
+    }
+   },
+   "top": {
+    "before": [
+     405504,
+     4096,
+     0,
+     0
+    ],
+    "after": [
+     408646,
+     954,
+     0,
+     0
+    ],
+    "far_fp": 4096,
+    "far_kept": 954,
+    "largest_fp": 1.0,
+    "largest_kept_fp": 0.8815513626834381,
+    "fp_votes": [
+     343,
+     2799,
+     908,
+     46
+    ],
+    "tp_votes": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "by_grid": {
+     "x": {
+      "fp": 2000,
+      "tp": 0
+     },
+     "y": {
+      "fp": 2581,
+      "tp": 0
+     },
+     "xy": {
+      "fp": 172,
+      "tp": 0
+     }
+    },
+    "matched": {
+     "weight": 0,
+     "strata": 0,
+     "covered": [
+      0,
+      0
+     ]
+    },
+    "background": {
+     "weight": 4096,
+     "strata": 1,
+     "covered": [
+      4096,
+      398086
+     ],
+     "coherence": [
+      0.2464798828706075,
+      0.462744684934641
+     ],
+     "gradient": [
+      8.594928750494779,
+      6.485422592120877
+     ],
+     "contrast": [
+      36.19593318326881,
+      27.952143435936485
+     ]
+    }
+   }
+  },
+  "Frag2-4": {
+   "valid": 409600,
+   "whole": 8762,
+   "whole_hits": 8762,
+   "whole_in_core": 0,
+   "whole_in_core_hits": 0,
+   "threshold": {
+    "before": [
+     409600,
+     0,
+     0,
+     0
+    ],
+    "after": [
+     409600,
+     0,
+     0,
+     0
+    ],
+    "far_fp": 0,
+    "far_kept": 0,
+    "largest_fp": null,
+    "largest_kept_fp": null,
+    "fp_votes": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "tp_votes": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "by_grid": {
+     "x": {
+      "fp": 0,
+      "tp": 0
+     },
+     "y": {
+      "fp": 0,
+      "tp": 0
+     },
+     "xy": {
+      "fp": 0,
+      "tp": 0
+     }
+    },
+    "matched": {
+     "weight": 0,
+     "strata": 0,
+     "covered": [
+      0,
+      0
+     ]
+    },
+    "background": {
+     "weight": 0,
+     "strata": 0,
+     "covered": [
+      0,
+      0
+     ]
+    }
+   },
+   "top": {
+    "before": [
+     405504,
+     4096,
+     0,
+     0
+    ],
+    "after": [
+     408135,
+     1465,
+     0,
+     0
+    ],
+    "far_fp": 4048,
+    "far_kept": 1435,
+    "largest_fp": 0.312255859375,
+    "largest_kept_fp": 0.07167235494880546,
+    "fp_votes": [
+     1594,
+     1037,
+     540,
+     925
+    ],
+    "tp_votes": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "by_grid": {
+     "x": {
+      "fp": 2201,
+      "tp": 0
+     },
+     "y": {
+      "fp": 1578,
+      "tp": 0
+     },
+     "xy": {
+      "fp": 1113,
+      "tp": 0
+     }
+    },
+    "matched": {
+     "weight": 0,
+     "strata": 0,
+     "covered": [
+      0,
+      0
+     ]
+    },
+    "background": {
+     "weight": 4048,
+     "strata": 1,
+     "covered": [
+      4048,
+      381358
+     ],
+     "coherence": [
+      0.39210420054555245,
+      0.4398777331781636
+     ],
+     "gradient": [
+      9.616636250311686,
+      6.794618250074704
+     ],
+     "contrast": [
+      40.45581051188968,
+      28.709727742907685
+     ]
+    }
+   }
+  },
+  "Frag2-5": {
+   "valid": 409600,
+   "whole": 8762,
+   "whole_hits": 0,
+   "whole_in_core": 6733,
+   "whole_in_core_hits": 0,
+   "threshold": {
+    "before": [
+     409600,
+     0,
+     0,
+     0
+    ],
+    "after": [
+     409600,
+     0,
+     0,
+     0
+    ],
+    "far_fp": 0,
+    "far_kept": 0,
+    "largest_fp": null,
+    "largest_kept_fp": null,
+    "fp_votes": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "tp_votes": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "by_grid": {
+     "x": {
+      "fp": 0,
+      "tp": 0
+     },
+     "y": {
+      "fp": 0,
+      "tp": 0
+     },
+     "xy": {
+      "fp": 0,
+      "tp": 0
+     }
+    },
+    "matched": {
+     "weight": 0,
+     "strata": 0,
+     "covered": [
+      0,
+      0
+     ]
+    },
+    "background": {
+     "weight": 0,
+     "strata": 0,
+     "covered": [
+      0,
+      0
+     ]
+    }
+   },
+   "top": {
+    "before": [
+     405504,
+     4096,
+     0,
+     0
+    ],
+    "after": [
+     409600,
+     0,
+     0,
+     0
+    ],
+    "far_fp": 4096,
+    "far_kept": 0,
+    "largest_fp": 0.91357421875,
+    "largest_kept_fp": null,
+    "fp_votes": [
+     1201,
+     2895,
+     0,
+     0
+    ],
+    "tp_votes": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "by_grid": {
+     "x": {
+      "fp": 354,
+      "tp": 0
+     },
+     "y": {
+      "fp": 2541,
+      "tp": 0
+     },
+     "xy": {
+      "fp": 0,
+      "tp": 0
+     }
+    },
+    "matched": {
+     "weight": 0,
+     "strata": 0,
+     "covered": [
+      0,
+      0
+     ]
+    },
+    "background": {
+     "weight": 4096,
+     "strata": 1,
+     "covered": [
+      4096,
+      399839
+     ],
+     "coherence": [
+      0.3358368254968252,
+      0.4437681976886097
+     ],
+     "gradient": [
+      4.97534823782318,
+      6.000296545741214
+     ],
+     "contrast": [
+      18.407555528264556,
+      24.47617422489554
+     ]
+    }
+   }
+  },
+  "Frag3-0": {
+   "valid": 409600,
+   "whole": 8553,
+   "whole_hits": 279,
+   "whole_in_core": 383,
+   "whole_in_core_hits": 279,
+   "threshold": {
+    "before": [
+     299087,
+     3303,
+     101056,
+     6154
+    ],
+    "after": [
+     302322,
+     68,
+     104331,
+     2879
+    ],
+    "far_fp": 0,
+    "far_kept": 0,
+    "largest_fp": 1.0,
+    "largest_kept_fp": 1.0,
+    "fp_votes": [
+     507,
+     2728,
+     68,
+     0
+    ],
+    "tp_votes": [
+     490,
+     2785,
+     2879,
+     0
+    ],
+    "by_grid": {
+     "x": {
+      "fp": 2796,
+      "tp": 5664
+     },
+     "y": {
+      "fp": 0,
+      "tp": 0
+     },
+     "xy": {
+      "fp": 68,
+      "tp": 2879
+     }
+    },
+    "matched": {
+     "weight": 3303,
+     "strata": 5,
+     "covered": [
+      3303,
+      6154
+     ],
+     "coherence": [
+      0.478195359420113,
+      0.30198744892639284
+     ],
+     "gradient": [
+      5.237748047927295,
+      3.316082490996546
+     ],
+     "contrast": [
+      28.305383442684157,
+      17.463774941843532
+     ]
+    },
+    "background": {
+     "weight": 0,
+     "strata": 0,
+     "covered": [
+      0,
+      0
+     ]
+    }
+   },
+   "top": {
+    "before": [
+     300625,
+     1765,
+     104879,
+     2331
+    ],
+    "after": [
+     302390,
+     0,
+     107210,
+     0
+    ],
+    "far_fp": 0,
+    "far_kept": 0,
+    "largest_fp": 1.0,
+    "largest_kept_fp": null,
+    "fp_votes": [
+     1654,
+     111,
+     0,
+     0
+    ],
+    "tp_votes": [
+     989,
+     1342,
+     0,
+     0
+    ],
+    "by_grid": {
+     "x": {
+      "fp": 111,
+      "tp": 1342
+     },
+     "y": {
+      "fp": 0,
+      "tp": 0
+     },
+     "xy": {
+      "fp": 0,
+      "tp": 0
+     }
+    },
+    "matched": {
+     "weight": 1765,
+     "strata": 3,
+     "covered": [
+      1765,
+      2331
+     ],
+     "coherence": [
+      0.5104941911338705,
+      0.2823893537934479
+     ],
+     "gradient": [
+      6.1382096061290845,
+      3.0700324330241315
+     ],
+     "contrast": [
+      31.307598805741403,
+      16.00237239437923
+     ]
+    },
+    "background": {
+     "weight": 0,
+     "strata": 0,
+     "covered": [
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "Frag4-0": {
+   "valid": 409600,
+   "whole": 8762,
+   "whole_hits": 0,
+   "whole_in_core": 0,
+   "whole_in_core_hits": 0,
+   "threshold": {
+    "before": [
+     398685,
+     0,
+     10915,
+     0
+    ],
+    "after": [
+     398685,
+     0,
+     10915,
+     0
+    ],
+    "far_fp": 0,
+    "far_kept": 0,
+    "largest_fp": null,
+    "largest_kept_fp": null,
+    "fp_votes": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "tp_votes": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "by_grid": {
+     "x": {
+      "fp": 0,
+      "tp": 0
+     },
+     "y": {
+      "fp": 0,
+      "tp": 0
+     },
+     "xy": {
+      "fp": 0,
+      "tp": 0
+     }
+    },
+    "matched": {
+     "weight": 0,
+     "strata": 0,
+     "covered": [
+      0,
+      0
+     ]
+    },
+    "background": {
+     "weight": 0,
+     "strata": 0,
+     "covered": [
+      0,
+      0
+     ]
+    }
+   },
+   "top": {
+    "before": [
+     394589,
+     4096,
+     10915,
+     0
+    ],
+    "after": [
+     398636,
+     49,
+     10915,
+     0
+    ],
+    "far_fp": 4096,
+    "far_kept": 49,
+    "largest_fp": 0.9677734375,
+    "largest_kept_fp": 1.0,
+    "fp_votes": [
+     1149,
+     2898,
+     49,
+     0
+    ],
+    "tp_votes": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "by_grid": {
+     "x": {
+      "fp": 2815,
+      "tp": 0
+     },
+     "y": {
+      "fp": 132,
+      "tp": 0
+     },
+     "xy": {
+      "fp": 49,
+      "tp": 0
+     }
+    },
+    "matched": {
+     "weight": 0,
+     "strata": 0,
+     "covered": [
+      0,
+      0
+     ]
+    },
+    "background": {
+     "weight": 4096,
+     "strata": 1,
+     "covered": [
+      4096,
+      323783
+     ],
+     "coherence": [
+      0.30973892674554676,
+      0.44159701859706557
+     ],
+     "gradient": [
+      3.6219461252078946,
+      4.256257747999558
+     ],
+     "contrast": [
+      18.898225288441736,
+      20.42287311370355
+     ]
+    }
+   }
+  },
+  "Frag4-1": {
+   "valid": 409600,
+   "whole": 8762,
+   "whole_hits": 6364,
+   "whole_in_core": 6092,
+   "whole_in_core_hits": 6070,
+   "threshold": {
+    "before": [
+     336470,
+     3253,
+     44576,
+     25301
+    ],
+    "after": [
+     336945,
+     2778,
+     48591,
+     21286
+    ],
+    "far_fp": 0,
+    "far_kept": 0,
+    "largest_fp": 0.9843221641561636,
+    "largest_kept_fp": 0.9924406047516199,
+    "fp_votes": [
+     150,
+     325,
+     2528,
+     250
+    ],
+    "tp_votes": [
+     1036,
+     2979,
+     7972,
+     13314
+    ],
+    "by_grid": {
+     "x": {
+      "fp": 2960,
+      "tp": 22942
+     },
+     "y": {
+      "fp": 270,
+      "tp": 17749
+     },
+     "xy": {
+      "fp": 2901,
+      "tp": 18174
+     }
+    },
+    "matched": {
+     "weight": 3104,
+     "strata": 10,
+     "covered": [
+      3192,
+      10399
+     ],
+     "coherence": [
+      0.37477575905469396,
+      0.3763737542602907
+     ],
+     "gradient": [
+      2.1107955133879552,
+      5.7212502345340015
+     ],
+     "contrast": [
+      10.394273615062112,
+      26.601181911516974
+     ]
+    },
+    "background": {
+     "weight": 0,
+     "strata": 0,
+     "covered": [
+      0,
+      0
+     ]
+    }
+   },
+   "top": {
+    "before": [
+     339712,
+     11,
+     65792,
+     4085
+    ],
+    "after": [
+     339723,
+     0,
+     68026,
+     1851
+    ],
+    "far_fp": 0,
+    "far_kept": 0,
+    "largest_fp": 1.0,
+    "largest_kept_fp": null,
+    "fp_votes": [
+     11,
+     0,
+     0,
+     0
+    ],
+    "tp_votes": [
+     734,
+     1500,
+     1851,
+     0
+    ],
+    "by_grid": {
+     "x": {
+      "fp": 0,
+      "tp": 3187
+     },
+     "y": {
+      "fp": 0,
+      "tp": 1904
+     },
+     "xy": {
+      "fp": 0,
+      "tp": 111
+     }
+    },
+    "matched": {
+     "weight": 0,
+     "strata": 0,
+     "covered": [
+      0,
+      0
+     ]
+    },
+    "background": {
+     "weight": 0,
+     "strata": 0,
+     "covered": [
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "Frag4-2": {
+   "valid": 409600,
+   "whole": 8762,
+   "whole_hits": 8762,
+   "whole_in_core": 0,
+   "whole_in_core_hits": 0,
+   "threshold": {
+    "before": [
+     206671,
+     0,
+     200333,
+     2596
+    ],
+    "after": [
+     206671,
+     0,
+     200456,
+     2473
+    ],
+    "far_fp": 0,
+    "far_kept": 0,
+    "largest_fp": null,
+    "largest_kept_fp": null,
+    "fp_votes": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "tp_votes": [
+     36,
+     87,
+     135,
+     2338
+    ],
+    "by_grid": {
+     "x": {
+      "fp": 0,
+      "tp": 2383
+     },
+     "y": {
+      "fp": 0,
+      "tp": 2436
+     },
+     "xy": {
+      "fp": 0,
+      "tp": 2552
+     }
+    },
+    "matched": {
+     "weight": 0,
+     "strata": 0,
+     "covered": [
+      0,
+      0
+     ]
+    },
+    "background": {
+     "weight": 0,
+     "strata": 0,
+     "covered": [
+      0,
+      0
+     ]
+    }
+   },
+   "top": {
+    "before": [
+     206671,
+     0,
+     198833,
+     4096
+    ],
+    "after": [
+     206671,
+     0,
+     200131,
+     2798
+    ],
+    "far_fp": 0,
+    "far_kept": 0,
+    "largest_fp": null,
+    "largest_kept_fp": null,
+    "fp_votes": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "tp_votes": [
+     418,
+     880,
+     479,
+     2319
+    ],
+    "by_grid": {
+     "x": {
+      "fp": 0,
+      "tp": 3582
+     },
+     "y": {
+      "fp": 0,
+      "tp": 2468
+     },
+     "xy": {
+      "fp": 0,
+      "tp": 2745
+     }
+    },
+    "matched": {
+     "weight": 0,
+     "strata": 0,
+     "covered": [
+      0,
+      0
+     ]
+    },
+    "background": {
+     "weight": 0,
+     "strata": 0,
+     "covered": [
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "Frag4-3": {
+   "valid": 409600,
+   "whole": 8762,
+   "whole_hits": 0,
+   "whole_in_core": 4725,
+   "whole_in_core_hits": 0,
+   "threshold": {
+    "before": [
+     409600,
+     0,
+     0,
+     0
+    ],
+    "after": [
+     409600,
+     0,
+     0,
+     0
+    ],
+    "far_fp": 0,
+    "far_kept": 0,
+    "largest_fp": null,
+    "largest_kept_fp": null,
+    "fp_votes": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "tp_votes": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "by_grid": {
+     "x": {
+      "fp": 0,
+      "tp": 0
+     },
+     "y": {
+      "fp": 0,
+      "tp": 0
+     },
+     "xy": {
+      "fp": 0,
+      "tp": 0
+     }
+    },
+    "matched": {
+     "weight": 0,
+     "strata": 0,
+     "covered": [
+      0,
+      0
+     ]
+    },
+    "background": {
+     "weight": 0,
+     "strata": 0,
+     "covered": [
+      0,
+      0
+     ]
+    }
+   },
+   "top": {
+    "before": [
+     405504,
+     4096,
+     0,
+     0
+    ],
+    "after": [
+     409600,
+     0,
+     0,
+     0
+    ],
+    "far_fp": 4096,
+    "far_kept": 0,
+    "largest_fp": 0.971923828125,
+    "largest_kept_fp": null,
+    "fp_votes": [
+     2340,
+     1756,
+     0,
+     0
+    ],
+    "tp_votes": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "by_grid": {
+     "x": {
+      "fp": 1641,
+      "tp": 0
+     },
+     "y": {
+      "fp": 115,
+      "tp": 0
+     },
+     "xy": {
+      "fp": 0,
+      "tp": 0
+     }
+    },
+    "matched": {
+     "weight": 0,
+     "strata": 0,
+     "covered": [
+      0,
+      0
+     ]
+    },
+    "background": {
+     "weight": 4096,
+     "strata": 1,
+     "covered": [
+      4096,
+      405504
+     ],
+     "coherence": [
+      0.3630206109262345,
+      0.3542328311324996
+     ],
+     "gradient": [
+      3.140624651703157,
+      3.3107416977367623
+     ],
+     "contrast": [
+      15.29283593492419,
+      16.278402360576635
+     ]
+    }
+   }
+  },
+  "Frag4-4": {
+   "valid": 409600,
+   "whole": 8382,
+   "whole_hits": 1933,
+   "whole_in_core": 3900,
+   "whole_in_core_hits": 0,
+   "threshold": {
+    "before": [
+     409600,
+     0,
+     0,
+     0
+    ],
+    "after": [
+     409600,
+     0,
+     0,
+     0
+    ],
+    "far_fp": 0,
+    "far_kept": 0,
+    "largest_fp": null,
+    "largest_kept_fp": null,
+    "fp_votes": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "tp_votes": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "by_grid": {
+     "x": {
+      "fp": 0,
+      "tp": 0
+     },
+     "y": {
+      "fp": 0,
+      "tp": 0
+     },
+     "xy": {
+      "fp": 0,
+      "tp": 0
+     }
+    },
+    "matched": {
+     "weight": 0,
+     "strata": 0,
+     "covered": [
+      0,
+      0
+     ]
+    },
+    "background": {
+     "weight": 0,
+     "strata": 0,
+     "covered": [
+      0,
+      0
+     ]
+    }
+   },
+   "top": {
+    "before": [
+     405504,
+     4096,
+     0,
+     0
+    ],
+    "after": [
+     409600,
+     0,
+     0,
+     0
+    ],
+    "far_fp": 4096,
+    "far_kept": 0,
+    "largest_fp": 0.870361328125,
+    "largest_kept_fp": null,
+    "fp_votes": [
+     4096,
+     0,
+     0,
+     0
+    ],
+    "tp_votes": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "by_grid": {
+     "x": {
+      "fp": 0,
+      "tp": 0
+     },
+     "y": {
+      "fp": 0,
+      "tp": 0
+     },
+     "xy": {
+      "fp": 0,
+      "tp": 0
+     }
+    },
+    "matched": {
+     "weight": 0,
+     "strata": 0,
+     "covered": [
+      0,
+      0
+     ]
+    },
+    "background": {
+     "weight": 4096,
+     "strata": 1,
+     "covered": [
+      4096,
+      397911
+     ],
+     "coherence": [
+      0.27143546230929977,
+      0.3649266616009195
+     ],
+     "gradient": [
+      3.0002956849450237,
+      4.187088636021552
+     ],
+     "contrast": [
+      16.385757931095316,
+      20.422711404470572
+     ]
+    }
+   }
+  },
+  "Frag4-5": {
+   "valid": 369243,
+   "whole": 7128,
+   "whole_hits": 0,
+   "whole_in_core": 0,
+   "whole_in_core_hits": 0,
+   "threshold": {
+    "before": [
+     366382,
+     2861,
+     0,
+     0
+    ],
+    "after": [
+     369243,
+     0,
+     0,
+     0
+    ],
+    "far_fp": 2861,
+    "far_kept": 0,
+    "largest_fp": 1.0,
+    "largest_kept_fp": null,
+    "fp_votes": [
+     5,
+     2856,
+     0,
+     0
+    ],
+    "tp_votes": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "by_grid": {
+     "x": {
+      "fp": 0,
+      "tp": 0
+     },
+     "y": {
+      "fp": 2856,
+      "tp": 0
+     },
+     "xy": {
+      "fp": 0,
+      "tp": 0
+     }
+    },
+    "matched": {
+     "weight": 0,
+     "strata": 0,
+     "covered": [
+      0,
+      0
+     ]
+    },
+    "background": {
+     "weight": 2861,
+     "strata": 1,
+     "covered": [
+      2861,
+      366382
+     ],
+     "coherence": [
+      0.2128501518268036,
+      0.3626635139320378
+     ],
+     "gradient": [
+      2.9107734271176584,
+      2.7652469791826073
+     ],
+     "contrast": [
+      16.15021915315253,
+      13.43164834563845
+     ]
+    }
+   },
+   "top": {
+    "before": [
+     365551,
+     3692,
+     0,
+     0
+    ],
+    "after": [
+     368597,
+     646,
+     0,
+     0
+    ],
+    "far_fp": 3692,
+    "far_kept": 646,
+    "largest_fp": 0.9861863488624052,
+    "largest_kept_fp": 0.7910216718266254,
+    "fp_votes": [
+     132,
+     2914,
+     646,
+     0
+    ],
+    "tp_votes": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "by_grid": {
+     "x": {
+      "fp": 479,
+      "tp": 0
+     },
+     "y": {
+      "fp": 2935,
+      "tp": 0
+     },
+     "xy": {
+      "fp": 792,
+      "tp": 0
+     }
+    },
+    "matched": {
+     "weight": 0,
+     "strata": 0,
+     "covered": [
+      0,
+      0
+     ]
+    },
+    "background": {
+     "weight": 3692,
+     "strata": 1,
+     "covered": [
+      3692,
+      365551
+     ],
+     "coherence": [
+      0.23366926397834498,
+      0.3627938124180099
+     ],
+     "gradient": [
+      2.946485822590076,
+      2.7645554678960313
+     ],
+     "contrast": [
+      15.990530136515465,
+      13.427081101966259
+     ]
+    }
+   }
+  },
+  "Frag5-0": {
+   "valid": 406447,
+   "whole": 7936,
+   "whole_hits": 55,
+   "whole_in_core": 5891,
+   "whole_in_core_hits": 55,
+   "threshold": {
+    "before": [
+     294693,
+     0,
+     111754,
+     0
+    ],
+    "after": [
+     294693,
+     0,
+     111754,
+     0
+    ],
+    "far_fp": 0,
+    "far_kept": 0,
+    "largest_fp": null,
+    "largest_kept_fp": null,
+    "fp_votes": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "tp_votes": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "by_grid": {
+     "x": {
+      "fp": 0,
+      "tp": 0
+     },
+     "y": {
+      "fp": 0,
+      "tp": 0
+     },
+     "xy": {
+      "fp": 0,
+      "tp": 0
+     }
+    },
+    "matched": {
+     "weight": 0,
+     "strata": 0,
+     "covered": [
+      0,
+      0
+     ]
+    },
+    "background": {
+     "weight": 0,
+     "strata": 0,
+     "covered": [
+      0,
+      0
+     ]
+    }
+   },
+   "top": {
+    "before": [
+     290629,
+     4064,
+     111754,
+     0
+    ],
+    "after": [
+     294693,
+     0,
+     111754,
+     0
+    ],
+    "far_fp": 3122,
+    "far_kept": 0,
+    "largest_fp": 0.8654035433070866,
+    "largest_kept_fp": null,
+    "fp_votes": [
+     4064,
+     0,
+     0,
+     0
+    ],
+    "tp_votes": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "by_grid": {
+     "x": {
+      "fp": 0,
+      "tp": 0
+     },
+     "y": {
+      "fp": 0,
+      "tp": 0
+     },
+     "xy": {
+      "fp": 0,
+      "tp": 0
+     }
+    },
+    "matched": {
+     "weight": 0,
+     "strata": 0,
+     "covered": [
+      0,
+      0
+     ]
+    },
+    "background": {
+     "weight": 3122,
+     "strata": 1,
+     "covered": [
+      3122,
+      152321
+     ],
+     "coherence": [
+      0.514727646273051,
+      0.3435782908224362
+     ],
+     "gradient": [
+      5.638503115483093,
+      4.726693517946836
+     ],
+     "contrast": [
+      24.32996291920096,
+      20.336393117588337
+     ]
+    }
+   }
+  },
+  "Frag6-0": {
+   "valid": 409600,
+   "whole": 8762,
+   "whole_hits": 421,
+   "whole_in_core": 964,
+   "whole_in_core_hits": 0,
+   "threshold": {
+    "before": [
+     407387,
+     2213,
+     0,
+     0
+    ],
+    "after": [
+     408359,
+     1241,
+     0,
+     0
+    ],
+    "far_fp": 2213,
+    "far_kept": 1241,
+    "largest_fp": 1.0,
+    "largest_kept_fp": 1.0,
+    "fp_votes": [
+     289,
+     683,
+     1241,
+     0
+    ],
+    "tp_votes": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "by_grid": {
+     "x": {
+      "fp": 1364,
+      "tp": 0
+     },
+     "y": {
+      "fp": 1801,
+      "tp": 0
+     },
+     "xy": {
+      "fp": 0,
+      "tp": 0
+     }
+    },
+    "matched": {
+     "weight": 0,
+     "strata": 0,
+     "covered": [
+      0,
+      0
+     ]
+    },
+    "background": {
+     "weight": 2213,
+     "strata": 1,
+     "covered": [
+      2213,
+      389467
+     ],
+     "coherence": [
+      0.42593980835296963,
+      0.36706150109819485
+     ],
+     "gradient": [
+      5.207723625040984,
+      4.7141945644358385
+     ],
+     "contrast": [
+      25.912438004694945,
+      21.519507462350404
+     ]
+    }
+   },
+   "top": {
+    "before": [
+     405504,
+     4096,
+     0,
+     0
+    ],
+    "after": [
+     408818,
+     782,
+     0,
+     0
+    ],
+    "far_fp": 4096,
+    "far_kept": 782,
+    "largest_fp": 0.904052734375,
+    "largest_kept_fp": 1.0,
+    "fp_votes": [
+     2032,
+     1282,
+     782,
+     0
+    ],
+    "tp_votes": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "by_grid": {
+     "x": {
+      "fp": 1575,
+      "tp": 0
+     },
+     "y": {
+      "fp": 1271,
+      "tp": 0
+     },
+     "xy": {
+      "fp": 0,
+      "tp": 0
+     }
+    },
+    "matched": {
+     "weight": 0,
+     "strata": 0,
+     "covered": [
+      0,
+      0
+     ]
+    },
+    "background": {
+     "weight": 4096,
+     "strata": 1,
+     "covered": [
+      4096,
+      387584
+     ],
+     "coherence": [
+      0.39175260647060167,
+      0.3671367439522592
+     ],
+     "gradient": [
+      5.3055522316675185,
+      4.710762995553068
+     ],
+     "contrast": [
+      24.368278450866,
+      21.514484007618716
+     ]
+    }
+   }
+  },
+  "Frag6-1": {
+   "valid": 409600,
+   "whole": 8762,
+   "whole_hits": 5129,
+   "whole_in_core": 6579,
+   "whole_in_core_hits": 5129,
+   "threshold": {
+    "before": [
+     167277,
+     107217,
+     39423,
+     95683
+    ],
+    "after": [
+     176543,
+     97951,
+     47318,
+     87788
+    ],
+    "far_fp": 44576,
+    "far_kept": 38383,
+    "largest_fp": 0.8934404059057799,
+    "largest_kept_fp": 0.9112617533256424,
+    "fp_votes": [
+     2183,
+     7083,
+     10562,
+     87389
+    ],
+    "tp_votes": [
+     4335,
+     3560,
+     5567,
+     82221
+    ],
+    "by_grid": {
+     "x": {
+      "fp": 99454,
+      "tp": 88498
+     },
+     "y": {
+      "fp": 94503,
+      "tp": 88850
+     },
+     "xy": {
+      "fp": 96417,
+      "tp": 84009
+     }
+    },
+    "matched": {
+     "weight": 83639,
+     "strata": 29,
+     "covered": [
+      107217,
+      95683
+     ],
+     "coherence": [
+      0.37727225576683726,
+      0.43519710929021355
+     ],
+     "gradient": [
+      4.556345338891616,
+      4.203687204212974
+     ],
+     "contrast": [
+      20.88242720624914,
+      20.321393974996326
+     ]
+    },
+    "background": {
+     "weight": 44576,
+     "strata": 1,
+     "covered": [
+      44576,
+      95620
+     ],
+     "coherence": [
+      0.3826703981166523,
+      0.34727280756044987
+     ],
+     "gradient": [
+      4.2823597424934485,
+      4.151532732196786
+     ],
+     "contrast": [
+      19.913716736104337,
+      19.07065259326575
+     ]
+    }
+   },
+   "top": {
+    "before": [
+     274485,
+     9,
+     131019,
+     4087
+    ],
+    "after": [
+     274494,
+     0,
+     135106,
+     0
+    ],
+    "far_fp": 9,
+    "far_kept": 0,
+    "largest_fp": 1.0,
+    "largest_kept_fp": null,
+    "fp_votes": [
+     0,
+     9,
+     0,
+     0
+    ],
+    "tp_votes": [
+     3835,
+     252,
+     0,
+     0
+    ],
+    "by_grid": {
+     "x": {
+      "fp": 0,
+      "tp": 252
+     },
+     "y": {
+      "fp": 9,
+      "tp": 0
+     },
+     "xy": {
+      "fp": 0,
+      "tp": 0
+     }
+    },
+    "matched": {
+     "weight": 0,
+     "strata": 0,
+     "covered": [
+      0,
+      0
+     ]
+    },
+    "background": {
+     "weight": 0,
+     "strata": 0,
+     "covered": [
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "Frag6-2": {
+   "valid": 409600,
+   "whole": 8561,
+   "whole_hits": 2925,
+   "whole_in_core": 8561,
+   "whole_in_core_hits": 2925,
+   "threshold": {
+    "before": [
+     305571,
+     56112,
+     3115,
+     44802
+    ],
+    "after": [
+     308904,
+     52779,
+     3568,
+     44349
+    ],
+    "far_fp": 735,
+    "far_kept": 0,
+    "largest_fp": 0.9702024522383804,
+    "largest_kept_fp": 0.9848235093503098,
+    "fp_votes": [
+     985,
+     2348,
+     2736,
+     50043
+    ],
+    "tp_votes": [
+     27,
+     426,
+     1659,
+     42690
+    ],
+    "by_grid": {
+     "x": {
+      "fp": 54508,
+      "tp": 43657
+     },
+     "y": {
+      "fp": 51054,
+      "tp": 43873
+     },
+     "xy": {
+      "fp": 52387,
+      "tp": 44284
+     }
+    },
+    "matched": {
+     "weight": 44121,
+     "strata": 29,
+     "covered": [
+      56112,
+      44802
+     ],
+     "coherence": [
+      0.3770170771529808,
+      0.4998626264343791
+     ],
+     "gradient": [
+      4.762025354537747,
+      5.398061094677454
+     ],
+     "contrast": [
+      22.698868302577495,
+      26.59454568279141
+     ]
+    },
+    "background": {
+     "weight": 735,
+     "strata": 1,
+     "covered": [
+      735,
+      223317
+     ],
+     "coherence": [
+      0.4201015967340107,
+      0.35979235805377713
+     ],
+     "gradient": [
+      3.9217727847539563,
+      4.898998224505182
+     ],
+     "contrast": [
+      16.137827569362493,
+      21.035736855071125
+     ]
+    }
+   },
+   "top": {
+    "before": [
+     359085,
+     2598,
+     46419,
+     1498
+    ],
+    "after": [
+     359597,
+     2086,
+     47706,
+     211
+    ],
+    "far_fp": 0,
+    "far_kept": 0,
+    "largest_fp": 1.0,
+    "largest_kept_fp": 1.0,
+    "fp_votes": [
+     85,
+     427,
+     794,
+     1292
+    ],
+    "tp_votes": [
+     366,
+     921,
+     133,
+     78
+    ],
+    "by_grid": {
+     "x": {
+      "fp": 2394,
+      "tp": 186
+     },
+     "y": {
+      "fp": 1637,
+      "tp": 1132
+     },
+     "xy": {
+      "fp": 1860,
+      "tp": 103
+     }
+    },
+    "matched": {
+     "weight": 1498,
+     "strata": 1,
+     "covered": [
+      2598,
+      1498
+     ],
+     "coherence": [
+      0.5937866101282917,
+      0.44800658528582743
+     ],
+     "gradient": [
+      6.586103314302301,
+      6.266008743565128
+     ],
+     "contrast": [
+      36.53321687324953,
+      32.45050806544562
+     ]
+    },
+    "background": {
+     "weight": 0,
+     "strata": 0,
+     "covered": [
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "Frag6-3": {
+   "valid": 409600,
+   "whole": 8762,
+   "whole_hits": 2744,
+   "whole_in_core": 0,
+   "whole_in_core_hits": 0,
+   "threshold": {
+    "before": [
+     238305,
+     18523,
+     129258,
+     23514
+    ],
+    "after": [
+     241427,
+     15401,
+     130381,
+     22391
+    ],
+    "far_fp": 0,
+    "far_kept": 0,
+    "largest_fp": 0.9493062678831723,
+    "largest_kept_fp": 0.9652619959742874,
+    "fp_votes": [
+     725,
+     2397,
+     1733,
+     13668
+    ],
+    "tp_votes": [
+     0,
+     1123,
+     2823,
+     19568
+    ],
+    "by_grid": {
+     "x": {
+      "fp": 13668,
+      "tp": 21384
+     },
+     "y": {
+      "fp": 17714,
+      "tp": 23250
+     },
+     "xy": {
+      "fp": 15485,
+      "tp": 20839
+     }
+    },
+    "matched": {
+     "weight": 18294,
+     "strata": 16,
+     "covered": [
+      18523,
+      23227
+     ],
+     "coherence": [
+      0.3077240660190554,
+      0.4038083191342233
+     ],
+     "gradient": [
+      3.4457056965471677,
+      4.2938367665355885
+     ],
+     "contrast": [
+      16.783556915418824,
+      19.55774989935987
+     ]
+    },
+    "background": {
+     "weight": 0,
+     "strata": 0,
+     "covered": [
+      0,
+      0
+     ]
+    }
+   },
+   "top": {
+    "before": [
+     255969,
+     859,
+     149535,
+     3237
+    ],
+    "after": [
+     256433,
+     395,
+     150619,
+     2153
+    ],
+    "far_fp": 0,
+    "far_kept": 0,
+    "largest_fp": 1.0,
+    "largest_kept_fp": 1.0,
+    "fp_votes": [
+     11,
+     453,
+     395,
+     0
+    ],
+    "tp_votes": [
+     0,
+     1084,
+     2148,
+     5
+    ],
+    "by_grid": {
+     "x": {
+      "fp": 0,
+      "tp": 1021
+     },
+     "y": {
+      "fp": 456,
+      "tp": 2448
+     },
+     "xy": {
+      "fp": 787,
+      "tp": 1926
+     }
+    },
+    "matched": {
+     "weight": 859,
+     "strata": 3,
+     "covered": [
+      859,
+      2950
+     ],
+     "coherence": [
+      0.2931485778800515,
+      0.5343183464603329
+     ],
+     "gradient": [
+      4.092144951935961,
+      4.34010098935638
+     ],
+     "contrast": [
+      21.107680628138095,
+      21.094263897697
+     ]
+    },
+    "background": {
+     "weight": 0,
+     "strata": 0,
+     "covered": [
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "Frag6-4": {
+   "valid": 404097,
+   "whole": 7854,
+   "whole_hits": 5655,
+   "whole_in_core": 5655,
+   "whole_in_core_hits": 5655,
+   "threshold": {
+    "before": [
+     308969,
+     1978,
+     51328,
+     41822
+    ],
+    "after": [
+     309039,
+     1908,
+     71910,
+     21240
+    ],
+    "far_fp": 0,
+    "far_kept": 0,
+    "largest_fp": 0.9646107178968655,
+    "largest_kept_fp": 1.0,
+    "fp_votes": [
+     70,
+     0,
+     0,
+     1908
+    ],
+    "tp_votes": [
+     15780,
+     4802,
+     2342,
+     18898
+    ],
+    "by_grid": {
+     "x": {
+      "fp": 1908,
+      "tp": 19804
+     },
+     "y": {
+      "fp": 1908,
+      "tp": 25918
+     },
+     "xy": {
+      "fp": 1908,
+      "tp": 20458
+     }
+    },
+    "matched": {
+     "weight": 1954,
+     "strata": 5,
+     "covered": [
+      1954,
+      24244
+     ],
+     "coherence": [
+      0.41850607633559944,
+      0.4267182453394224
+     ],
+     "gradient": [
+      6.622969977718368,
+      5.62777258457626
+     ],
+     "contrast": [
+      34.74161451347977,
+      24.297883124827674
+     ]
+    },
+    "background": {
+     "weight": 0,
+     "strata": 0,
+     "covered": [
+      0,
+      0
+     ]
+    }
+   },
+   "top": {
+    "before": [
+     310947,
+     0,
+     89110,
+     4040
+    ],
+    "after": [
+     310947,
+     0,
+     93150,
+     0
+    ],
+    "far_fp": 0,
+    "far_kept": 0,
+    "largest_fp": null,
+    "largest_kept_fp": null,
+    "fp_votes": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "tp_votes": [
+     1622,
+     2418,
+     0,
+     0
+    ],
+    "by_grid": {
+     "x": {
+      "fp": 0,
+      "tp": 0
+     },
+     "y": {
+      "fp": 0,
+      "tp": 2418
+     },
+     "xy": {
+      "fp": 0,
+      "tp": 0
+     }
+    },
+    "matched": {
+     "weight": 0,
+     "strata": 0,
+     "covered": [
+      0,
+      0
+     ]
+    },
+    "background": {
+     "weight": 0,
+     "strata": 0,
+     "covered": [
+      0,
+      0
+     ]
+    }
+   }
+  }
+ },
+ "summary": {
+  "threshold": {
+   "overall": {
+    "before": {
+     "tn": 6704777,
+     "fp": 195460,
+     "fn": 997777,
+     "tp": 239872,
+     "recall": 0.19381262377297603,
+     "precision": 0.5510093445921733,
+     "fpr": 0.028326563276015012,
+     "f1": 0.28675998113547013
+    },
+    "after": {
+     "tn": 6728111,
+     "fp": 172126,
+     "fn": 1035243,
+     "tp": 202406,
+     "recall": 0.16354071307777893,
+     "precision": 0.5404237822135358,
+     "fpr": 0.024944940296978205,
+     "f1": 0.251095875711226
+    },
+    "kept_tp": 0.8438083644610459,
+    "removed_fp": 0.11937992428118285,
+    "passes": false,
+    "far_fp_share": 0.2577765271666837,
+    "far_kept_share": 0.23020345560810104,
+    "fp_votes": [
+     4914,
+     18420,
+     18868,
+     153258
+    ],
+    "tp_votes": [
+     21704,
+     15762,
+     23377,
+     179029
+    ],
+    "matched": {
+     "regions": 6,
+     "weight": 154415,
+     "strata": 94,
+     "covered": [
+      190301,
+      204509
+     ],
+     "coherence": [
+      0.3715901487959844,
+      0.44581611555547024
+     ],
+     "gradient": [
+      4.475100883282527,
+      4.585175962597235
+     ],
+     "contrast": [
+      21.039161410898185,
+      22.138778475641733
+     ]
+    },
+    "background": {
+     "regions": 4,
+     "weight": 50385,
+     "strata": 4,
+     "covered": [
+      50385,
+      1074786
+     ],
+     "coherence": [
+      0.3754740383111839,
+      0.34919852075566143
+     ],
+     "gradient": [
+      4.239860792604573,
+      4.108432488715952
+     ],
+     "contrast": [
+      19.90840811339938,
+      18.88667842645518
+     ]
+    }
+   },
+   "fragments": {
+    "Frag1": {
+     "before": {
+      "tn": 163178,
+      "fp": 0,
+      "fn": 241321,
+      "tp": 0,
+      "recall": 0.0,
+      "precision": null,
+      "fpr": 0.0,
+      "f1": 0.0
+     },
+     "after": {
+      "tn": 163178,
+      "fp": 0,
+      "fn": 241321,
+      "tp": 0,
+      "recall": 0.0,
+      "precision": null,
+      "fpr": 0.0,
+      "f1": 0.0
+     },
+     "kept_tp": null,
+     "removed_fp": null,
+     "passes": false,
+     "far_fp_share": null,
+     "far_kept_share": null,
+     "fp_votes": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "tp_votes": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "matched": {
+      "regions": 0,
+      "weight": 0,
+      "strata": 0,
+      "covered": [
+       0,
+       0
+      ]
+     },
+     "background": {
+      "regions": 0,
+      "weight": 0,
+      "strata": 0,
+      "covered": [
+       0,
+       0
+      ]
+     }
+    },
+    "Frag2": {
+     "before": {
+      "tn": 2392902,
+      "fp": 0,
+      "fn": 64698,
+      "tp": 0,
+      "recall": 0.0,
+      "precision": null,
+      "fpr": 0.0,
+      "f1": 0.0
+     },
+     "after": {
+      "tn": 2392902,
+      "fp": 0,
+      "fn": 64698,
+      "tp": 0,
+      "recall": 0.0,
+      "precision": null,
+      "fpr": 0.0,
+      "f1": 0.0
+     },
+     "kept_tp": null,
+     "removed_fp": null,
+     "passes": false,
+     "far_fp_share": null,
+     "far_kept_share": null,
+     "fp_votes": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "tp_votes": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "matched": {
+      "regions": 0,
+      "weight": 0,
+      "strata": 0,
+      "covered": [
+       0,
+       0
+      ]
+     },
+     "background": {
+      "regions": 0,
+      "weight": 0,
+      "strata": 0,
+      "covered": [
+       0,
+       0
+      ]
+     }
+    },
+    "Frag3": {
+     "before": {
+      "tn": 299087,
+      "fp": 3303,
+      "fn": 101056,
+      "tp": 6154,
+      "recall": 0.05740136181326369,
+      "precision": 0.6507349053611082,
+      "fpr": 0.010922980257283641,
+      "f1": 0.1054968414375959
+     },
+     "after": {
+      "tn": 302322,
+      "fp": 68,
+      "fn": 104331,
+      "tp": 2879,
+      "recall": 0.026853838261356216,
+      "precision": 0.9769256871394638,
+      "fpr": 0.00022487516121564866,
+      "f1": 0.052270849787122015
+     },
+     "kept_tp": 0.46782580435489113,
+     "removed_fp": 0.979412655161974,
+     "passes": false,
+     "far_fp_share": 0.0,
+     "far_kept_share": 0.0,
+     "fp_votes": [
+      507,
+      2728,
+      68,
+      0
+     ],
+     "tp_votes": [
+      490,
+      2785,
+      2879,
+      0
+     ],
+     "matched": {
+      "regions": 1,
+      "weight": 3303,
+      "strata": 5,
+      "covered": [
+       3303,
+       6154
+      ],
+      "coherence": [
+       0.478195359420113,
+       0.30198744892639284
+      ],
+      "gradient": [
+       5.237748047927295,
+       3.316082490996546
+      ],
+      "contrast": [
+       28.305383442684157,
+       17.463774941843532
+      ]
+     },
+     "background": {
+      "regions": 0,
+      "weight": 0,
+      "strata": 0,
+      "covered": [
+       0,
+       0
+      ]
+     }
+    },
+    "Frag4": {
+     "before": {
+      "tn": 2127408,
+      "fp": 6114,
+      "fn": 255824,
+      "tp": 27897,
+      "recall": 0.098325467624885,
+      "precision": 0.820234629972656,
+      "fpr": 0.0028656840660654073,
+      "f1": 0.17560082081754436
+     },
+     "after": {
+      "tn": 2130744,
+      "fp": 2778,
+      "fn": 259962,
+      "tp": 23759,
+      "recall": 0.08374071711293841,
+      "precision": 0.8953159739232016,
+      "fpr": 0.0013020723479767258,
+      "f1": 0.15315640531428681
+     },
+     "kept_tp": 0.8516686382048249,
+     "removed_fp": 0.5456329735034348,
+     "passes": false,
+     "far_fp_share": 0.46794242721622503,
+     "far_kept_share": 0.0,
+     "fp_votes": [
+      155,
+      3181,
+      2528,
+      250
+     ],
+     "tp_votes": [
+      1072,
+      3066,
+      8107,
+      15652
+     ],
+     "matched": {
+      "regions": 1,
+      "weight": 3104,
+      "strata": 10,
+      "covered": [
+       3192,
+       10399
+      ],
+      "coherence": [
+       0.37477575905469396,
+       0.3763737542602907
+      ],
+      "gradient": [
+       2.1107955133879552,
+       5.7212502345340015
+      ],
+      "contrast": [
+       10.394273615062112,
+       26.601181911516974
+      ]
+     },
+     "background": {
+      "regions": 1,
+      "weight": 2861,
+      "strata": 1,
+      "covered": [
+       2861,
+       366382
+      ],
+      "coherence": [
+       0.2128501518268036,
+       0.3626635139320378
+      ],
+      "gradient": [
+       2.9107734271176584,
+       2.7652469791826073
+      ],
+      "contrast": [
+       16.15021915315253,
+       13.43164834563845
+      ]
+     }
+    },
+    "Frag5": {
+     "before": {
+      "tn": 294693,
+      "fp": 0,
+      "fn": 111754,
+      "tp": 0,
+      "recall": 0.0,
+      "precision": null,
+      "fpr": 0.0,
+      "f1": 0.0
+     },
+     "after": {
+      "tn": 294693,
+      "fp": 0,
+      "fn": 111754,
+      "tp": 0,
+      "recall": 0.0,
+      "precision": null,
+      "fpr": 0.0,
+      "f1": 0.0
+     },
+     "kept_tp": null,
+     "removed_fp": null,
+     "passes": false,
+     "far_fp_share": null,
+     "far_kept_share": null,
+     "fp_votes": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "tp_votes": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "matched": {
+      "regions": 0,
+      "weight": 0,
+      "strata": 0,
+      "covered": [
+       0,
+       0
+      ]
+     },
+     "background": {
+      "regions": 0,
+      "weight": 0,
+      "strata": 0,
+      "covered": [
+       0,
+       0
+      ]
+     }
+    },
+    "Frag6": {
+     "before": {
+      "tn": 1427509,
+      "fp": 186043,
+      "fn": 223124,
+      "tp": 205821,
+      "recall": 0.4798307475317348,
+      "precision": 0.5252357960925219,
+      "fpr": 0.11530028161472329,
+      "f1": 0.5015076589072488
+     },
+     "after": {
+      "tn": 1444272,
+      "fp": 169280,
+      "fn": 253177,
+      "tp": 175768,
+      "recall": 0.40976815209409134,
+      "precision": 0.5094015905033502,
+      "fpr": 0.1049114004382877,
+      "f1": 0.45418498616912556
+     },
+     "kept_tp": 0.8539847731766924,
+     "removed_fp": 0.09010282569083491,
+     "passes": false,
+     "far_fp_share": 0.25544632154931923,
+     "far_kept_share": 0.23407372400756143,
+     "fp_votes": [
+      4252,
+      12511,
+      16272,
+      153008
+     ],
+     "tp_votes": [
+      20142,
+      9911,
+      12391,
+      163377
+     ],
+     "matched": {
+      "regions": 4,
+      "weight": 148008,
+      "strata": 79,
+      "covered": [
+       183806,
+       187956
+      ],
+      "coherence": [
+       0.36914430029499434,
+       0.4504821820879285
+      ],
+      "gradient": [
+       4.5076652060443445,
+       4.589671943872608
+      ],
+      "contrast": [
+       21.100248651772237,
+       22.149522735459975
+      ]
+     },
+     "background": {
+      "regions": 3,
+      "weight": 47524,
+      "strata": 3,
+      "covered": [
+       47524,
+       708404
+      ],
+      "coherence": [
+       0.3852641851681785,
+       0.34838791252660645
+      ],
+      "gradient": [
+       4.319873395766304,
+       4.18929381652453
+      ],
+      "contrast": [
+       20.13465545401183,
+       19.21507757343811
+      ]
+     }
+    }
+   },
+   "without": {
+    "Frag1": {
+     "before": {
+      "tn": 6541599,
+      "fp": 195460,
+      "fn": 756456,
+      "tp": 239872,
+      "recall": 0.2407560562385078,
+      "precision": 0.5510093445921733,
+      "fpr": 0.029012659678355198,
+      "f1": 0.33509632175237136
+     },
+     "after": {
+      "tn": 6564933,
+      "fp": 172126,
+      "fn": 793922,
+      "tp": 202406,
+      "recall": 0.20315197404870686,
+      "precision": 0.5404237822135358,
+      "fpr": 0.025549130562757427,
+      "f1": 0.2952978422304247
+     },
+     "kept_tp": 0.8438083644610459,
+     "removed_fp": 0.11937992428118285,
+     "passes": false,
+     "far_fp_share": 0.2577765271666837,
+     "far_kept_share": 0.23020345560810104,
+     "fp_votes": [
+      4914,
+      18420,
+      18868,
+      153258
+     ],
+     "tp_votes": [
+      21704,
+      15762,
+      23377,
+      179029
+     ],
+     "matched": {
+      "regions": 6,
+      "weight": 154415,
+      "strata": 94,
+      "covered": [
+       190301,
+       204509
+      ],
+      "coherence": [
+       0.3715901487959844,
+       0.44581611555547024
+      ],
+      "gradient": [
+       4.475100883282527,
+       4.585175962597235
+      ],
+      "contrast": [
+       21.039161410898185,
+       22.138778475641733
+      ]
+     },
+     "background": {
+      "regions": 4,
+      "weight": 50385,
+      "strata": 4,
+      "covered": [
+       50385,
+       1074786
+      ],
+      "coherence": [
+       0.3754740383111839,
+       0.34919852075566143
+      ],
+      "gradient": [
+       4.239860792604573,
+       4.108432488715952
+      ],
+      "contrast": [
+       19.90840811339938,
+       18.88667842645518
+      ]
+     }
+    },
+    "Frag2": {
+     "before": {
+      "tn": 4311875,
+      "fp": 195460,
+      "fn": 933079,
+      "tp": 239872,
+      "recall": 0.20450300140415073,
+      "precision": 0.5510093445921733,
+      "fpr": 0.04336487081612527,
+      "f1": 0.2982957601367421
+     },
+     "after": {
+      "tn": 4335209,
+      "fp": 172126,
+      "fn": 970545,
+      "tp": 202406,
+      "recall": 0.1725613431422114,
+      "precision": 0.5404237822135358,
+      "fpr": 0.03818797582163296,
+      "f1": 0.2615938268788736
+     },
+     "kept_tp": 0.8438083644610459,
+     "removed_fp": 0.11937992428118285,
+     "passes": false,
+     "far_fp_share": 0.2577765271666837,
+     "far_kept_share": 0.23020345560810104,
+     "fp_votes": [
+      4914,
+      18420,
+      18868,
+      153258
+     ],
+     "tp_votes": [
+      21704,
+      15762,
+      23377,
+      179029
+     ],
+     "matched": {
+      "regions": 6,
+      "weight": 154415,
+      "strata": 94,
+      "covered": [
+       190301,
+       204509
+      ],
+      "coherence": [
+       0.3715901487959844,
+       0.44581611555547024
+      ],
+      "gradient": [
+       4.475100883282527,
+       4.585175962597235
+      ],
+      "contrast": [
+       21.039161410898185,
+       22.138778475641733
+      ]
+     },
+     "background": {
+      "regions": 4,
+      "weight": 50385,
+      "strata": 4,
+      "covered": [
+       50385,
+       1074786
+      ],
+      "coherence": [
+       0.3754740383111839,
+       0.34919852075566143
+      ],
+      "gradient": [
+       4.239860792604573,
+       4.108432488715952
+      ],
+      "contrast": [
+       19.90840811339938,
+       18.88667842645518
+      ]
+     }
+    },
+    "Frag3": {
+     "before": {
+      "tn": 6405690,
+      "fp": 192157,
+      "fn": 896721,
+      "tp": 233718,
+      "recall": 0.2067497671258688,
+      "precision": 0.5487948341649546,
+      "fpr": 0.029124197635986407,
+      "f1": 0.300348130261631
+     },
+     "after": {
+      "tn": 6425789,
+      "fp": 172058,
+      "fn": 930912,
+      "tp": 199527,
+      "recall": 0.1765039953504789,
+      "precision": 0.5369619333396127,
+      "fpr": 0.02607790086675244,
+      "f1": 0.2656775124764984
+     },
+     "kept_tp": 0.8537083151490258,
+     "removed_fp": 0.104596762022721,
+     "passes": false,
+     "far_fp_share": 0.2622074657701775,
+     "far_kept_share": 0.2302944355972986,
+     "fp_votes": [
+      4407,
+      15692,
+      18800,
+      153258
+     ],
+     "tp_votes": [
+      21214,
+      12977,
+      20498,
+      179029
+     ],
+     "matched": {
+      "regions": 5,
+      "weight": 151112,
+      "strata": 89,
+      "covered": [
+       186998,
+       198355
+      ],
+      "coherence": [
+       0.3692599764027165,
+       0.4489599167484652
+      ],
+      "gradient": [
+       4.458430972323625,
+       4.61291575650306
+      ],
+      "contrast": [
+       20.88033662285363,
+       22.24096451428946
+      ]
+     },
+     "background": {
+      "regions": 4,
+      "weight": 50385,
+      "strata": 4,
+      "covered": [
+       50385,
+       1074786
+      ],
+      "coherence": [
+       0.3754740383111839,
+       0.34919852075566143
+      ],
+      "gradient": [
+       4.239860792604573,
+       4.108432488715952
+      ],
+      "contrast": [
+       19.90840811339938,
+       18.88667842645518
+      ]
+     }
+    },
+    "Frag4": {
+     "before": {
+      "tn": 4577369,
+      "fp": 189346,
+      "fn": 741953,
+      "tp": 211975,
+      "recall": 0.2222127875479072,
+      "precision": 0.528193142148056,
+      "fpr": 0.03972253428199504,
+      "f1": 0.3128207436419433
+     },
+     "after": {
+      "tn": 4597367,
+      "fp": 169348,
+      "fn": 775281,
+      "tp": 178647,
+      "recall": 0.18727514026215816,
+      "precision": 0.5133608241497722,
+      "fpr": 0.03552719220679231,
+      "f1": 0.2744355849001823
+     },
+     "kept_tp": 0.8427739120179266,
+     "removed_fp": 0.10561617356585298,
+     "passes": false,
+     "far_fp_share": 0.2509902506522451,
+     "far_kept_share": 0.23397973403878405,
+     "fp_votes": [
+      4759,
+      15239,
+      16340,
+      153008
+     ],
+     "tp_votes": [
+      20632,
+      12696,
+      15270,
+      163377
+     ],
+     "matched": {
+      "regions": 5,
+      "weight": 151311,
+      "strata": 84,
+      "covered": [
+       187109,
+       194110
+      ],
+      "coherence": [
+       0.37152479905774305,
+       0.44724065897571236
+      ],
+      "gradient": [
+       4.523602339674678,
+       4.561870488837285
+      ],
+      "contrast": [
+       21.257531071519523,
+       22.047236550302816
+      ]
+     },
+     "background": {
+      "regions": 3,
+      "weight": 47524,
+      "strata": 3,
+      "covered": [
+       47524,
+       708404
+      ],
+      "coherence": [
+       0.3852641851681785,
+       0.34838791252660645
+      ],
+      "gradient": [
+       4.319873395766304,
+       4.18929381652453
+      ],
+      "contrast": [
+       20.13465545401183,
+       19.21507757343811
+      ]
+     }
+    },
+    "Frag5": {
+     "before": {
+      "tn": 6410084,
+      "fp": 195460,
+      "fn": 886023,
+      "tp": 239872,
+      "recall": 0.21305006239480592,
+      "precision": 0.5510093445921733,
+      "fpr": 0.02959029566679141,
+      "f1": 0.3072865124674375
+     },
+     "after": {
+      "tn": 6433418,
+      "fp": 172126,
+      "fn": 923489,
+      "tp": 202406,
+      "recall": 0.17977342469768495,
+      "precision": 0.5404237822135358,
+      "fpr": 0.026057808410632037,
+      "f1": 0.2697978642079888
+     },
+     "kept_tp": 0.8438083644610459,
+     "removed_fp": 0.11937992428118285,
+     "passes": false,
+     "far_fp_share": 0.2577765271666837,
+     "far_kept_share": 0.23020345560810104,
+     "fp_votes": [
+      4914,
+      18420,
+      18868,
+      153258
+     ],
+     "tp_votes": [
+      21704,
+      15762,
+      23377,
+      179029
+     ],
+     "matched": {
+      "regions": 6,
+      "weight": 154415,
+      "strata": 94,
+      "covered": [
+       190301,
+       204509
+      ],
+      "coherence": [
+       0.3715901487959844,
+       0.44581611555547024
+      ],
+      "gradient": [
+       4.475100883282527,
+       4.585175962597235
+      ],
+      "contrast": [
+       21.039161410898185,
+       22.138778475641733
+      ]
+     },
+     "background": {
+      "regions": 4,
+      "weight": 50385,
+      "strata": 4,
+      "covered": [
+       50385,
+       1074786
+      ],
+      "coherence": [
+       0.3754740383111839,
+       0.34919852075566143
+      ],
+      "gradient": [
+       4.239860792604573,
+       4.108432488715952
+      ],
+      "contrast": [
+       19.90840811339938,
+       18.88667842645518
+      ]
+     }
+    },
+    "Frag6": {
+     "before": {
+      "tn": 5277268,
+      "fp": 9417,
+      "fn": 774653,
+      "tp": 34051,
+      "recall": 0.042105640629946185,
+      "precision": 0.7833578724579001,
+      "fpr": 0.0017812674672313558,
+      "f1": 0.07991579164769554
+     },
+     "after": {
+      "tn": 5283839,
+      "fp": 2846,
+      "fn": 782066,
+      "tp": 26638,
+      "recall": 0.03293912234884457,
+      "precision": 0.9034730701397368,
+      "fpr": 0.0005383335682001102,
+      "f1": 0.06356091950731817
+     },
+     "kept_tp": 0.7822971425215118,
+     "removed_fp": 0.6977806095359457,
+     "passes": false,
+     "far_fp_share": 0.3038122544334714,
+     "far_kept_share": 0.0,
+     "fp_votes": [
+      662,
+      5909,
+      2596,
+      250
+     ],
+     "tp_votes": [
+      1562,
+      5851,
+      10986,
+      15652
+     ],
+     "matched": {
+      "regions": 2,
+      "weight": 6407,
+      "strata": 15,
+      "covered": [
+       6495,
+       16553
+      ],
+      "coherence": [
+       0.4280916541705015,
+       0.3380253905147211
+      ],
+      "gradient": [
+       3.7228330070017273,
+       4.481314374239914
+      ],
+      "contrast": [
+       19.62798607965328,
+       21.89057550901481
+      ]
+     },
+     "background": {
+      "regions": 1,
+      "weight": 2861,
+      "strata": 1,
+      "covered": [
+       2861,
+       366382
+      ],
+      "coherence": [
+       0.2128501518268036,
+       0.3626635139320378
+      ],
+      "gradient": [
+       2.9107734271176584,
+       2.7652469791826073
+      ],
+      "contrast": [
+       16.15021915315253,
+       13.43164834563845
+      ]
+     }
+    }
+   }
+  },
+  "top": {
+   "overall": {
+    "before": {
+     "tn": 6844754,
+     "fp": 55483,
+     "fn": 1211756,
+     "tp": 25893,
+     "recall": 0.02092111737657446,
+     "precision": 0.3181896382225718,
+     "fpr": 0.00804073831087251,
+     "f1": 0.03926081764940013
+    },
+    "after": {
+     "tn": 6890951,
+     "fp": 9286,
+     "fn": 1229968,
+     "tp": 7681,
+     "recall": 0.0062061214447714985,
+     "precision": 0.4527023044733895,
+     "fpr": 0.0013457508778321671,
+     "f1": 0.012244383938990097
+    },
+    "kept_tp": 0.2966438805854864,
+    "removed_fp": 0.8326334192455347,
+    "passes": false,
+    "far_fp_share": 0.7858983832885749,
+    "far_kept_share": 0.7191471031660565,
+    "fp_votes": [
+     21856,
+     24341,
+     6707,
+     2579
+    ],
+    "tp_votes": [
+     7964,
+     10248,
+     5279,
+     2402
+    ],
+    "matched": {
+     "regions": 4,
+     "weight": 5436,
+     "strata": 9,
+     "covered": [
+      6805,
+      8637
+     ],
+     "coherence": [
+      0.4847924467592879,
+      0.38861194374886854
+     ],
+     "gradient": [
+      5.357172368451351,
+      4.290555952803066
+     ],
+     "contrast": [
+      28.19799334356723,
+      21.880918095847015
+     ]
+    },
+    "background": {
+     "regions": 12,
+     "weight": 43595,
+     "strata": 12,
+     "covered": [
+      43595,
+      4126354
+     ],
+     "coherence": [
+      0.3568358444205809,
+      0.4092034040552083
+     ],
+     "gradient": [
+      5.141539272293811,
+      4.979721257747027
+     ],
+     "contrast": [
+      23.41452907127037,
+      21.984581873631896
+     ]
+    }
+   },
+   "fragments": {
+    "Frag1": {
+     "before": {
+      "tn": 159140,
+      "fp": 4038,
+      "fn": 241315,
+      "tp": 6,
+      "recall": 2.4863149083585763e-05,
+      "precision": 0.001483679525222552,
+      "fpr": 0.024745982914363456,
+      "f1": 4.8906730788824815e-05
+     },
+     "after": {
+      "tn": 163092,
+      "fp": 86,
+      "fn": 241321,
+      "tp": 0,
+      "recall": 0.0,
+      "precision": 0.0,
+      "fpr": 0.0005270318302712376,
+      "f1": 0.0
+     },
+     "kept_tp": 0.0,
+     "removed_fp": 0.9787023278850916,
+     "passes": false,
+     "far_fp_share": 0.0,
+     "far_kept_share": 0.0,
+     "fp_votes": [
+      711,
+      3241,
+      86,
+      0
+     ],
+     "tp_votes": [
+      0,
+      6,
+      0,
+      0
+     ],
+     "matched": {
+      "regions": 0,
+      "weight": 0,
+      "strata": 0,
+      "covered": [
+       0,
+       0
+      ]
+     },
+     "background": {
+      "regions": 0,
+      "weight": 0,
+      "strata": 0,
+      "covered": [
+       0,
+       0
+      ]
+     }
+    },
+    "Frag2": {
+     "before": {
+      "tn": 2370839,
+      "fp": 22063,
+      "fn": 62185,
+      "tp": 2513,
+      "recall": 0.038842004389625644,
+      "precision": 0.10225423177083333,
+      "fpr": 0.00922018536488331,
+      "f1": 0.05629858637453234
+     },
+     "after": {
+      "tn": 2387660,
+      "fp": 5242,
+      "fn": 64030,
+      "tp": 668,
+      "recall": 0.010324894123465949,
+      "precision": 0.11302876480541456,
+      "fpr": 0.0021906455007350907,
+      "f1": 0.018921368683435306
+     },
+     "kept_tp": 0.26581774771189814,
+     "removed_fp": 0.7624076508181118,
+     "passes": false,
+     "far_fp_share": 0.9244889634229253,
+     "far_kept_share": 0.9921785578023655,
+     "fp_votes": [
+      5571,
+      11250,
+      3955,
+      1287
+     ],
+     "tp_votes": [
+      0,
+      1845,
+      668,
+      0
+     ],
+     "matched": {
+      "regions": 1,
+      "weight": 1314,
+      "strata": 2,
+      "covered": [
+       1583,
+       1858
+      ],
+      "coherence": [
+       0.45129567949852567,
+       0.36832876134384945
+      ],
+      "gradient": [
+       3.7340287378583525,
+       3.6455304927185574
+      ],
+      "contrast": [
+       19.153822973972208,
+       18.24174255919771
+      ]
+     },
+     "background": {
+      "regions": 6,
+      "weight": 20397,
+      "strata": 6,
+      "covered": [
+       20397,
+       2093700
+      ],
+      "coherence": [
+       0.3733162037170476,
+       0.44952127502837436
+      ],
+      "gradient": [
+       6.56681517985171,
+       6.113028497735641
+      ],
+      "contrast": [
+       28.37604027910236,
+       25.653364087309065
+      ]
+     }
+    },
+    "Frag3": {
+     "before": {
+      "tn": 300625,
+      "fp": 1765,
+      "fn": 104879,
+      "tp": 2331,
+      "recall": 0.021742374778472157,
+      "precision": 0.569091796875,
+      "fpr": 0.005836833228612058,
+      "f1": 0.04188453452644062
+     },
+     "after": {
+      "tn": 302390,
+      "fp": 0,
+      "fn": 107210,
+      "tp": 0,
+      "recall": 0.0,
+      "precision": null,
+      "fpr": 0.0,
+      "f1": 0.0
+     },
+     "kept_tp": 0.0,
+     "removed_fp": 1.0,
+     "passes": false,
+     "far_fp_share": 0.0,
+     "far_kept_share": null,
+     "fp_votes": [
+      1654,
+      111,
+      0,
+      0
+     ],
+     "tp_votes": [
+      989,
+      1342,
+      0,
+      0
+     ],
+     "matched": {
+      "regions": 1,
+      "weight": 1765,
+      "strata": 3,
+      "covered": [
+       1765,
+       2331
+      ],
+      "coherence": [
+       0.5104941911338705,
+       0.2823893537934479
+      ],
+      "gradient": [
+       6.1382096061290845,
+       3.0700324330241315
+      ],
+      "contrast": [
+       31.307598805741403,
+       16.00237239437923
+      ]
+     },
+     "background": {
+      "regions": 0,
+      "weight": 0,
+      "strata": 0,
+      "covered": [
+       0,
+       0
+      ]
+     }
+    },
+    "Frag4": {
+     "before": {
+      "tn": 2117531,
+      "fp": 15991,
+      "fn": 275540,
+      "tp": 8181,
+      "recall": 0.028834665040656137,
+      "precision": 0.338449445639583,
+      "fpr": 0.007495118400466459,
+      "f1": 0.05314183823601056
+     },
+     "after": {
+      "tn": 2132827,
+      "fp": 695,
+      "fn": 279072,
+      "tp": 4649,
+      "recall": 0.01638581564283222,
+      "precision": 0.8699476047904192,
+      "fpr": 0.0003257524412684753,
+      "f1": 0.0321657758635601
+     },
+     "kept_tp": 0.5682679379049016,
+     "removed_fp": 0.9565380526546182,
+     "passes": false,
+     "far_fp_share": 0.9993121130635982,
+     "far_kept_share": 1.0,
+     "fp_votes": [
+      7728,
+      7568,
+      695,
+      0
+     ],
+     "tp_votes": [
+      1152,
+      2380,
+      2330,
+      2319
+     ],
+     "matched": {
+      "regions": 0,
+      "weight": 0,
+      "strata": 0,
+      "covered": [
+       0,
+       0
+      ]
+     },
+     "background": {
+      "regions": 4,
+      "weight": 15980,
+      "strata": 4,
+      "covered": [
+       15980,
+       1492749
+      ],
+      "coherence": [
+       0.2960031065413365,
+       0.3813450203915493
+      ],
+      "gradient": [
+       3.18317438578004,
+       3.651532138319924
+      ],
+      "contrast": [
+       16.658303411807783,
+       17.74421988008902
+      ]
+     }
+    },
+    "Frag5": {
+     "before": {
+      "tn": 290629,
+      "fp": 4064,
+      "fn": 111754,
+      "tp": 0,
+      "recall": 0.0,
+      "precision": 0.0,
+      "fpr": 0.013790622783710505,
+      "f1": 0.0
+     },
+     "after": {
+      "tn": 294693,
+      "fp": 0,
+      "fn": 111754,
+      "tp": 0,
+      "recall": 0.0,
+      "precision": null,
+      "fpr": 0.0,
+      "f1": 0.0
+     },
+     "kept_tp": null,
+     "removed_fp": 1.0,
+     "passes": false,
+     "far_fp_share": 0.7682086614173228,
+     "far_kept_share": null,
+     "fp_votes": [
+      4064,
+      0,
+      0,
+      0
+     ],
+     "tp_votes": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "matched": {
+      "regions": 0,
+      "weight": 0,
+      "strata": 0,
+      "covered": [
+       0,
+       0
+      ]
+     },
+     "background": {
+      "regions": 1,
+      "weight": 3122,
+      "strata": 1,
+      "covered": [
+       3122,
+       152321
+      ],
+      "coherence": [
+       0.514727646273051,
+       0.3435782908224362
+      ],
+      "gradient": [
+       5.638503115483093,
+       4.726693517946836
+      ],
+      "contrast": [
+       24.32996291920096,
+       20.336393117588337
+      ]
+     }
+    },
+    "Frag6": {
+     "before": {
+      "tn": 1605990,
+      "fp": 7562,
+      "fn": 416083,
+      "tp": 12862,
+      "recall": 0.029985196237279837,
+      "precision": 0.6297493145319232,
+      "fpr": 0.004686554880165002,
+      "f1": 0.05724471425487739
+     },
+     "after": {
+      "tn": 1610289,
+      "fp": 3263,
+      "fn": 426581,
+      "tp": 2364,
+      "recall": 0.005511196074088753,
+      "precision": 0.4201172916296428,
+      "fpr": 0.002022246571539064,
+      "f1": 0.01087967011220235
+     },
+     "kept_tp": 0.1837972321567408,
+     "removed_fp": 0.5685003967204443,
+     "passes": false,
+     "far_fp_share": 0.542845807987305,
+     "far_kept_share": 0.23965675758504443,
+     "fp_votes": [
+      2128,
+      2171,
+      1971,
+      1292
+     ],
+     "tp_votes": [
+      5823,
+      4675,
+      2281,
+      83
+     ],
+     "matched": {
+      "regions": 2,
+      "weight": 2357,
+      "strata": 4,
+      "covered": [
+       3457,
+       4448
+      ],
+      "coherence": [
+       0.48422018259276417,
+       0.4794625898886701
+      ],
+      "gradient": [
+       5.677189341764038,
+       5.564118730469959
+      ],
+      "contrast": [
+       30.911436799193222,
+       28.31176655501029
+      ]
+     },
+     "background": {
+      "regions": 1,
+      "weight": 4096,
+      "strata": 1,
+      "covered": [
+       4096,
+       387584
+      ],
+      "coherence": [
+       0.39175260647060167,
+       0.3671367439522592
+      ],
+      "gradient": [
+       5.3055522316675185,
+       4.710762995553068
+      ],
+      "contrast": [
+       24.368278450866,
+       21.514484007618716
+      ]
+     }
+    }
+   },
+   "without": {
+    "Frag1": {
+     "before": {
+      "tn": 6685614,
+      "fp": 51445,
+      "fn": 970441,
+      "tp": 25887,
+      "recall": 0.0259824073999727,
+      "precision": 0.3347514612320902,
+      "fpr": 0.007636121340187165,
+      "f1": 0.04822196971108172
+     },
+     "after": {
+      "tn": 6727859,
+      "fp": 9200,
+      "fn": 988647,
+      "tp": 7681,
+      "recall": 0.007709308581109835,
+      "precision": 0.45500858953853446,
+      "fpr": 0.001365581034691844,
+      "f1": 0.015161728725267935
+     },
+     "kept_tp": 0.2967126356858655,
+     "removed_fp": 0.8211682379239965,
+     "passes": false,
+     "far_fp_share": 0.8475847993002236,
+     "far_kept_share": 0.7258695652173913,
+     "fp_votes": [
+      21145,
+      21100,
+      6621,
+      2579
+     ],
+     "tp_votes": [
+      7964,
+      10242,
+      5279,
+      2402
+     ],
+     "matched": {
+      "regions": 4,
+      "weight": 5436,
+      "strata": 9,
+      "covered": [
+       6805,
+       8637
+      ],
+      "coherence": [
+       0.4847924467592879,
+       0.38861194374886854
+      ],
+      "gradient": [
+       5.357172368451351,
+       4.290555952803066
+      ],
+      "contrast": [
+       28.19799334356723,
+       21.880918095847015
+      ]
+     },
+     "background": {
+      "regions": 12,
+      "weight": 43595,
+      "strata": 12,
+      "covered": [
+       43595,
+       4126354
+      ],
+      "coherence": [
+       0.3568358444205809,
+       0.4092034040552083
+      ],
+      "gradient": [
+       5.141539272293811,
+       4.979721257747027
+      ],
+      "contrast": [
+       23.41452907127037,
+       21.984581873631896
+      ]
+     }
+    },
+    "Frag2": {
+     "before": {
+      "tn": 4473915,
+      "fp": 33420,
+      "fn": 1149571,
+      "tp": 23380,
+      "recall": 0.01993263145689803,
+      "precision": 0.41161971830985916,
+      "fpr": 0.007414580899799993,
+      "f1": 0.03802395769550096
+     },
+     "after": {
+      "tn": 4503291,
+      "fp": 4044,
+      "fn": 1165938,
+      "tp": 7013,
+      "recall": 0.005978936886536607,
+      "precision": 0.6342588405534956,
+      "fpr": 0.0008972042237819022,
+      "f1": 0.01184620374186661
+     },
+     "kept_tp": 0.29995722840034217,
+     "removed_fp": 0.8789946140035907,
+     "passes": false,
+     "far_fp_share": 0.6944045481747456,
+     "far_kept_share": 0.3652324431256182,
+     "fp_votes": [
+      16285,
+      13091,
+      2752,
+      1292
+     ],
+     "tp_votes": [
+      7964,
+      8403,
+      4611,
+      2402
+     ],
+     "matched": {
+      "regions": 3,
+      "weight": 4122,
+      "strata": 7,
+      "covered": [
+       5222,
+       6779
+      ],
+      "coherence": [
+       0.4954704555367362,
+       0.3950777617207741
+      ],
+      "gradient": [
+       5.874593700474447,
+       4.496175422611666
+      ],
+      "contrast": [
+       31.081069487586607,
+       23.04100462063042
+      ]
+     },
+     "background": {
+      "regions": 6,
+      "weight": 23198,
+      "strata": 6,
+      "covered": [
+       23198,
+       2032654
+      ],
+      "coherence": [
+       0.34234537590734576,
+       0.373753640530781
+      ],
+      "gradient": [
+       3.8883556923964746,
+       3.983253123681687
+      ],
+      "contrast": [
+       19.052086442330413,
+       18.758780045354754
+      ]
+     }
+    },
+    "Frag3": {
+     "before": {
+      "tn": 6544129,
+      "fp": 53718,
+      "fn": 1106877,
+      "tp": 23562,
+      "recall": 0.020843229931026795,
+      "precision": 0.3048913043478261,
+      "fpr": 0.008141746845599785,
+      "f1": 0.03901901021678056
+     },
+     "after": {
+      "tn": 6588561,
+      "fp": 9286,
+      "fn": 1122758,
+      "tp": 7681,
+      "recall": 0.006794705419752857,
+      "precision": 0.4527023044733895,
+      "fpr": 0.0014074288173096467,
+      "f1": 0.013388460579777342
+     },
+     "kept_tp": 0.3259910024615907,
+     "removed_fp": 0.8271342939052087,
+     "passes": false,
+     "far_fp_share": 0.8117204661379798,
+     "far_kept_share": 0.7191471031660565,
+     "fp_votes": [
+      20202,
+      24230,
+      6707,
+      2579
+     ],
+     "tp_votes": [
+      6975,
+      8906,
+      5279,
+      2402
+     ],
+     "matched": {
+      "regions": 3,
+      "weight": 3671,
+      "strata": 6,
+      "covered": [
+       5040,
+       6306
+      ],
+      "coherence": [
+       0.47243516568570093,
+       0.4396832788813439
+      ],
+      "gradient": [
+       4.981653238922286,
+       4.877378075497107
+      ],
+      "contrast": [
+       26.702909268182488,
+       24.707295966479172
+      ]
+     },
+     "background": {
+      "regions": 12,
+      "weight": 43595,
+      "strata": 12,
+      "covered": [
+       43595,
+       4126354
+      ],
+      "coherence": [
+       0.3568358444205809,
+       0.4092034040552083
+      ],
+      "gradient": [
+       5.141539272293811,
+       4.979721257747027
+      ],
+      "contrast": [
+       23.41452907127037,
+       21.984581873631896
+      ]
+     }
+    },
+    "Frag4": {
+     "before": {
+      "tn": 4727223,
+      "fp": 39492,
+      "fn": 936216,
+      "tp": 17712,
+      "recall": 0.018567439052003924,
+      "precision": 0.3096286972938955,
+      "fpr": 0.008284950956790998,
+      "f1": 0.035034001495353725
+     },
+     "after": {
+      "tn": 4758124,
+      "fp": 8591,
+      "fn": 950896,
+      "tp": 3032,
+      "recall": 0.0031784369470232556,
+      "precision": 0.2608620837993633,
+      "fpr": 0.001802289417345069,
+      "f1": 0.006280351840555289
+     },
+     "kept_tp": 0.17118337850045168,
+     "removed_fp": 0.7824622708396637,
+     "passes": false,
+     "far_fp_share": 0.6994834396839866,
+     "far_kept_share": 0.6964264928413456,
+     "fp_votes": [
+      14128,
+      16773,
+      6012,
+      2579
+     ],
+     "tp_votes": [
+      6812,
+      7868,
+      2949,
+      83
+     ],
+     "matched": {
+      "regions": 4,
+      "weight": 5436,
+      "strata": 9,
+      "covered": [
+       6805,
+       8637
+      ],
+      "coherence": [
+       0.4847924467592879,
+       0.38861194374886854
+      ],
+      "gradient": [
+       5.357172368451351,
+       4.290555952803066
+      ],
+      "contrast": [
+       28.19799334356723,
+       21.880918095847015
+      ]
+     },
+     "background": {
+      "regions": 8,
+      "weight": 27615,
+      "strata": 8,
+      "covered": [
+       27615,
+       2633605
+      ],
+      "coherence": [
+       0.3920379864198685,
+       0.4253242431261941
+      ],
+      "gradient": [
+       6.274788263294719,
+       5.748305799787407
+      ],
+      "contrast": [
+       27.324161011817612,
+       24.438356440237552
+      ]
+     }
+    },
+    "Frag5": {
+     "before": {
+      "tn": 6554125,
+      "fp": 51419,
+      "fn": 1100002,
+      "tp": 25893,
+      "recall": 0.02299770404877897,
+      "precision": 0.33491566639072845,
+      "fpr": 0.007784218831938747,
+      "f1": 0.043039975665035195
+     },
+     "after": {
+      "tn": 6596258,
+      "fp": 9286,
+      "fn": 1118214,
+      "tp": 7681,
+      "recall": 0.006822128173586347,
+      "precision": 0.4527023044733895,
+      "fpr": 0.001405788834348844,
+      "f1": 0.01344169287280529
+     },
+     "kept_tp": 0.2966438805854864,
+     "removed_fp": 0.8194052782045548,
+     "passes": false,
+     "far_fp_share": 0.787296524630973,
+     "far_kept_share": 0.7191471031660565,
+     "fp_votes": [
+      17792,
+      24341,
+      6707,
+      2579
+     ],
+     "tp_votes": [
+      7964,
+      10248,
+      5279,
+      2402
+     ],
+     "matched": {
+      "regions": 4,
+      "weight": 5436,
+      "strata": 9,
+      "covered": [
+       6805,
+       8637
+      ],
+      "coherence": [
+       0.4847924467592879,
+       0.38861194374886854
+      ],
+      "gradient": [
+       5.357172368451351,
+       4.290555952803066
+      ],
+      "contrast": [
+       28.19799334356723,
+       21.880918095847015
+      ]
+     },
+     "background": {
+      "regions": 11,
+      "weight": 40473,
+      "strata": 11,
+      "covered": [
+       40473,
+       3974033
+      ],
+      "coherence": [
+       0.3446564110851867,
+       0.41426558386675466
+      ],
+      "gradient": [
+       5.103204552395684,
+       4.999239272316152
+      ],
+      "contrast": [
+       23.343914477016437,
+       22.111719602398434
+      ]
+     }
+    },
+    "Frag6": {
+     "before": {
+      "tn": 5238764,
+      "fp": 47921,
+      "fn": 795673,
+      "tp": 13031,
+      "recall": 0.01611343581829693,
+      "precision": 0.21379117994487465,
+      "fpr": 0.009064470457384921,
+      "f1": 0.02996817132291389
+     },
+     "after": {
+      "tn": 5280662,
+      "fp": 6023,
+      "fn": 803387,
+      "tp": 5317,
+      "recall": 0.0065747170781893,
+      "precision": 0.46887125220458553,
+      "fpr": 0.001139277259757296,
+      "f1": 0.012967596860656258
+     },
+     "kept_tp": 0.40802701250863327,
+     "removed_fp": 0.8743139750839924,
+     "passes": false,
+     "far_fp_share": 0.8242524154337347,
+     "far_kept_share": 0.9789141623775527,
+     "fp_votes": [
+      19728,
+      22170,
+      4736,
+      1287
+     ],
+     "tp_votes": [
+      2141,
+      5573,
+      2998,
+      2319
+     ],
+     "matched": {
+      "regions": 2,
+      "weight": 3079,
+      "strata": 5,
+      "covered": [
+       3348,
+       4189
+      ],
+      "coherence": [
+       0.4852305197182021,
+       0.31906502171200185
+      ],
+      "gradient": [
+       5.112196725028811,
+       3.3156330989671243
+      ],
+      "contrast": [
+       26.120829905791833,
+       16.958050340651226
+      ]
+     },
+     "background": {
+      "regions": 11,
+      "weight": 39499,
+      "strata": 11,
+      "covered": [
+       39499,
+       3738770
+      ],
+      "coherence": [
+       0.3532150171247789,
+       0.41356566739812023
+      ],
+      "gradient": [
+       5.124531320659727,
+       5.007611914268621
+      ],
+      "contrast": [
+       23.31562637857375,
+       22.033330471297408
+      ]
+     }
+    }
+   }
+  }
+ },
+ "candidate": false
+}
