@@ -266,10 +266,120 @@ def fit(root):
     save("fit", result)
 
 
+def get_fit():
+    import hashlib
+
+    raw = (a.HERE / "phase23-fit.json").read_bytes().replace(b"\r\n", b"\n")
+    if (
+        hashlib.sha256(raw).hexdigest()
+        != "f4717e60ef2e97d2ac8316d5429e9cc2fd102bc7febe5d4dc52abba8cc2265d6"
+    ):
+        raise ValueError("Phase 23 fit changed")
+    return json.loads(raw)
+
+
+def classify(s, y, t):
+    return np.bincount(y.astype(np.int64) * 2 + (s >= t), minlength=4)
+
+
+def calibration_bins(s, y):
+    idx = np.minimum((s * 10).astype(int), 9)
+    return np.stack([np.bincount(idx, weights=w, minlength=10) for w in (None, s, y, (s - y) ** 2)])
+
+
+def calibration_report(hist):
+    n, score, truth, err = hist
+    return dict(
+        brier=float(err.sum() / n.sum()),
+        ece=float(abs(score - truth).sum() / n.sum()),
+        bins=[
+            dict(
+                index=i,
+                count=int(m),
+                mean=float(score[i] / m) if m else None,
+                observed=float(truth[i] / m) if m else None,
+            )
+            for i, m in enumerate(n)
+        ],
+    )
+
+
+def gains(groups):
+    keys = list(groups)
+    counts = np.array(list(groups.values()))
+    pos = counts[:, 0, 2:].sum(axis=1)
+    if not np.array_equal(pos, counts[:, 1, 2:].sum(axis=1)):
+        raise ValueError("Different evaluation populations")
+    delta = counts[:, 1, 3] - counts[:, 0, 3]
+    draws = np.random.default_rng(323).integers(0, len(keys), (9999, len(keys)))
+    denominator = pos[draws].sum(axis=1)
+    ok = denominator > 0
+    values = delta[draws].sum(axis=1)[ok] / denominator[ok]
+    without = {
+        k: float((delta.sum() - delta[i]) / (pos.sum() - pos[i])) if pos.sum() > pos[i] else None
+        for i, k in enumerate(keys)
+    }
+    return dict(
+        positive_fragments=int((pos > 0).sum()),
+        defined_draws=int(ok.sum()),
+        gain=float(delta.sum() / pos.sum()) if pos.sum() else None,
+        ci=np.percentile(values, [2.5, 97.5]).tolist() if len(values) else None,
+        without=without,
+        macro_recall=[float(np.mean(counts[pos > 0, i, 3] / pos[pos > 0])) for i in range(2)]
+        if pos.sum()
+        else None,
+    )
+
+
+def paired(counts):
+    return dict(reference=metrics(counts[0]), selected=metrics(counts[1]))
+
+
+def evaluate(root):
+    from scipy.special import expit
+
+    config = get_fit()
+    cal = config["calibration"]
+    rows, groups = {}, {}
+    hist = np.zeros((2, 4, 10))
+    for f, k, s, y in samples(root, "phase23"):
+        counts = np.array([classify(s, y, t) for t in (0.5, config["threshold"])])
+        adjusted = expit(cal["intercept"] + cal["slope"] * logits(s))
+        hist[0] += calibration_bins(s, y)
+        hist[1] += calibration_bins(adjusted, y)
+        rows[k] = paired(counts)
+        groups[f] = groups.get(f, 0) + counts
+    pooled = paired(sum(groups.values()))
+    boot = gains(groups)
+    passed = (
+        boot["positive_fragments"] >= 4
+        and acceptable(pooled["selected"])
+        and boot["ci"][0] > 0
+        and min(boot["without"].values()) > 0
+    )
+    result = dict(
+        threshold=config["threshold"],
+        pooled=pooled,
+        bootstrap=boot,
+        candidate=passed,
+        fragments={k: paired(v) for k, v in groups.items()},
+        regions=rows,
+        raw=calibration_report(hist[0]),
+        adjusted=calibration_report(hist[1]),
+    )
+    save("eval", result)
+    print(pooled, boot, passed)
+
+
 if __name__ == "__main__":
     WORK.mkdir(exist_ok=True, parents=True)
     if sys.argv[1] != "plan":
         frozen()
-    {"plan": plan, "download": download, "prepare": prepare, "run": run, "fit": fit}[sys.argv[1]](
-        Path(sys.argv[2])
-    )
+    {
+        "plan": plan,
+        "download": download,
+        "prepare": prepare,
+        "run": run,
+        "fit": fit,
+        "eval": evaluate,
+    }[sys.argv[1]](Path(sys.argv[2]))
