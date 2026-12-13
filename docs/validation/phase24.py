@@ -7,6 +7,7 @@ from pathlib import Path
 import numpy as np
 import phase19 as a
 import phase20 as b
+import phase23 as prev
 from scipy import ndimage as ndi
 
 WORK = Path("data/phase24")
@@ -23,7 +24,11 @@ def plan(root):
     previous = a.read("phase21-plan.json")
     for f, pts in a.read("phase19-plan.json").items():
         old = list(a.boxes(f)) + [
-            (r, c, 706, 706) for r, c in pts + previous[f] + a.read("phase22-plan.json")[f] + a.read("phase23-plan.json")[f]
+            (r, c, 706, 706)
+            for r, c in pts
+            + previous[f]
+            + a.read("phase22-plan.json")[f]
+            + a.read("phase23-plan.json")[f]
         ]
         points[f] = a.select(a.mask_for(f, root), old)
     save("plan", points)
@@ -125,6 +130,149 @@ def run(root):
     save("scores", manifest)
 
 
-if __name__=="__main__":
-    WORK.mkdir(exist_ok=True,parents=True)
-    {"plan":plan,"download":download,"prepare":prepare,"run":run}[sys.argv[1]](Path(sys.argv[2]))
+def frozen():
+    import hashlib
+
+    for suffix, digest in {
+        "plan.json": "548718dba2dc6181d740ccd1c7b61b7b4ab56f613cb17e4f9a11b6189345de7a",
+        "protocol.md": "7669ec18538b9f14d4b5c86c36e50abe037457f182c896d82be3ddd81068971a",
+    }.items():
+        raw = (a.HERE / ("phase24-" + suffix)).read_bytes().replace(b"\r\n", b"\n")
+        if hashlib.sha256(raw).hexdigest() != digest:
+            raise ValueError(suffix)
+
+
+def features(volume, scores, valid):
+    if not valid.any() or scores.shape != valid.shape or volume.shape[1:] != valid.shape:
+        raise ValueError("Invalid spatial support")
+    ct = volume[30:32].mean(axis=0)[valid]
+    low, high = np.quantile(ct, [0.1, 0.9])
+    values = np.array([high - low, np.quantile(scores[valid].astype(float), 0.95)])
+    if not np.isfinite(values).all():
+        raise ValueError("Invalid feature")
+    return values
+
+
+def inputs(stage):
+    groups = a.read(stage + "-inputs.json")
+    hashes = a.read(stage + "-scores.json")
+    for f, pts in a.read(stage + "-plan.json").items():
+        for i, origin in enumerate(pts):
+            key = f"{f}-{i}"
+            rec = groups[f]["regions"][key]
+            if rec["origin"] != origin:
+                raise ValueError(key)
+            folder = WORK.parent / stage
+            vol = b.checked(folder / (key + ".npy"), rec["volume"])
+            with b.checked(folder / (key + ".npz"), hashes[key]["sha256"]) as data:
+                yield f, key, features(vol, data["original"], data["valid"])
+
+
+def curve(s, y):
+    bins = np.searchsorted(np.arange(1, 501) / 1000, s.astype(float), side="right")
+    counts = np.bincount(bins * 2 + y.astype(int), minlength=1002).reshape(-1, 2)
+    tn, fn = counts.cumsum(axis=0)[:-1].T
+    return np.stack((tn, counts[:, 0].sum() - tn, fn, counts[:, 1].sum() - fn), axis=1)
+
+
+def normalize(x, model):
+    return np.clip((np.asarray(x) - model["center"]) / model["scale"], -2, 2)
+
+
+def thresholds(z, params):
+    const, beta, gamma = np.asarray(params).T
+    return np.clip(
+        np.rint(const + z[..., 0, None] * beta + z[..., 1, None] * gamma), 120, 500
+    ).astype(int)
+
+
+def predict(x, model):
+    if model["params"] is None:
+        return 235
+    return int(thresholds(normalize(x, model), model["params"]).item())
+
+
+def train(x, curves):
+    import itertools
+
+    q1, med, q3 = np.quantile(x, [0.25, 0.5, 0.75], axis=0)
+    model = dict(center=med.tolist(), scale=np.where(q3 > q1, q3 - q1, 1.0).tolist())
+    coeff = (-60, -30, -15, 15, 30, 60)
+    params = list(itertools.product(range(150, 351, 5), coeff, coeff))
+    indices = thresholds(normalize(x, model), params) - 1
+    counts = curves[np.arange(len(x))[:, None], indices].sum(axis=0)
+    eligible = [i for i, row in enumerate(counts) if prev.acceptable(prev.metrics(row))]
+
+    def rank(i):
+        _, fp, _, tp = counts[i]
+        u, beta, gamma = params[i]
+        return (-tp, fp, abs(beta) + abs(gamma), u, beta, gamma)
+
+    best = min(eligible, key=rank) if eligible else None
+    fixed = [prev.metrics(row) for row in curves.sum(axis=0)]
+    model.update(
+        params=params[best] if eligible else None,
+        feasible=len(eligible),
+        fixed=prev.select(fixed) + 1 if any(map(prev.acceptable, fixed)) else 235,
+        fixed_fallback=not any(map(prev.acceptable, fixed)),
+    )
+    return model
+
+
+def choices(x, model):
+    return dict(reference=235, adaptive=predict(x, model), fixed=model["fixed"], initial=500)
+
+
+def pool(records):
+    return {name: np.sum([r[name] for r in records], axis=0) for name in records[0]}
+
+
+def metrics(record):
+    return {k: prev.metrics(v) for k, v in record.items()}
+
+
+def applications(x, curves, model):
+    return pool(
+        [{k: table[t - 1] for k, t in choices(v, model).items()} for v, table in zip(x, curves)]
+    )
+
+
+def fit(root):
+    groups = []
+    x = []
+    tables = []
+    for stage in ("phase22", "phase23"):
+        lookup = {k: v for f, k, v in inputs(stage)}
+        for f, k, s, y in prev.samples(root, stage):
+            groups.append(f)
+            x.append(lookup[k])
+            tables.append(curve(s, y))
+    groups, x, tables = map(np.asarray, (groups, x, tables))
+    if len(x) != 48:
+        raise ValueError("Incorrect development population")
+    model = train(x, tables)
+    folds = {}
+    held = []
+    for f in sorted(set(groups.tolist())):
+        test = groups == f
+        fold = train(x[~test], tables[~test])
+        result = applications(x[test], tables[test], fold)
+        folds[f] = dict(model=fold, metrics=metrics(result))
+        held.append(result)
+    out = dict(
+        model=model,
+        development=metrics(applications(x, tables, model)),
+        cross_validation=metrics(pool(held)),
+        folds=folds,
+    )
+    print(model, out["development"], out["cross_validation"])
+    save("fit", out)
+
+
+if __name__ == "__main__":
+    WORK.mkdir(exist_ok=True, parents=True)
+    if sys.argv[1] != "plan":
+        frozen()
+    {"plan": plan, "download": download, "prepare": prepare, "run": run, "fit": fit}[sys.argv[1]](
+        Path(sys.argv[2])
+    )
