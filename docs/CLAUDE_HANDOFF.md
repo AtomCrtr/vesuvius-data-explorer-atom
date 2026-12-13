@@ -1,5 +1,9 @@
 # Passation à Claude Opus
 
+## Phase 23 · Calibration du seuil de détection
+
+Sur 22 zones réservées, le rappel passe de 9,17 % à 16,42 % au seuil de 0,235. Les critères globaux sont atteints, mais les écarts entre fragments imposent une validation indépendante. La calibration logistique est écartée. [Rapport](PHASE23_CALIBRATION.md)
+
 ## Phase 22 · Fiabilité locale
 
 Sur 22 zones évaluables, les 20 % les plus proches du seuil captent 38,0 % des erreurs contre 32,6 % pour le retournement. Rappel global de l’encre à 0,5 sur les 26 zones de 7,0 %. Vérifier la calibration sur données séparées. [Rapport](PHASE22_FIABILITE.md)
