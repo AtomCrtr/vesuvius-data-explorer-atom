@@ -1,5 +1,9 @@
 # Passation à Claude Opus
 
+## Phase 26 · Faux positifs et tuilage
+
+Le vote sur trois grilles décalées élimine 11,94 % des faux positifs et fait baisser le F1 de 0,2868 à 0,2511. Filtre écarté. La texture ne permet pas de conclure sur les fibres. Vérifier le recalage sur Frag6-1 et Frag6-2. [Rapport](PHASE26_FAUX_POSITIFS.md)
+
 ## Phase 25 · Diagnostic Frag1-0 et Frag5-0
 
 Aucune des trois variantes locales ne rétablit la détection. Frag1-0 a une ROC-AUC de 0,405 et Frag5-0 de 0,816 malgré seulement 0,69 % de précision au premier centile. La géométrie CT et IR reste à vérifier indépendamment. [Rapport](PHASE25_DIAGNOSTIC.md)
