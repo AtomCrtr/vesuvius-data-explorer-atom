@@ -1,5 +1,9 @@
 # Passation à Claude Opus
 
+## Phase 20 · Choix de l’ordre et diagnostic de Frag3
+
+La stabilité au déplacement de grille perd 0,135 de ROC-AUC face à Z_out. Sur Frag3, Z_in garde l’avantage moyen aux trois profondeurs, avec des changements locaux de préférence. [Rapport](PHASE20_SELECTION.md)
+
 ## Phase 19 · Nouvelles zones sur six fragments
 
 Le 12 décembre 2026, 26 régions sur 33 sont évaluables. Z_out gagne 0,175 en moyenne au pas 128, avec une exception cohérente sur Frag3. Les fragments étaient connus. L’indépendance vis-à-vis de l’entraînement reste à démontrer. [Rapport](PHASE19_GENERALISATION.md) · [Brouillon non envoyé](PHASE19_COMMUNITY.md)
