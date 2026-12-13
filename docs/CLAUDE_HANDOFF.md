@@ -1,5 +1,9 @@
 # Passation à Claude Opus
 
+## Phase 21 · Recalage local à partir du scanner
+
+Conserver la surface nominale. Sur 17 nouvelles zones de six fragments, la correction locale donne un écart de ROC-AUC de −0,0036 [−0,0151 à +0,0073]. Sur Frag3, Z_in perd 0,0991. [Rapport](PHASE21_RECALAGE.md)
+
 ## Phase 20 · Choix de l’ordre et diagnostic de Frag3
 
 La stabilité au déplacement de grille perd 0,135 de ROC-AUC face à Z_out. Sur Frag3, Z_in garde l’avantage moyen aux trois profondeurs, avec des changements locaux de préférence. [Rapport](PHASE20_SELECTION.md)
