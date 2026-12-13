@@ -6,7 +6,7 @@ import pytest
 def phase(monkeypatch):
     from pathlib import Path
 
-    monkeypatch.syspath_prepend(str(Path(__file__).parents[1]) / "docs/validation")
+    monkeypatch.syspath_prepend(str(Path(__file__).parents[1] / "docs/validation"))
     import phase27
 
     return phase27
