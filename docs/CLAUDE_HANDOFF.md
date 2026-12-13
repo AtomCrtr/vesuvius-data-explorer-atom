@@ -1,5 +1,9 @@
 # Passation à Claude Opus
 
+## Phase 27 · Recalage scanner et infrarouge
+
+Aucune translation fiable sur Frag6-1 et Frag6-2. À ±8 pixels natifs par axe, la réduction nette maximale des faux positifs avec une translation commune vaut 5,35 %. Cette borne utilise les annotations. Ne pas corriger les images sur cette base. [Rapport](PHASE27_RECALAGE_IR.md)
+
 ## Phase 26 · Faux positifs et tuilage
 
 Le vote sur trois grilles décalées élimine 11,94 % des faux positifs et fait baisser le F1 de 0,2868 à 0,2511. Filtre écarté. La texture ne permet pas de conclure sur les fibres. Vérifier le recalage sur Frag6-1 et Frag6-2. [Rapport](PHASE26_FAUX_POSITIFS.md)
