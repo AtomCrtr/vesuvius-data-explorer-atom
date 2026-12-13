@@ -1,5 +1,9 @@
 # Passation à Claude Opus
 
+## Phase 24 · Seuil adaptatif
+
+Sur 20 zones, le seuil local donne 15,65 % de rappel contre 15,16 % à 0,235 et 16,33 % à 0,221. Il perd son avantage sans Frag6. Ne pas adopter la règle locale. [Rapport](PHASE24_SEUIL.md)
+
 ## Phase 23 · Calibration du seuil de détection
 
 Sur 22 zones réservées, le rappel passe de 9,17 % à 16,42 % au seuil de 0,235. Les critères globaux sont atteints, mais les écarts entre fragments imposent une validation indépendante. La calibration logistique est écartée. [Rapport](PHASE23_CALIBRATION.md)
