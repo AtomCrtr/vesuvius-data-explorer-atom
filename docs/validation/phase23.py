@@ -22,7 +22,9 @@ def plan(root):
     points = {}
     previous = a.read("phase21-plan.json")
     for f, pts in a.read("phase19-plan.json").items():
-        old = list(a.boxes(f)) + [(r, c, 706, 706) for r, c in pts + previous[f] + a.read("phase22-plan.json")[f]]
+        old = list(a.boxes(f)) + [
+            (r, c, 706, 706) for r, c in pts + previous[f] + a.read("phase22-plan.json")[f]
+        ]
         points[f] = a.select(a.mask_for(f, root), old)
     save("plan", points)
 
@@ -104,21 +106,170 @@ def prepare(root):
 
 
 def run(root):
-    infer=b.gpu(root)
-    manifest={}
+    infer = b.gpu(root)
+    manifest = {}
     for group in a.read("phase23-inputs.json").values():
-        for key,row in group["regions"].items():
-            volume=b.checked(WORK/(key+".npy"),row["volume"])
-            mask=b.checked(WORK/(key+"-mask.npy"),row["mask"])
-            original,_,weight=a.combine(volume,infer)
-            valid=ndi.binary_erosion(mask,iterations=16)&(weight>=weight.max()/4)&np.isfinite(original)
-            path=WORK/(key+".npz")
-            np.savez(path,original=original,valid=valid)
-            manifest[key]=dict(sha256=a.p.sha(path),valid=int(valid.sum()))
-            print(key,flush=True)
-    save("scores",manifest)
+        for key, row in group["regions"].items():
+            volume = b.checked(WORK / (key + ".npy"), row["volume"])
+            mask = b.checked(WORK / (key + "-mask.npy"), row["mask"])
+            original, _, weight = a.combine(volume, infer)
+            valid = (
+                ndi.binary_erosion(mask, iterations=16)
+                & (weight >= weight.max() / 4)
+                & np.isfinite(original)
+            )
+            path = WORK / (key + ".npz")
+            np.savez(path, original=original, valid=valid)
+            manifest[key] = dict(sha256=a.p.sha(path), valid=int(valid.sum()))
+            print(key, flush=True)
+    save("scores", manifest)
 
 
-if __name__=="__main__":
-    WORK.mkdir(exist_ok=True,parents=True)
-    {"plan":plan,"download":download,"prepare":prepare,"run":run}[sys.argv[1]](Path(sys.argv[2]))
+def frozen():
+    import hashlib
+
+    for suffix, digest in {
+        "plan.json": "ef193452e22e126d61a40f15071fbe56eea85978cf0e630676de75e4953e92b8",
+        "protocol.md": "19c158c5edc664a649149b4ebccd350c5b579545add6dfe332ef87dc3e5ae72d",
+    }.items():
+        raw = (a.HERE / ("phase23-" + suffix)).read_bytes().replace(b"\r\n", b"\n")
+        if hashlib.sha256(raw).hexdigest() != digest:
+            raise ValueError(suffix)
+
+
+def samples(root, stage):
+    from phase12_ink_eval import sample_labels
+    from PIL import Image
+
+    Image.MAX_IMAGE_PIXELS = None
+    folder = WORK.parent / stage
+    inputs = a.read(stage + "-inputs.json")
+    hashes = a.read(stage + "-scores.json")
+    plan = a.read(stage + "-plan.json")
+    coords = {f"{f}-{i}": pt for f, pts in plan.items() for i, pt in enumerate(pts)}
+    if (
+        set(hashes) != set(coords)
+        or {k: r["origin"] for v in inputs.values() for k, r in v["regions"].items()} != coords
+    ):
+        raise ValueError("Unexpected validation coordinates")
+    for k, item in hashes.items():
+        if a.p.sha(folder / (k + ".npz")) != item["sha256"]:
+            raise ValueError(k)
+    for f, frag in inputs.items():
+        path = root / a.phase(f) / f.lower() / "inklabels.png"
+        if f == "Frag4":
+            path = root / "phase11/raw/inklabels.png"
+        if a.p.sha(path) != a.read(a.phase(f) + "-eval.json")["fragments"][f]["labels"]["sha256"]:
+            raise ValueError(f)
+        truth = np.asarray(Image.open(path).convert("L")) > 127
+        if list(truth.shape) != a.previous(f)["mask_shape"]:
+            raise ValueError(f)
+        for k, r in frag["regions"].items():
+            with np.load(folder / (k + ".npz")) as z:
+                valid = z["valid"]
+                scores = z["original"][valid].astype(float)
+            if scores.size != hashes[k]["valid"] or not np.all((scores >= 0) & (scores <= 1)):
+                raise ValueError(k)
+            yield f, k, scores, sample_labels(truth, r["origin"], 0)[valid]
+
+
+def metrics(counts):
+    tn, fp, fn, tp = map(int, counts)
+
+    def ratio(x, y):
+        return x / y if y else None
+
+    return dict(
+        tn=tn,
+        fp=fp,
+        fn=fn,
+        tp=tp,
+        recall=ratio(tp, tp + fn),
+        precision=ratio(tp, tp + fp),
+        fpr=ratio(fp, tn + fp),
+        f1=ratio(2 * tp, 2 * tp + fn + fp),
+    )
+
+
+def acceptable(m):
+    return (
+        m["precision"] is not None
+        and m["fpr"] is not None
+        and m["precision"] >= 1 / 3
+        and m["fpr"] <= 0.03
+    )
+
+
+def select(curve):
+    valid = [i for i, m in enumerate(curve) if acceptable(m)]
+    return (
+        max(valid, key=lambda i: (curve[i]["tp"], -curve[i]["fp"], i)) if valid else len(curve) - 1
+    )
+
+
+def logits(s):
+    from scipy.special import logit
+
+    return logit(np.clip(s, 1e-6, 1 - 1e-6))
+
+
+def logistic(hist):
+    from scipy.optimize import minimize
+    from scipy.special import expit
+
+    n, pos, x = hist[:, hist[0] > 0]
+    x = x / n
+
+    def loss(params):
+        z = params[0] + params[1] * x
+        residual = n * expit(z) - pos
+        return float((n * np.logaddexp(0, z) - pos * z).sum() / n.sum()), np.array(
+            [residual.sum(), x @ residual]
+        ) / n.sum()
+
+    result = minimize(
+        loss,
+        [0.0, 1.0],
+        jac=True,
+        method="L-BFGS-B",
+        bounds=[(None, None), (0, None)],
+        options={"ftol": 1e-14, "gtol": 1e-10},
+    )
+    if not result.success:
+        raise ValueError(result.message)
+    return dict(intercept=float(result.x[0]), slope=float(result.x[1]))
+
+
+def fit(root):
+    thresholds = np.arange(1, 501) / 1000
+    counts = np.zeros((501, 2), dtype=np.int64)
+    hist = np.zeros((3, 4096))
+    for f, k, s, y in samples(root, "phase22"):
+        group = np.searchsorted(thresholds, s, side="right")
+        counts += np.bincount(group * 2 + y, minlength=1002).reshape(-1, 2)
+        bins = np.minimum((s * 4096).astype(int), 4095)
+        for j, w in enumerate((None, y, logits(s))):
+            hist[j] += np.bincount(bins, weights=w, minlength=4096)
+    below = counts.cumsum(axis=0)[:-1]
+    curve = [
+        metrics((tn, fp, fn, tp)) for (tn, fn), (fp, tp) in zip(below, counts.sum(axis=0) - below)
+    ]
+    i = select(curve)
+    result = dict(
+        threshold=float(thresholds[i]),
+        selected=curve[i],
+        reference=curve[-1],
+        calibration=logistic(hist),
+        feasible=sum(map(acceptable, curve)),
+    )
+    print(result)
+    save("fit", result)
+
+
+if __name__ == "__main__":
+    WORK.mkdir(exist_ok=True, parents=True)
+    if sys.argv[1] != "plan":
+        frozen()
+    {"plan": plan, "download": download, "prepare": prepare, "run": run, "fit": fit}[sys.argv[1]](
+        Path(sys.argv[2])
+    )
