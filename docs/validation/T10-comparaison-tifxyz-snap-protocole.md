@@ -103,7 +103,7 @@ Par segment, dans l'ordre publié / T10 / `tifxyz_snap` / `--midline` :
 | 20260226123353 | 66 | 14,6 / 3,2 / 2,3 / 7,2 | 33,3 / 32,5 / 19,4 / 30,8 | 47,0 / 14,0 |
 
 **Mode `--midline` : pas de conclusion.** Il trouve sa cible sur moins de 20 % des nœuds dans
-4 segments, exclus par le protocole (19,97 % arrondis à 20,0 pour `20250929040153`). Il en reste 5, sous
+4 segments, exclus par le protocole (19,99 % arrondis à 20,0 pour `20250929040153`). Il en reste 5, sous
 le minimum de 7.
 
 **Durée.** T10 corrige un segment en 2 à 10 s, `tifxyz_snap` en 4 à 20 min. L'écart est gonflé par le
