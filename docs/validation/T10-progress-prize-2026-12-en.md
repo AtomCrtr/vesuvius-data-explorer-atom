@@ -1,6 +1,6 @@
 # Progress Prize submission draft — December 2026
 
-**Not submitted yet.** Deadline: 31 December 2026, 11:59 pm Pacific (1 January, 8:59 am in Paris).
+**Not to be submitted: team lead's decision, 22 December 2026.** Kept for reference. Deadline was: 31 December 2026, 11:59 pm Pacific (1 January, 8:59 am in Paris).
 [Rules and form](https://scrollprize.org/prizes). Name, team, e-mail and Discord name are filled in
 by the team lead. Links point to `main`: merge and publish `v0.2.1` first.
 
@@ -80,4 +80,4 @@ https://github.com/AtomCrtr/vesuvius-data-explorer-atom/blob/main/docs/PHASE21_R
 - [ ] Attach the side-by-side images: [CT cross-sections](t10-coupes-20250925204843.png),
       [flattened render](t10-rendu-20250925204843.png).
 - [x] Same segments snapped with `tifxyz_snap`: [results, in French](T10-comparaison-tifxyz-snap-protocole.md).
-- [ ] Decide whether to submit, now that `tifxyz_snap` is shown to correct better.
+- [x] Decide whether to submit: no.
