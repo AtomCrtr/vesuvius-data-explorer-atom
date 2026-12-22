@@ -133,7 +133,9 @@ the T10 map, 12.6 µm as published). T10 moved fewer points (41 % against 97 %) 
 segments had to be upsampled 20 times for `tifxyz_snap`.
 [Protocol and results, in French](../validation/T10-comparaison-tifxyz-snap-protocole.md). Used as a
 check after `tifxyz_snap`, the map did not find imposed errors better than a signal from `tifxyz_snap`
-itself ([trial, in French](../validation/T10-controle-apres-snap.md)). The other
+itself ([trial, in French](../validation/T10-controle-apres-snap.md)). Better placement did not help ink
+detection: on nine measured segments, raw `tifxyz_snap` output lowered the `ink_9um` score
+([trial, in French](../validation/T10-encre-apres-snap.md)). The other
 tools were not benchmarked.
 
 ## Licence

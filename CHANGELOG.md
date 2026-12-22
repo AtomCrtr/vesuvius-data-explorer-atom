@@ -16,6 +16,8 @@ Première version destinée à PyPI.
   [Résultats](docs/validation/T10-comparaison-tifxyz-snap-protocole.md)
 - **Contrôle après `tifxyz_snap`.** La carte d'alignement ne repère pas mieux les erreurs restantes
   qu'un indice tiré de cet outil. [Résultats](docs/validation/T10-controle-apres-snap.md)
+- **Encre après `tifxyz_snap`.** Sur 9 segments mesurés, la sortie brute de cet outil dégrade la détection
+  d'encre du modèle `ink_9um`. [Résultats](docs/validation/T10-encre-apres-snap.md)
 - **Documentation.** Phases 17 à 28 indexées, feuilles de route à jour.
 
 ## 0.2.0 (21 novembre 2026, tag seulement)

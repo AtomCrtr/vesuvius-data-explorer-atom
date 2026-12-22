@@ -20,6 +20,9 @@ fragment hors des volumes admissibles aux prix. Dans l'ordre :
 1. Mesurer ce que le recalage T10 apporte à l'encre visible sur plusieurs rouleaux, avant et après,
    et face à `tifxyz_snap`, qui place mieux les segments que T10 sur PHerc0814
    ([comparaison](validation/T10-comparaison-tifxyz-snap-protocole.md)). La phase 21 invite à la prudence : l'effet peut être nul.
+   **Fait en partie (22 décembre 2026), sur PHerc0814 et pour `tifxyz_snap` seulement :** sa sortie brute dégrade l'encre
+   détectée ([résultats](validation/T10-encre-apres-snap.md)). Reste à confirmer, sur des segments neufs, la
+   piste d'une correction lissée.
 2. Reprendre l'encre avec les modèles officiels récents, sur des volumes admissibles, en respectant
    les régions réservées. [Règles des prix](https://scrollprize.org/prizes)
 3. Ne reprendre le modèle A que si l'attestation d'entraînement demandée arrive.
