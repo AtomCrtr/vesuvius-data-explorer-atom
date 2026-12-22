@@ -280,9 +280,11 @@ autres.
 
 ## 8. Reste à faire
 
+- Comparaison avec `tifxyz_snap` (22 décembre 2026) : `tifxyz_snap` place mieux les segments que T10
+  sur 9 segments sur 9. [Protocole et résultats](T10-comparaison-tifxyz-snap-protocole.md)
 - Décision du PO (22 novembre 2026) : candidater en novembre en déclarant l'échec de 2b-2, puis
   tester en décembre l'hypothèse des marches sur un échantillon neuf.
-- Section 9 : preuve sur dérive naturelle (faite). la candidature de novembre n’a pas été envoyée. [Dossier de décembre](T10-progress-prize-2026-12-en.md), échéance le 31 décembre 2026.
+- Section 9 : preuve sur dérive naturelle (faite). La candidature de novembre n’a pas été envoyée. [Dossier de décembre](T10-progress-prize-2026-12-en.md), échéance le 31 décembre 2026.
 - L'écart de la section 4 reste : les sauts de feuille ne sont pas revendiqués dans la candidature.
 
 ## 9. Dérive naturelle sur PHerc0814, règle figée avant calcul

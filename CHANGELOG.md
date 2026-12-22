@@ -11,6 +11,9 @@ Première version destinée à PyPI.
   [Validation](docs/validation/T10-carte-alignement.md#7-correctif-de-la-transition-et-critère-2b-révisé)
 - **Intégration continue.** La suite tourne sous Python 3.11, 3.12 et 3.13, ainsi que sous Windows.
   Les deux tests réseau qui attendaient un volume réel sont maintenant exécutés chaque semaine.
+- **Comparaison avec `tifxyz_snap`.** Sur 9 segments de PHerc0814, l'outil de ScrollFiesta place
+  mieux les segments que notre recalage.
+  [Résultats](docs/validation/T10-comparaison-tifxyz-snap-protocole.md)
 - **Documentation.** Phases 17 à 28 indexées, feuilles de route à jour.
 
 ## 0.2.0 (21 novembre 2026, tag seulement)

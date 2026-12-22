@@ -30,7 +30,23 @@ regions are listed by severity for an annotator, in napari or as JSON.
 
 **(3) How it fits existing work.** ScrollFiesta's `tifxyz_snap` also fits tifxyz segments to the
 sheet. This tool adds a measured uncertainty, moves only the tiles the CT supports, and records the
-provenance in `meta.json`. We have not yet benchmarked the two on shared inputs.
+provenance in `meta.json`.
+
+We benchmarked both on nine published PHerc0814 segments, with a protocol committed before the
+measurements. **`tifxyz_snap` (default mode) corrects better: its depth spread was lower on 9 of 9
+segments with both tools' instruments.**
+
+| Median over 9 segments | Published | This tool | `tifxyz_snap` |
+|---|---:|---:|---:|
+| Depth spread, our map (µm) | 12.6 | 4.7 | **1.7** |
+| Depth spread, `tifxyz_snap` recto offset, IQR (µm) | 32.6 | 31.1 | **16.7** |
+| Points moved | 0 % | 41 % | 97 % |
+| Shift difference between neighbours, p95 (µm) | 0 | 4.6 | 40.8 |
+
+This tool also improved all nine segments, though only slightly by the second instrument. It works
+directly on published grids (one node per 20 voxels), which we had to upsample for `tifxyz_snap`, and
+takes 2–10 s per segment on CPU once the CT is local. The two are complementary: `tifxyz_snap` for
+the correction, this map to check a segment and list the regions to review.
 
 **(4) Evidence.** Each selection rule and criterion was committed before its run.
 
@@ -43,6 +59,7 @@ provenance in `meta.json`. We have not yet benchmarked the two on shared inputs.
 
 **(5) Limits.**
 
+- `tifxyz_snap` gives a more accurate correction where it can be run (see 3).
 - The median reliability of snapped tiles dropped slightly on 4 of 8 new segments, which fails our
   own criterion.
 - Snapped and frozen tiles meet at a step of up to 50 µm.
@@ -62,4 +79,5 @@ https://github.com/AtomCrtr/vesuvius-data-explorer-atom/blob/main/docs/PHASE21_R
 - [ ] Merge into `main` and publish `v0.2.1` ([steps, in French](../publication.md)).
 - [ ] Attach the side-by-side images: [CT cross-sections](t10-coupes-20250925204843.png),
       [flattened render](t10-rendu-20250925204843.png).
-- [ ] Strongest addition if time allows: the same segments snapped with `tifxyz_snap`, side by side.
+- [x] Same segments snapped with `tifxyz_snap`: [results, in French](T10-comparaison-tifxyz-snap-protocole.md).
+- [ ] Decide whether to submit, now that `tifxyz_snap` is shown to correct better.
