@@ -1,6 +1,7 @@
 # T10 : contrôler un segment après `tifxyz_snap`
 
-Protocole figé le 22 décembre 2026, avant toute mesure sur données réelles. Script :
+Protocole figé le 22 décembre 2026, avant toute mesure sur données réelles.
+**Conclusion : T10 n'est pas déclaré utile après `tifxyz_snap`** ([résultats](#résultats-22-décembre-2026)). Script :
 [`T10_check_after_snap.py`](T10_check_after_snap.py). Suite de la
 [comparaison des deux outils](T10-comparaison-tifxyz-snap-protocole.md), où `tifxyz_snap` corrige mieux.
 
@@ -56,3 +57,40 @@ Il faut au moins 7 segments évaluables, sinon l'essai n'est pas concluant. T10 
 Rapportés sans seuil : précision et rappel des zones à relire, rappel selon la taille de l'erreur (25 à
 50, 50 à 75, plus de 75 µm), part de tuiles signalées sur la référence. Après les mesures, ni
 l'échantillon, ni les réglages, ni la règle ne changent. Un échec d'exécution est rapporté.
+
+## Résultats (22 décembre 2026)
+
+**L'essai est concluant et négatif.** Les 9 segments sont évaluables et ont tourné sans erreur.
+
+1. Critère 1, rempli : relire 20 % des tuiles selon T10 retrouve 43 % des tuiles mal placées (seuil : 40 %).
+2. Critère 2, **non rempli** : T10 dépasse S1 et S2 sur 3 segments (seuil : 7).
+
+L'indice S1, tiré de `tifxyz_snap` lui-même, fait au moins aussi bien : AUC médiane de
+0,82 contre 0,79 pour T10, et 46 % des erreurs retrouvées avec le même budget.
+
+| Segment | Tuiles | Mal placées | AUC T10 | AUC S1 | AUC S2 | Retrouvées à 20 %, T10 / S1 (%) | Signalements justes |
+|---|---:|---:|---:|---:|---:|---|---:|
+| 20250925161630 | 186 | 54 | 0,80 | 0,83 | 0,36 | 43 / 50 | 17 sur 18 |
+| 20250925182632 | 190 | 61 | 0,83 | 0,80 | 0,28 | 48 / 44 | 28 sur 37 |
+| 20250925204843 | 180 | 50 | 0,79 | 0,83 | 0,29 | 42 / 46 | 17 sur 28 |
+| 20250926051122 | 188 | 48 | 0,74 | 0,81 | 0,41 | 45 / 47 | 9 sur 18 |
+| 20250926165636 | 166 | 46 | 0,79 | 0,81 | 0,35 | 46 / 43 | 18 sur 28 |
+| 20250926203608 | 170 | 54 | 0,75 | 0,73 | 0,38 | 43 / 28 | 23 sur 34 |
+| 20250928235953 | 192 | 57 | 0,87 | 0,82 | 0,35 | 55 / 48 | 25 sur 28 |
+| 20250930083742 | 172 | 44 | 0,78 | 0,83 | 0,30 | 40 / 53 | 12 sur 17 |
+| 20251001060526 | 176 | 50 | 0,82 | 0,84 | 0,31 | 42 / 42 | 19 sur 28 |
+
+**Zones à relire, réglages par défaut.** 168 sur 236 (71 %) des tuiles signalées sont mal placées, contre
+29 % de l'ensemble. Mais seules 168 sur 464 (36 %) des tuiles mal placées sont signalées. Selon l'erreur :
+49 sur 183 (27 %) entre 25 et 50 µm, 49 sur 128 (38 %) entre 50 et 75 µm, 70 sur 153 (46 %) au-delà. Sur la
+référence, T10 signale 3,2 % des tuiles en médiane.
+
+**Piste, analyse décidée après coup.** En additionnant les rangs de T10 et de S1, l'AUC médiane est de
+0,84 et dépasse celle de chaque signal seul sur 7 segments sur 9 ; 48 % des erreurs sont
+retrouvées à 20 %. Cela n'est pas une validation : il faudrait un nouveau protocole et d'autres données.
+
+**Limites.** Erreurs imposées, donc peut-être différentes des erreurs réelles ; un seul volume ; une
+référence issue de `tifxyz_snap` et filtrée par T10 ; le suréchantillonnage de la comparaison
+précédente. S2 classe à l'envers : `tifxyz_snap` déplace moins les tuiles qu'il ne sait pas corriger.
+
+Données : [t10-controle-apres-snap.json](t10-controle-apres-snap.json).
