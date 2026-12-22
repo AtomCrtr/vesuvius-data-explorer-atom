@@ -1,0 +1,22 @@
+# Journal des versions
+
+## 0.2.1 (à publier)
+
+Première version destinée à PyPI.
+
+- **Recalage des segments** (`vesuvius-qc carte --recaler`). Chaque tuile fiable est désormais
+  déplacée en bloc, sans atténuation à l'intérieur de la tuile. Les tuiles isolées reçoivent ainsi
+  toute leur correction. En contrepartie, le maillage forme une marche à la frontière avec les tuiles
+  gelées, au plus égale au plafond de 50 µm.
+  [Validation](docs/validation/T10-carte-alignement.md#7-correctif-de-la-transition-et-critère-2b-révisé)
+- **Intégration continue.** La suite tourne sous Python 3.11, 3.12 et 3.13, ainsi que sous Windows.
+  Les deux tests réseau qui attendaient un volume réel sont maintenant exécutés chaque semaine.
+- **Comparaison avec `tifxyz_snap`.** Sur 9 segments de PHerc0814, l'outil de ScrollFiesta place
+  mieux les segments que notre recalage.
+  [Résultats](docs/validation/T10-comparaison-tifxyz-snap-protocole.md)
+- **Documentation.** Phases 17 à 28 indexées, feuilles de route à jour.
+
+## 0.2.0 (21 novembre 2026, tag seulement)
+
+Catalogue officiel, lecture partielle OME-Zarr avec cache local, contrôle qualité dans napari et en
+ligne de commande, surfaces VC3D, contrôle en lot, carte d'alignement et comparaison de cartes d'encre.

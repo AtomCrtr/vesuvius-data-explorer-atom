@@ -318,9 +318,10 @@ def test_committed_synthetic_example_is_schema_valid():
 
 def test_installed_console_script_emits_only_json_on_stdout(clean_volume):
     import subprocess
-    import sys
+    import sysconfig
 
-    result = subprocess.run([str(Path(sys.executable).parent / 'vesuvius-qc'), 'volume',
+    # On Windows outside a virtual environment, scripts are not next to python.exe.
+    result = subprocess.run([str(Path(sysconfig.get_path('scripts')) / 'vesuvius-qc'), 'volume',
                              str(clean_volume.store.root), '--samples', '1'],
                             capture_output=True, text=True, check=False)
     assert result.returncode == 0, result.stderr

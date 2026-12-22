@@ -127,8 +127,12 @@ may come from steps of 40–50 µm tilting the normals at tile edges: not yet te
 | Benjamin Hamm's nnInteractive refinement | Refines a voxel mask into individual sheet labels with a CUDA checkpoint and automatically generated prompts. | T10 takes a traced tifxyz surface and CT volume as inputs and returns a map and an optional corrected tifxyz using the CPU. [nnInteractive sheet refinement](https://github.com/hammb/vesuvius-surface-detection-nninteractive-refinement#nninteractive-sheet-refinement) |
 | William Stevens's patch-based unwrapping | Removes patches whose 2D overlaps imply inconsistent 3D positions, then assembles compatible patches into flattened components. | T10 measures local CT alignment of an existing trace for review. The current real-data validation covers local drift recovery. Sheet-switch detection remains unvalidated. [Progress Prize results](https://scrollprize.org/winners) |
 
-This comparison describes inputs, outputs and use cases. Relative accuracy and runtime require a
-benchmark on shared inputs.
+On nine published PHerc0814 segments, `tifxyz_snap` in its default mode placed the surface at a more
+even depth than T10 on all nine, by both tools' measurements (median spread 1.7 µm against 4.7 µm on
+the T10 map, 12.6 µm as published). T10 moved fewer points (41 % against 97 %) and ran faster. The
+segments had to be upsampled 20 times for `tifxyz_snap`.
+[Protocol and results, in French](../validation/T10-comparaison-tifxyz-snap-protocole.md). The other
+tools were not benchmarked.
 
 ## Licence
 

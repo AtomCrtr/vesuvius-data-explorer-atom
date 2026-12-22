@@ -4,12 +4,19 @@ on:
   pull_request:
 jobs:
   tests:
-    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest]
+        python: ['3.11', '3.12', '3.13']
+        include:
+          - {os: windows-latest, python: '3.13'}
+    runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
-          python-version: '3.11'
+          python-version: ${{ matrix.python }}
       - run: python -m pip install -e '.[dev]'
       - run: pytest -q
       - run: ruff check .
@@ -59,6 +66,10 @@ jobs:
       - run: python -c "from vesuvius_explorer_rust import plan"
       - run: pytest -q tests/test_rust_sampler.py
   napari:
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ['3.11', '3.13']
     runs-on: ubuntu-latest
     env:
       QT_QPA_PLATFORM: xcb
@@ -66,7 +77,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
-          python-version: '3.11'
+          python-version: ${{ matrix.python }}
       - run: sudo apt-get update && sudo apt-get install -y xvfb libegl1 libopengl0 libxcb-shape0 libxcb-cursor0 libxcb-icccm4 libxcb-keysyms1 libxkbcommon-x11-0
       - run: python -m pip install -e '.[napari,dev]' pytest-qt
       - run: npe2 validate vesuvius-data-explorer

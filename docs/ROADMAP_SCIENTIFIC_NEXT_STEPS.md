@@ -1,4 +1,30 @@
-# Feuille de route scientifique après la phase 11
+# Feuille de route scientifique
+
+## Après la phase 28 (22 décembre 2026)
+
+**Bilan des phases 19 à 28.** Le modèle A classe l'encre mieux que le hasard en moyenne, mais il en
+manque l'essentiel : 83,67 % des pixels annotés au meilleur seuil testé, 0,221 ([phase 24](PHASE24_SEUIL.md)).
+
+| Piste testée | Résultat |
+| --- | --- |
+| Ordre des couches ([19](PHASE19_GENERALISATION.md), [20](PHASE20_SELECTION.md)) | Garder Z_out par défaut ; Frag3 fait exception ; la stabilité ne permet pas de choisir l'ordre |
+| Recalage local ([21](PHASE21_RECALAGE.md)) | Aucun gain moyen fiable sur l'encre |
+| Zones à vérifier ([22](PHASE22_FIABILITE.md)) | Relire les 20 % de surface les plus proches du seuil retrouve 38,0 % des erreurs en moyenne |
+| Seuil, calibration ([23](PHASE23_CALIBRATION.md), [24](PHASE24_SEUIL.md)) | Baisser le seuil aide un peu ; calibration logistique et seuil adaptatif écartés |
+| Normalisation, vote ([25](PHASE25_DIAGNOSTIC.md), [26](PHASE26_FAUX_POSITIFS.md)) | Écartés |
+| Recalage CT et infrarouge, amas de Frag6 ([27](PHASE27_RECALAGE_IR.md), [28](PHASE28_CAS_PERSISTANTS.md)) | Pas de translation fiable ; 56,75 % des faux positifs de deux zones résistent à tous les contrôles |
+
+**Proposition, à valider par le PO.** Ne pas prolonger la série sur Frag6, qui porte sur un seul
+fragment hors des volumes admissibles aux prix. Dans l'ordre :
+
+1. Mesurer ce que le recalage T10 apporte à l'encre visible sur plusieurs rouleaux, avant et après,
+   et face à `tifxyz_snap`, qui place mieux les segments que T10 sur PHerc0814
+   ([comparaison](validation/T10-comparaison-tifxyz-snap-protocole.md)). La phase 21 invite à la prudence : l'effet peut être nul.
+2. Reprendre l'encre avec les modèles officiels récents, sur des volumes admissibles, en respectant
+   les régions réservées. [Règles des prix](https://scrollprize.org/prizes)
+3. Ne reprendre le modèle A que si l'attestation d'entraînement demandée arrive.
+
+## Après la phase 11
 
 **Priorité : valider, pas développer.** L'infrastructure suffit. Ce qui manque est une mesure d'encre contre une référence indépendante, avec un protocole gelé avant de regarder les résultats.
 
