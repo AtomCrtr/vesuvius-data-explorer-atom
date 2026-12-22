@@ -14,6 +14,8 @@ Première version destinée à PyPI.
 - **Comparaison avec `tifxyz_snap`.** Sur 9 segments de PHerc0814, l'outil de ScrollFiesta place
   mieux les segments que notre recalage.
   [Résultats](docs/validation/T10-comparaison-tifxyz-snap-protocole.md)
+- **Contrôle après `tifxyz_snap`.** La carte d'alignement ne repère pas mieux les erreurs restantes
+  qu'un indice tiré de cet outil. [Résultats](docs/validation/T10-controle-apres-snap.md)
 - **Documentation.** Phases 17 à 28 indexées, feuilles de route à jour.
 
 ## 0.2.0 (21 novembre 2026, tag seulement)

@@ -131,7 +131,9 @@ On nine published PHerc0814 segments, `tifxyz_snap` in its default mode placed t
 even depth than T10 on all nine, by both tools' measurements (median spread 1.7 µm against 4.7 µm on
 the T10 map, 12.6 µm as published). T10 moved fewer points (41 % against 97 %) and ran faster. The
 segments had to be upsampled 20 times for `tifxyz_snap`.
-[Protocol and results, in French](../validation/T10-comparaison-tifxyz-snap-protocole.md). The other
+[Protocol and results, in French](../validation/T10-comparaison-tifxyz-snap-protocole.md). Used as a
+check after `tifxyz_snap`, the map did not find imposed errors better than a signal from `tifxyz_snap`
+itself ([trial, in French](../validation/T10-controle-apres-snap.md)). The other
 tools were not benchmarked.
 
 ## Licence

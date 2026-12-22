@@ -45,8 +45,9 @@ segments with both tools' instruments.**
 
 This tool also improved all nine segments, though only slightly by the second instrument. It works
 directly on published grids (one node per 20 voxels), which we had to upsample for `tifxyz_snap`, and
-takes 2–10 s per segment on CPU once the CT is local. The two are complementary: `tifxyz_snap` for
-the correction, this map to check a segment and list the regions to review.
+takes 2–10 s per segment on CPU once the CT is local. As a check
+after `tifxyz_snap`, this map did not find imposed errors better than a signal from `tifxyz_snap`
+itself ([trial, in French](T10-controle-apres-snap.md)).
 
 **(4) Evidence.** Each selection rule and criterion was committed before its run.
 

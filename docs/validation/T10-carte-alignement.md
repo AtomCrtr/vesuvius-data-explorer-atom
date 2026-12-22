@@ -282,6 +282,8 @@ autres.
 
 - Comparaison avec `tifxyz_snap` (22 décembre 2026) : `tifxyz_snap` place mieux les segments que T10
   sur 9 segments sur 9. [Protocole et résultats](T10-comparaison-tifxyz-snap-protocole.md)
+- Contrôle après `tifxyz_snap` (22 décembre 2026) : la carte T10 repère une partie des erreurs restantes,
+  mais pas mieux qu'un indice tiré de `tifxyz_snap`. [Protocole et résultats](T10-controle-apres-snap.md)
 - Décision du PO (22 novembre 2026) : candidater en novembre en déclarant l'échec de 2b-2, puis
   tester en décembre l'hypothèse des marches sur un échantillon neuf.
 - Section 9 : preuve sur dérive naturelle (faite). La candidature de novembre n’a pas été envoyée. Celle de décembre ne le sera pas non plus (décision du PO, 22 décembre 2026) ; le [dossier](T10-progress-prize-2026-12-en.md) est conservé.
