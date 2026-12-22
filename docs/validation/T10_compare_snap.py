@@ -7,6 +7,7 @@ OUTPUT_DIR, then ``summary.json`` over the segments present. Without SEGMENT, ru
 """
 
 import json
+import os
 import shutil
 import subprocess
 import sys
@@ -33,6 +34,9 @@ from vesuvius_data_explorer.core.volume import open_levels
 
 VOLUME, STEP, MAX_POINTS = "20250804134230", 20, 60_000
 PAD, CHUNK = 45, 128  # Voxels kept around the surface: beyond both tools' reach.
+# Optional build of tifxyz_snap with TXR_OUTER_ITERS = TXR_PCG_MAX_ITERS = 1: instrument B only reads the
+# measurement made before any move, which that build reproduces exactly about six times faster.
+MEASURE_BINARY = os.environ.get("SNAP_MEASURE_BINARY")
 VARIANTS = ("published", "t10", "snap_recto", "snap_midline")
 
 
@@ -151,18 +155,15 @@ def compare(segment, array, px, binary, work):
                 "n_valid", "first", "last", "outer_iters", "n_capped_total", "recto_offset_before",
                 "recto_offset_after", "displacement", "parameters_used", "raw_chunks")}
             variants[name] = moved_nodes(work / name, points, flip)
-            if name == "snap_recto":  # Recto offset of the input, before any move.
-                reports["published"] = report
         except (RuntimeError, OSError, KeyError) as exc:
             result["errors"][name] = str(exc)
     prior = work / "snap_recto_prior.json"
     for name in variants:
-        if name == "published":
-            continue
-        maps[name] = measure(variants[name])
-        folder = dense_segment(variants[name], f"in_{name}")
+        if name != "published":
+            maps[name] = measure(variants[name])
+        folder = source if name == "published" else dense_segment(variants[name], f"in_{name}")
         try:
-            reports[name], _ = snap(binary, folder, work / "raw.zarr", work / f"check_{name}",
+            reports[name], _ = snap(MEASURE_BINARY or binary, folder, work / "raw.zarr", work / f"check_{name}",
                                     "--prior", str(prior))
         except (RuntimeError, OSError) as exc:
             result["errors"][f"B_{name}"] = str(exc)
@@ -230,6 +231,8 @@ def main():
         points = load_tifxyz(segment.uri, max_bytes=512 * 2**20).points
         spacing = np.nanmedian(np.linalg.norm(np.diff(points, axis=1), axis=-1))
         if valid(points).sum() > MAX_POINTS or round(float(spacing)) != STEP:
+            continue
+        if (out / f"{segment.segment_id}.json").exists():  # Resume after an interruption.
             continue
         work = out / f"work_{segment.segment_id}"
         shutil.rmtree(work, ignore_errors=True)

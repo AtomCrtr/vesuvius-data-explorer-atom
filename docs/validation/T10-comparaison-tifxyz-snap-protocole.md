@@ -63,3 +63,11 @@ La même règle dit si chaque outil améliore le segment publié.
 
 Interdit après les mesures : changer de segments, de réglages, d'instrument ou de règle. Un échec
 d'exécution est rapporté et compte contre la variante concernée.
+
+## Précision d'exécution, ajoutée avant tout résultat
+
+La mesure B ne lit que la première mesure de `tifxyz_snap`, faite avant tout déplacement. Elle
+utilise une compilation limitée à une itération (`TXR_OUTER_ITERS` et `TXR_PCG_MAX_ITERS` à 1).
+Sur le segment `20260226110425`, elle donne exactement les mêmes valeurs que le binaire complet. Les
+corrections comparées viennent toujours du binaire complet. Les quatre variantes, segment publié
+compris, sont mesurées avec le même fichier de paramètres.
