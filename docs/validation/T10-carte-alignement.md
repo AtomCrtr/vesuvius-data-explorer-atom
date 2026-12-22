@@ -282,7 +282,7 @@ autres.
 
 - Décision du PO (22 novembre 2026) : candidater en novembre en déclarant l'échec de 2b-2, puis
   tester en décembre l'hypothèse des marches sur un échantillon neuf.
-- Section 9 : preuve sur dérive naturelle (faite). [Réponse au formulaire de novembre](T10-progress-prize-2026-11-en.md), à soumettre après fusion sur `main`.
+- Section 9 : preuve sur dérive naturelle (faite). la candidature de novembre n’a pas été envoyée. [Dossier de décembre](T10-progress-prize-2026-12-en.md), échéance le 31 décembre 2026.
 - L'écart de la section 4 reste : les sauts de feuille ne sont pas revendiqués dans la candidature.
 
 ## 9. Dérive naturelle sur PHerc0814, règle figée avant calcul

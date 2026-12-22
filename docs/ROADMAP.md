@@ -55,6 +55,9 @@ fusion après validation.
 | T5.3 | Notation de l'alignement : `warn` au-delà de 30 µm pour les mesures fiables (proéminence ≥ 1,0) | Fusionnée (PR #23) |
 | T7 | [Contrôle qualité en lot des segments d'un volume](tasks/T7-qc-en-lot.md) | Fusionnée (PR #24) |
 | T8 | [Guide d'utilisation](guide.md) et README court | Fusionnée (PR #25) |
-| T9 | [Publication PyPI et napari hub](publication.md) | Fusionnée (PR #26) ; release `v0.2.0` à créer par le PO après sa configuration PyPI |
+| T9 | [Publication PyPI et napari hub](publication.md) | Fusionnée (PR #26) ; aucune version publiée ; release `v0.2.1` à créer par le PO après sa configuration PyPI |
 | I2 | [État de l'art 2026 : communauté, IA, lois mathématiques, manques](investigations/I2-etat-de-l-art-2026.md) | Terminée |
-| T10 | [Carte d'alignement et recalage des surfaces tifxyz (Progress Prize)](tasks/T10-carte-alignement.md) | En cours : première version validée sur 8 segments ([validation](validation/T10-carte-alignement.md)), écart à décider |
+| T10 | [Carte d'alignement et recalage des surfaces tifxyz (Progress Prize)](tasks/T10-carte-alignement.md) | Livrée (PR #28, #29, #40), [validée](validation/T10-carte-alignement.md) avec un critère en échec (2b-2). Candidature non envoyée : [dossier de décembre](validation/T10-progress-prize-2026-12-en.md), échéance le 31 décembre 2026 |
+| T11 | [Orientation des piles à 2 µm](tasks/T11-orientation-piles-2um.md) (phase 17) | Fusionnée (PR #41) |
+| T12 | [Reproduction sur PHerc0343P](tasks/T12-reproduction-343p-nos-negatifs.md) (phase 18) | Fusionnée (PR #42 à #45) |
+| Phases 19 à 28 | [Validation de la détection d'encre sur les fragments EduceLab](README.md#suivre-les-expériences) | Fusionnées (PR #46) ; [bilan et suite](ROADMAP_SCIENTIFIC_NEXT_STEPS.md) |

@@ -8,7 +8,7 @@
 | Comparer des cartes dans le même repère de surface | [Panneau de comparaison](COMPARAISON_PREDICTIONS.md) · [Rapports d’exemple](examples/README.md) |
 | Comprendre l’architecture et les performances | [Vue d’ensemble de l’explorateur](VESUVIUS_EXPLORER.md) · [Moteur Rust](ingenierie/RUST_ARCHITECTURE.md) · [Benchmarks](RUST_BENCHMARKS.md) · [Profil S3 et Dask](S3_DASK_PROFILING.md) |
 | Retrouver les spécifications et les décisions | [Feuille de route](ROADMAP.md) · [Tâches techniques](tasks/) · [Décisions d’architecture](adr/) |
-| Préparer une distribution | [Publication sur PyPI et napari hub](publication.md) |
+| Préparer une distribution | [Publication sur PyPI et napari hub](publication.md) · [Journal des versions](../CHANGELOG.md) |
 
 ## Suivre les expériences
 
@@ -20,6 +20,10 @@
 | Phases 9 et 10 | [Recalage CT et optique](recherche/phase-09/VESUVIUS_PHASE9.md) · [Recherche de références indépendantes](recherche/phase-10/VESUVIUS_PHASE10.md) |
 | Phases 11 à 13 | [Frag4 et référence infrarouge](VESUVIUS_PHASE11.md) · [Première évaluation d’encre](PHASE12_INK_EVALUATION.md) · [Généralisation sur trois fragments](PHASE13_INK_GENERALIZATION.md) |
 | Phases 14 à 16 | [Ordre Z sur fragments réservés](PHASE14_HELDOUT_ORDER.md) · [Audit a posteriori](PHASE15_AUDIT.md) · [Pas réel de la PPM](PHASE16_REAL_PITCH.md) |
+| Phases 17 à 19 | [Orientation des piles à 2 µm](PHASE17_ORIENTATION_2UM.md) · [Reproduction sur PHerc0343P](PHASE18_REPRODUCTION_343P.md) · [Ordre des couches sur six fragments](PHASE19_GENERALISATION.md) |
+| Phases 20 à 22 | [Choix de l’ordre sans annotations](PHASE20_SELECTION.md) · [Recalage local et encre](PHASE21_RECALAGE.md) · [Où vérifier les prédictions](PHASE22_FIABILITE.md) |
+| Phases 23 à 25 | [Seuil et calibration](PHASE23_CALIBRATION.md) · [Seuil adaptatif](PHASE24_SEUIL.md) · [Zones sans détection](PHASE25_DIAGNOSTIC.md) |
+| Phases 26 à 28 | [Faux positifs et tuilage](PHASE26_FAUX_POSITIFS.md) · [Recalage CT et infrarouge](PHASE27_RECALAGE_IR.md) · [Faux positifs persistants](PHASE28_CAS_PERSISTANTS.md) |
 | Expériences à venir | [Feuille de route scientifique](ROADMAP_SCIENTIFIC_NEXT_STEPS.md) |
 
 Les scripts de reproduction, protocoles gelés, métriques et captures se trouvent dans [validation/](validation/). Les chemins commençant par `data/` désignent des fichiers produits localement lors des expériences. Les documents cités par empreinte dans le [manifeste de phase 11](validation/phase11-manifest.json) gardent leur chemin d’archive.
