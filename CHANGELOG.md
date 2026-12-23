@@ -26,8 +26,8 @@ Première version destinée à PyPI.
   [Résultats](docs/validation/ENCRE-combinaison-argus-reader.md)
   Le classement tient face à des lettres tracées à la main, sur cinq segments.
   [Résultats](docs/validation/ENCRE-annotations-humaines.md)
-- **Recherche de lettres dans PHerc0813 :** méthode et script, sans résultat publié.
-  [Méthode](docs/validation/LETTRES-PHerc0813.md)
+- **Recherche de lettres dans PHerc0813 :** aucune ligne de lettres trouvée sur dix surfaces.
+  [Résultat](docs/validation/LETTRES-PHerc0813.md)
 - **Documentation.** Phases 17 à 28 indexées, feuilles de route à jour.
 
 ## 0.2.0 (21 novembre 2026, tag seulement)

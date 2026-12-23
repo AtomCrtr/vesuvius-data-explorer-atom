@@ -1,9 +1,12 @@
-# Chercher des lettres dans PHerc0813 : méthode
+# Chercher des lettres dans PHerc0813
 
-Écrit le 23 décembre 2026, pendant le calcul et avant d'avoir regardé une seule carte. Script :
+**Résultat : aucune ligne de lettres trouvée sur les dix surfaces.**
+
+La méthode a été écrite le 23 décembre 2026, pendant le calcul et avant d'avoir regardé une seule carte. Le résultat a été
+ajouté le même jour, sans changer la règle. Script :
 [`ink_survey.py`](ink_survey.py). Suite de la [comparaison des modèles](ENCRE-annotations-humaines.md).
 
-**Ce document ne contient aucun résultat.** Les règles du [prix First Letters](https://scrollprize.org/prizes) interdisent de
+**Les cartes et le détail par surface ne sont pas publiés.** Les règles du [prix First Letters](https://scrollprize.org/prizes) interdisent de
 rendre une découverte publique avant l'annonce officielle. Rien n'est envoyé au concours.
 
 ## Rouleaux admissibles au 23 décembre 2026
@@ -39,3 +42,28 @@ réglages, était négatif.
   en lignes.
 - **Candidat** : traits visibles chez les deux modèles, dans le sens normal seulement. Sinon : rien trouvé.
 - Un candidat n'est pas une lettre lue.
+
+## Résultat
+
+- **Lecture à l'aveugle des 20 cartes : aucune ne montre de lettres alignées en lignes.** On y voit des taches, des bandes, le
+  quadrillage des fibres et quelques traits isolés. Aucun candidat n'est retenu.
+- **Contrôle de l'affichage**, fait après la lecture : sur PHerc0841, les lettres connues se voient nettement avec le même
+  réglage de contraste, à une échelle encore plus réduite.
+
+| Part de la surface marquée comme encre (43,6 cm² au total) | Sens normal | Couches inversées | Inversé / normal |
+|---|---|---|---|
+| `argus-v3` | 15,2 % | 8,3 % | 0,55 |
+| `reader-v3` | 8,9 % | 3,8 % | 0,43 |
+| Pour comparer, zone à lettres de PHerc0841, `argus-v3` | 33,3 % | 8,3 % | 0,25 |
+| Pour comparer, zone à lettres de PHerc0841, `reader-v3` | 11,2 % | 1,6 % | 0,14 |
+
+Les deux modèles marquent plus dans le sens normal sur 7 surfaces sur 10. Cela ne prouve pas la présence d'encre : les deux faces
+d'une feuille de papyrus diffèrent, et cet écart peut suffire à l'expliquer. Les deux modèles ne sont pas non plus indépendants,
+`argus-v3` étant dérivé de `reader-v3`.
+
+## Limites
+
+- Dix surfaces sur 75, choisies avec des indices qui viennent d'autres modèles. Le rouleau n'est pas écarté.
+- Une surface mal placée ne montre pas l'encre, même s'il y en a. Le placement n'a pas été revérifié ici.
+- Lecture faite par un assistant IA, sans papyrologue. Les 20 cartes ont été vues en réduction, 5 ont été relues en grand.
+- L'aveugle est partiel : les deux cartes d'une même surface ont la même forme et se reconnaissent comme une paire.
