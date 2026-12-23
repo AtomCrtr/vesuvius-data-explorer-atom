@@ -20,6 +20,8 @@ Première version destinée à PyPI.
   d'encre du modèle `ink_9um`. [Résultats](docs/validation/T10-encre-apres-snap.md)
   Lisser la correction évite cette perte, mais n'apporte pas de gain démontré.
   [Résultats](docs/validation/T10-encre-snap-lisse.md)
+- **Comparaison de quatre modèles d'encre à 9 µm.** `argus-v3` et `reader-v3` dépassent nettement `ink_9um` sur
+  des segments absents de leur entraînement. [Résultats](docs/validation/ENCRE-comparaison-modeles-9um.md)
 - **Documentation.** Phases 17 à 28 indexées, feuilles de route à jour.
 
 ## 0.2.0 (21 novembre 2026, tag seulement)

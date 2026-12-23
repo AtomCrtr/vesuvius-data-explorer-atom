@@ -22,10 +22,12 @@ fragment hors des volumes admissibles aux prix. Dans l'ordre :
    ([comparaison](validation/T10-comparaison-tifxyz-snap-protocole.md)). La phase 21 invite à la prudence : l'effet peut être nul.
    **Fait en partie (22 décembre 2026), sur PHerc0814 et pour `tifxyz_snap` seulement :** sa sortie brute dégrade l'encre
    détectée ([résultats](validation/T10-encre-apres-snap.md)), et une correction lissée n'apporte pas de gain
-   démontré ([résultats](validation/T10-encre-snap-lisse.md)). Proposition, à valider par le PO : arrêter le
-   recalage et passer au point 2.
-2. Reprendre l'encre avec les modèles officiels récents, sur des volumes admissibles, en respectant
+   démontré ([résultats](validation/T10-encre-snap-lisse.md)). **Décision du PO (23 décembre 2026) : le
+   recalage est arrêté.**
+2. Reprendre l'encre avec les modèles récents, sur des volumes admissibles, en respectant
    les régions réservées. [Règles des prix](https://scrollprize.org/prizes)
+   **Première étape faite (23 décembre 2026) :** sur 12 segments absents de leur entraînement, `argus-v3` et `reader-v3`
+   retrouvent bien mieux l'encre qu'`ink_9um` ([comparaison](validation/ENCRE-comparaison-modeles-9um.md)).
 3. Ne reprendre le modèle A que si l'attestation d'entraînement demandée arrive.
 
 ## Après la phase 11
