@@ -1,0 +1,41 @@
+# Chercher des lettres dans PHerc0813 : méthode
+
+Écrit le 23 décembre 2026, pendant le calcul et avant d'avoir regardé une seule carte. Script :
+[`ink_survey.py`](ink_survey.py). Suite de la [comparaison des modèles](ENCRE-annotations-humaines.md).
+
+**Ce document ne contient aucun résultat.** Les règles du [prix First Letters](https://scrollprize.org/prizes) interdisent de
+rendre une découverte publique avant l'annonce officielle. Rien n'est envoyé au concours.
+
+## Rouleaux admissibles au 23 décembre 2026
+
+Seize rouleaux : PHerc0125, 0175A, 0175B, 0191, 0257, 0268, 0483A, 0483B, 0490A, 0490B, 0800, 0813, 0826, 1203, 1218 et 1545.
+Vérifier la page du prix avant tout travail : la liste change vite.
+
+PHerc0813 est choisi parce que 75 surfaces y sont déjà publiées et rendues, dont 52 d'au moins 4 cm², et que nous n'avons trouvé
+aucun passage publié d'`argus-v3` ou de `reader-v3` sur l'ensemble. Un essai publié par d'autres sur 18 morceaux, avec d'autres
+réglages, était négatif.
+
+## Sources
+
+- Surfaces : [pscamillo/vesuvius-eligible-meshes](https://github.com/pscamillo/vesuvius-eligible-meshes).
+- Rendus et scores : [eligible-scroll-atlas](https://github.com/rodriguescarson/eligible-scroll-atlas), Carson Rodrigues,
+  CC BY-NC 4.0.
+- Modèles : [`argus-v3`](https://huggingface.co/ruiconte/argus-v3) et
+  [`reader-v3`](https://huggingface.co/domenicor046/reader-v3) ; réseau : [ink-swarm](https://github.com/ruiconte/ink-swarm).
+
+## Méthode
+
+- **Dix surfaces.** Les 4 retenues par l'atlas : z5888_w020, z7696_w020, z12496_w060, z13088_w040. Puis les 6 meilleures selon le
+  rang Hecate de l'atlas, parmi celles non rejetées à l'oeil, alignées à moins de 15° et d'au moins 3,4 cm² : z6496_w040,
+  z13696_w040, z11904_w060, z12496_w080, z14304_w060, z11296_w040.
+- **Lecture.** 17 couches centrées, tuiles de 384 pixels au pas de 192, sans rotation. Chaque surface est lue dans le sens normal,
+  puis avec les couches inversées.
+- **Contrôle fait avant.** Sur une zone de PHerc0841 où des lettres sont connues, corrélation avec la carte publiée de 0,99
+  (`argus-v3`) et 0,98 (`reader-v3`). La part marquée comme encre passe de 33 à 8 % et de 11 à 2 % en couches inversées.
+
+## Règle de lecture
+
+- Les cartes normales et inversées sont mélangées, étiquettes masquées. On note celles qui montrent des traits de lettres alignés
+  en lignes.
+- **Candidat** : traits visibles chez les deux modèles, dans le sens normal seulement. Sinon : rien trouvé.
+- Un candidat n'est pas une lettre lue.
