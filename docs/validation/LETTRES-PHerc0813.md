@@ -64,6 +64,23 @@ d'une feuille de papyrus diffèrent, et cet écart peut suffire à l'expliquer. 
 ## Limites
 
 - Dix surfaces sur 75, choisies avec des indices qui viennent d'autres modèles. Le rouleau n'est pas écarté.
-- Une surface mal placée ne montre pas l'encre, même s'il y en a. Le placement n'a pas été revérifié ici.
+- **Les surfaces sont mal placées, donc ce résultat négatif est faible.** Voir la vérification ci-dessous.
 - Lecture faite par un assistant IA, sans papyrologue. Les 20 cartes ont été vues en réduction, 5 ont été relues en grand.
 - L'aveugle est partiel : les deux cartes d'une même surface ont la même forme et se reconnaissent comme une paire.
+
+## Vérification du placement, faite après la lecture
+
+La [carte d'alignement T10](T10-carte-alignement.md) a été calculée sur les dix surfaces publiées, avec ses réglages par défaut.
+
+| Mesure, par surface | Minimum | Médiane | Maximum |
+|---|---|---|---|
+| Tuiles où la position de la feuille est mesurable | 19 % | 23 % | 50 % |
+| Dérive médiane de ces tuiles | 17,9 µm | 24,1 µm | 24,9 µm |
+| Part de ces tuiles à plus de 25 µm | 40 % | 48 à 49 % | 50 % |
+
+- La dérive est mesurée par rapport au décalage habituel de chaque surface, pas par rapport à l'encre.
+- Sur les autres tuiles, la carte ne dit rien : le placement y est inconnu, pas forcément mauvais.
+- Une surface a été recalée avec `tifxyz_snap`, puis relue par les deux modèles dans les deux sens : toujours aucune ligne de
+  lettres. L'outil n'y trouve toutefois la feuille que pour 38 % des points.
+
+**L'absence de lettres peut donc venir du placement autant que de l'absence d'encre lisible.**
