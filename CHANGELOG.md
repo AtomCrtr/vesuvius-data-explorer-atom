@@ -24,6 +24,8 @@ Première version destinée à PyPI.
   des segments absents de leur entraînement. [Résultats](docs/validation/ENCRE-comparaison-modeles-9um.md)
   Combiner `argus-v3` et `reader-v4` réduit trop peu les fausses traces pour être utile.
   [Résultats](docs/validation/ENCRE-combinaison-argus-reader.md)
+  Le classement tient face à des lettres tracées à la main, sur cinq segments.
+  [Résultats](docs/validation/ENCRE-annotations-humaines.md)
 - **Documentation.** Phases 17 à 28 indexées, feuilles de route à jour.
 
 ## 0.2.0 (21 novembre 2026, tag seulement)
