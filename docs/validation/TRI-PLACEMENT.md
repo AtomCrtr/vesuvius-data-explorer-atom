@@ -54,6 +54,8 @@ L'[atlas](https://github.com/rodriguescarson/eligible-scroll-atlas) publie un av
 **Le score ne rejoint pas l'avis visuel sur les grandes surfaces, celles que la règle retient.** L'effectif est faible, mais cela
 interdit de lire le classement comme une mesure de qualité établie.
 
+**Suite :** les dix surfaces les mieux notées de PHerc0800 ont été lues, [sans ligne de lettres](LETTRES-PHerc0800.md).
+
 ## Limites
 
 - Le score dit où la feuille est nette et régulière, pas où il y a de l'encre.

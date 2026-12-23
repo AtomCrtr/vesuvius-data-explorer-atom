@@ -32,6 +32,8 @@ fragment hors des volumes admissibles aux prix. Dans l'ordre :
    Le classement tient face à des lettres tracées à la main ([essai](validation/ENCRE-annotations-humaines.md)).
    Suite : aucune ligne de lettres trouvée sur dix surfaces de PHerc0813 ([essai](validation/LETTRES-PHerc0813.md)),
    puis [tri par placement](validation/TRI-PLACEMENT.md) des autres rouleaux : PHerc0800 en tête.
+   Aucune ligne de lettres non plus sur les dix surfaces les mieux notées de PHerc0800
+   ([essai](validation/LETTRES-PHerc0800.md)).
 3. Ne reprendre le modèle A que si l'attestation d'entraînement demandée arrive.
 
 ## Après la phase 11
