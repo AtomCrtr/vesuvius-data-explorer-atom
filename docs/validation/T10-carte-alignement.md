@@ -286,6 +286,8 @@ autres.
   mais pas mieux qu'un indice tiré de `tifxyz_snap`. [Protocole et résultats](T10-controle-apres-snap.md)
 - Encre après `tifxyz_snap` (22 décembre 2026) : sa sortie brute dégrade la détection d'encre sur les 9
   segments mesurés. [Protocole et résultats](T10-encre-apres-snap.md)
+- Correction lissée de `tifxyz_snap` (23 décembre 2026) : aucun gain démontré sur l'encre.
+  [Protocole et résultats](T10-encre-snap-lisse.md)
 - Décision du PO (22 novembre 2026) : candidater en novembre en déclarant l'échec de 2b-2, puis
   tester en décembre l'hypothèse des marches sur un échantillon neuf.
 - Section 9 : preuve sur dérive naturelle (faite). La candidature de novembre n’a pas été envoyée. Celle de décembre ne le sera pas non plus (décision du PO, 22 décembre 2026) ; le [dossier](T10-progress-prize-2026-12-en.md) est conservé.

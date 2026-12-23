@@ -135,7 +135,8 @@ segments had to be upsampled 20 times for `tifxyz_snap`.
 check after `tifxyz_snap`, the map did not find imposed errors better than a signal from `tifxyz_snap`
 itself ([trial, in French](../validation/T10-controle-apres-snap.md)). Better placement did not help ink
 detection: on nine measured segments, raw `tifxyz_snap` output lowered the `ink_9um` score
-([trial, in French](../validation/T10-encre-apres-snap.md)). The other
+([trial, in French](../validation/T10-encre-apres-snap.md)). Smoothing the correction avoided the loss but showed
+no gain ([trial, in French](../validation/T10-encre-snap-lisse.md)). The other
 tools were not benchmarked.
 
 ## Licence

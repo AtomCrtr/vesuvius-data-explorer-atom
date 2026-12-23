@@ -98,7 +98,8 @@ fenêtres mesurées. Les AUC diffèrent donc du tableau précédent.
   Un segment sur les 4 contredit cette explication : sur 20250925212701, la sortie brute fait mieux que la surface publiée.
 - **Lisser la correction** (gaussienne, écart type de 40 voxels) rend une AUC au moins égale à celle du segment
   publié sur les 4 segments (gain médian de 0,02). C'est une piste, pas un résultat : 4 fenêtres,
-  réglage choisi après coup et non comparé à d'autres.
+  réglage choisi après coup et non comparé à d'autres. **Testée ensuite sur des zones neuves, elle n'est pas
+  confirmée** ([essai du 23 décembre 2026](T10-encre-snap-lisse.md)).
 
 ## Portée
 

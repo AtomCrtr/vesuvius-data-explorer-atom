@@ -44,3 +44,39 @@ aussi bien que la lissée, le gain ne vient pas d'un meilleur placement. Rien ne
 
 Celles de l'essai précédent : un volume, un modèle, une référence issue de modèles appliqués aux segments publiés.
 Les zones sont neuves, mais pas les segments, et deux segments peuvent se recouvrir dans le rouleau.
+
+## Résultats (23 décembre 2026)
+
+**La piste n'est pas confirmée.** La correction lissée fait mieux que le segment publié sur 5 segments sur 9
+(il en fallait 8), avec un gain médian de 0,002 (il en fallait 0,02). Deux segments sont exclus : aucune de
+leurs fenêtres ne passe le contrôle. L'essai atteint tout juste le minimum de 9 segments mesurés.
+
+| Segment | Contrôle | AUC publié | AUC lissé | Écart du lissé | Écart de l'inversé | Écart de la sortie brute |
+|---|---:|---:|---:|---:|---:|---:|
+| 20250925161630 | 0,922 | 0,728 | 0,733 | +0,004 | −0,004 | −0,070 |
+| 20250925182632 | 0,926 | 0,674 | 0,653 | −0,022 | −0,018 | −0,085 |
+| 20250925212701 | exclu | – | – | – | – | – |
+| 20250925222237 | exclu | – | – | – | – | – |
+| 20250926051122 | 0,882 | 0,735 | 0,769 | +0,034 | −0,020 | −0,089 |
+| 20250926165636 | 0,879 | 0,587 | 0,577 | −0,010 | +0,011 | −0,061 |
+| 20250926203608 | 0,904 | 0,749 | 0,757 | +0,008 | +0,002 | −0,061 |
+| 20250928235953 | 0,860 | 0,645 | 0,643 | −0,002 | +0,001 | −0,064 |
+| 20250929040153 | 0,871 | 0,782 | 0,768 | −0,014 | −0,011 | −0,118 |
+| 20250930083742 | 0,908 | 0,715 | 0,722 | +0,006 | −0,015 | −0,066 |
+| 20251001060526 | 0,881 | 0,739 | 0,741 | +0,002 | −0,001 | −0,037 |
+
+- **Lissée ou inversée, la correction ne change presque rien.** La lissée ne dépasse l'inversée que sur 5
+  segments sur 9 : le sens de la correction n'a pas d'effet démontré.
+- **La sortie brute dégrade encore l'encre**, sur les 9 segments (écart médian de −0,066). Ce résultat de
+  l'essai précédent se retrouve donc sur des zones neuves.
+- **Le gain de 0,02 vu au diagnostic** venait de 4 petites zones choisies après coup. Il ne se reproduit pas.
+
+## Conclusion
+
+Sur ce volume et avec ce modèle, aucun des recalages testés à partir de `tifxyz_snap` n'améliore la détection
+d'encre. La correction lissée reste sous 2,5 voxels (environ 20 µm) pour l'essentiel des points, et le modèle
+a été entraîné avec des décalages de profondeur allant jusqu'à 2 voxels : il est peut-être déjà
+insensible à des écarts de cet ordre. Cela reste une hypothèse. L'essai ne dit rien des segments très mal
+placés, des sauts de feuille, ni du recalage T10 lui-même, non testé ici.
+
+Données : [t10-encre-snap-lisse.json](t10-encre-snap-lisse.json).
