@@ -30,7 +30,8 @@ fragment hors des volumes admissibles aux prix. Dans l'ordre :
    retrouvent bien mieux l'encre qu'`ink_9um` ([comparaison](validation/ENCRE-comparaison-modeles-9um.md)).
    Combiner `argus-v3` et `reader-v4` n'apporte pas de gain utile ([essai](validation/ENCRE-combinaison-argus-reader.md)).
    Le classement tient face à des lettres tracées à la main ([essai](validation/ENCRE-annotations-humaines.md)).
-   Suite : aucune ligne de lettres trouvée sur dix surfaces de PHerc0813 ([essai](validation/LETTRES-PHerc0813.md)).
+   Suite : aucune ligne de lettres trouvée sur dix surfaces de PHerc0813 ([essai](validation/LETTRES-PHerc0813.md)),
+   puis [tri par placement](validation/TRI-PLACEMENT.md) des autres rouleaux : PHerc0800 en tête.
 3. Ne reprendre le modèle A que si l'attestation d'entraînement demandée arrive.
 
 ## Après la phase 11

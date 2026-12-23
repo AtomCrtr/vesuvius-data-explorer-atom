@@ -64,7 +64,7 @@ d'une feuille de papyrus diffèrent, et cet écart peut suffire à l'expliquer. 
 ## Limites
 
 - Dix surfaces sur 75, choisies avec des indices qui viennent d'autres modèles. Le rouleau n'est pas écarté.
-- **Les surfaces sont mal placées, donc ce résultat négatif est faible.** Voir la vérification ci-dessous.
+- Les surfaces sont un peu moins bien placées que celles où des lettres se lisent. Voir la vérification ci-dessous.
 - Lecture faite par un assistant IA, sans papyrologue. Les 20 cartes ont été vues en réduction, 5 ont été relues en grand.
 - L'aveugle est partiel : les deux cartes d'une même surface ont la même forme et se reconnaissent comme une paire.
 
@@ -83,4 +83,8 @@ La [carte d'alignement T10](T10-carte-alignement.md) a été calculée sur les d
 - Une surface a été recalée avec `tifxyz_snap`, puis relue par les deux modèles dans les deux sens : toujours aucune ligne de
   lettres. L'outil n'y trouve toutefois la feuille que pour 38 % des points.
 
-**L'absence de lettres peut donc venir du placement autant que de l'absence d'encre lisible.**
+**Correction du 23 décembre 2026.** Une première version de cette page concluait que le placement pouvait expliquer l'absence de
+lettres autant que l'absence d'encre lisible, sans point de comparaison. Mesurées de la même façon, 5 surfaces où des lettres se
+lisent ont aussi un placement imparfait : 32 % de tuiles mesurables, dont 35 % à plus de 25 µm (médianes), contre 23 % et 48 %
+ici. Le placement affaiblit donc ce résultat négatif, mais ne suffit pas à l'expliquer. Détail :
+[tri par placement](TRI-PLACEMENT.md).
