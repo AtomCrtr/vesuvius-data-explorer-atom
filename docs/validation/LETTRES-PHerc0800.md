@@ -40,8 +40,9 @@ publiée de ces surfaces avec `argus-v3` ou `reader-v3`.
 
 - Dix surfaces sur 95. Le rouleau n'est pas écarté.
 - Le score de placement est fragile sur les surfaces d'au moins 3 cm² : bien notée ne veut pas dire bien placée.
-- L'orientation des surfaces n'a pas été vérifiée. Si elle est retournée, le sens « inversé » est le bon ; la lecture à l'aveugle
-  couvre les deux sens et n'y trouve pas de ligne non plus.
+- Le sens « normal » est celui des surfaces de l'équipe, d'après la
+  [vérification géométrique de l'atlas](https://github.com/rodriguescarson/eligible-scroll-atlas/tree/main/repro/orientation),
+  que nous n'avons pas refaite. Précision ajoutée le 23 décembre 2026 : la première version disait l'orientation non vérifiée.
 - Les deux modèles ne sont pas indépendants : `argus-v3` est dérivé de `reader-v3`.
 - Lecture faite par un assistant IA, sans papyrologue. Les 20 cartes ont été vues en réduction ; 3 ont été relues en grand, après
   ouverture de la clé.
