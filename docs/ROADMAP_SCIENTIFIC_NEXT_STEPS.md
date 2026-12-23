@@ -28,6 +28,7 @@ fragment hors des volumes admissibles aux prix. Dans l'ordre :
    les régions réservées. [Règles des prix](https://scrollprize.org/prizes)
    **Première étape faite (23 décembre 2026) :** sur 12 segments absents de leur entraînement, `argus-v3` et `reader-v3`
    retrouvent bien mieux l'encre qu'`ink_9um` ([comparaison](validation/ENCRE-comparaison-modeles-9um.md)).
+   Combiner `argus-v3` et `reader-v4` n'apporte pas de gain utile ([essai](validation/ENCRE-combinaison-argus-reader.md)).
 3. Ne reprendre le modèle A que si l'attestation d'entraînement demandée arrive.
 
 ## Après la phase 11
