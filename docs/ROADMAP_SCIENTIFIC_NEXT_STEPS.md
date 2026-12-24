@@ -34,6 +34,8 @@ fragment hors des volumes admissibles aux prix. Dans l'ordre :
    puis [tri par placement](validation/TRI-PLACEMENT.md) des autres rouleaux : PHerc0800 en tête.
    Aucune ligne de lettres non plus sur les dix surfaces les mieux notées de PHerc0800
    ([essai](validation/LETTRES-PHerc0800.md)).
+   Toutes les surfaces retenues par le tri sont lues, sans ligne de lettres confirmée
+   ([bilan](validation/LETTRES-bilan.md), 24 décembre 2026). La recherche attend de meilleures surfaces.
 3. Ne reprendre le modèle A que si l'attestation d'entraînement demandée arrive.
 
 ## Après la phase 11

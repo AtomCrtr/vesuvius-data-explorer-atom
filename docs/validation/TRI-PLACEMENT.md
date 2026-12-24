@@ -55,6 +55,7 @@ L'[atlas](https://github.com/rodriguescarson/eligible-scroll-atlas) publie un av
 interdit de lire le classement comme une mesure de qualité établie.
 
 **Suite :** les dix surfaces les mieux notées de PHerc0800 ont été lues, [sans ligne de lettres](LETTRES-PHerc0800.md).
+Les autres surfaces retenues ont été lues ensuite ([bilan](LETTRES-bilan.md)).
 
 ## Limites
 

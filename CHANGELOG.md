@@ -33,6 +33,8 @@ Première version destinée à PyPI.
   [Classement](docs/validation/TRI-PLACEMENT.md)
   Aucune ligne de lettres trouvée sur ses dix surfaces les mieux notées.
   [Résultat](docs/validation/LETTRES-PHerc0800.md)
+  Vingt surfaces de plus, sur trois rouleaux, sans ligne de lettres confirmée. Toutes les surfaces
+  retenues par le tri sont lues. [Bilan](docs/validation/LETTRES-bilan.md)
 - **Documentation.** Phases 17 à 28 indexées, feuilles de route à jour.
 
 ## 0.2.0 (21 novembre 2026, tag seulement)
