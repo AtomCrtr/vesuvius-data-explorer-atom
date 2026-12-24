@@ -1,0 +1,54 @@
+# Chercher des lettres : les vingt surfaces suivantes, et bilan
+
+24 décembre 2026. Suite de [PHerc0813](LETTRES-PHerc0813.md), [du tri par placement](TRI-PLACEMENT.md) et
+[de PHerc0800](LETTRES-PHerc0800.md).
+
+**Résultat : aucune ligne de lettres confirmée sur vingt surfaces de plus.** Les 31 surfaces retenues par le tri ont
+maintenant toutes été lues.
+
+Les cartes et le détail par surface ne sont pas publiés, et rien n'est envoyé au concours.
+
+## Ce qui a été lu
+
+| Lot | Surfaces | Aire lue |
+|---|---|---|
+| PHerc0800, deuxième lecture | z6272_w060, z10464_w080, z12272_w040, z16464_w040, z14064_w040, z9264_w100, z9872_w100, z8672_w080, z14064_w060, z12272_w060 | 57,6 cm² |
+| PHerc0813 | z12496_w040, z6496_w060, z13088_w060, z13696_w060, z14304_w040 | 21,0 cm² |
+| PHerc0125 | z7536_w095, z16544_w045, z16544_w060, z14144_w040, z10544_w035 | 24,3 cm² |
+
+- **Deux surfaces de PHerc0800** sont juste sous le seuil de placement (0,151 et 0,148 pour 0,158).
+- **Trois surfaces de PHerc0125** n'ont pas d'images de couches publiées. Elles ont été rendues depuis le volume, après un
+  calage sur les deux autres surfaces du rouleau (corrélations de 0,97 et 0,95 avec les images publiées).
+
+## Méthode
+
+La même que pour les deux premiers essais : `argus-v3` et `reader-v3`, 17 couches centrées, sens normal puis couches
+inversées, cartes mélangées, notes écrites avant d'ouvrir la clé. Un candidat demande au moins 3 formes de lettres alignées,
+chez les deux modèles, dans le sens normal seulement.
+
+## Un candidat faible, non confirmé
+
+Au cours de ces lectures, un candidat faible a rempli la règle. Il a ensuite été soumis à des essais dont les seuils étaient
+écrits avant les calculs :
+
+- **un modèle d'une autre famille** (`ink_9um`) ne marque pas ces formes davantage que le fond ;
+- **après recalage du placement** par `tifxyz_snap`, trop peu de ces formes subsistent.
+
+Les deux essais échouent. Le candidat est abandonné.
+
+## Ce que cela permet de dire
+
+- **Aucune lettre confirmée** sur les surfaces retenues de PHerc0800, PHerc0813 et PHerc0125.
+- **Cela ne veut pas dire que ces rouleaux sont sans écriture.** Le tri ne retient que 31 surfaces sur 531, son score reste
+  fragile, et une surface mal placée cache l'encre.
+- **Ce document n'établit pas la sensibilité de la méthode** sur ce type de surfaces : un résultat négatif reste faible.
+
+## Suite
+
+Arrêter la recherche sur ces surfaces jusqu'à ce que de mieux placées soient publiées.
+
+## Limites
+
+- Lecture faite par un assistant IA, sans papyrologue.
+- L'aveugle est partiel : les deux cartes d'une même surface ont la même forme.
+- `argus-v3` est dérivé de `reader-v3` : les deux modèles ne sont pas indépendants.

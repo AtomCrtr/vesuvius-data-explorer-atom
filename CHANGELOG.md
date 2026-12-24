@@ -26,6 +26,15 @@ Première version destinée à PyPI.
   [Résultats](docs/validation/ENCRE-combinaison-argus-reader.md)
   Le classement tient face à des lettres tracées à la main, sur cinq segments.
   [Résultats](docs/validation/ENCRE-annotations-humaines.md)
+- **Recherche de lettres dans PHerc0813 :** aucune ligne de lettres trouvée sur dix surfaces,
+  un peu moins bien placées que celles où des lettres se lisent.
+  [Résultat](docs/validation/LETTRES-PHerc0813.md)
+- **Tri par placement** de 531 surfaces de six rouleaux : PHerc0800 en tête, score encore fragile.
+  [Classement](docs/validation/TRI-PLACEMENT.md)
+  Aucune ligne de lettres trouvée sur ses dix surfaces les mieux notées.
+  [Résultat](docs/validation/LETTRES-PHerc0800.md)
+  Vingt surfaces de plus, sur trois rouleaux, sans ligne de lettres confirmée. Toutes les surfaces
+  retenues par le tri sont lues. [Bilan](docs/validation/LETTRES-bilan.md)
 - **Documentation.** Phases 17 à 28 indexées, feuilles de route à jour.
 
 ## 0.2.0 (21 novembre 2026, tag seulement)
