@@ -254,7 +254,7 @@ def test_surface_budget_and_degenerate_metrics_are_json_safe(tmp_path):
     assert report['schema_version'] == '1.1'
     assert report['parameters']['stride'] == 4 and report['parameters']['grid_shape'] == [64, 64]
     assert report['budget']['voxels_read'] == 3 * 16 * 16
-    assert results['surface.valid']['status'] == 'pass' and results['surface.valid']['value'] == 0
+    assert results['surface.valid']['status'] == 'warn' and results['surface.valid']['value'] == 0
     assert results['surface.holes']['status'] == 'pass'
     assert results['surface.stretch']['status'] == 'skipped'
     assert results['surface.normal_flips']['status'] == 'skipped'

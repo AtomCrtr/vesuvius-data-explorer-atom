@@ -2,6 +2,7 @@
 import argparse
 import json
 import sys
+from math import isfinite
 from pathlib import Path
 
 from .core.geometry import verified_sampling
@@ -19,6 +20,25 @@ class _UsageError(ValueError):
 class _Parser(argparse.ArgumentParser):
     def error(self, message):
         raise _UsageError(message)
+
+
+def _number(accept, expected):
+    def parse(text):
+        value = float(text)
+        if not (isfinite(value) and accept(value)):
+            raise argparse.ArgumentTypeError(f'{expected} attendu, reçu {text}')
+        return value
+    return parse
+
+
+_positive = _number(lambda value: value > 0, 'nombre strictement positif')
+_non_negative = _number(lambda value: value >= 0, 'nombre positif ou nul')
+
+
+def _write(path, text):
+    path = Path(path)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(text, encoding='utf-8')
 
 
 def main(argv=None):
@@ -42,7 +62,7 @@ def main(argv=None):
             command.add_argument('--window', type=int, default=None, help=argparse.SUPPRESS)
             command.add_argument('--volume', help='volume visé : active surface.bounds et le '
                                  'profil exploratoire surface.alignment')
-            command.add_argument('--pixel-size-um', type=float, default=None,
+            command.add_argument('--pixel-size-um', type=_positive, default=None,
                                  help='taille de voxel du volume (portée du profil en µm)')
     batch = commands.add_parser('lot', help='tous les segments du catalogue publiés pour un volume')
     batch.add_argument('volume_id', help='identifiant du volume dans le catalogue officiel')
@@ -59,7 +79,7 @@ def main(argv=None):
     carte.add_argument('segment', help="URI du segment tifxyz, ou son identifiant avec --catalogue")
     carte.add_argument('-o', '--output', required=True, help='dossier de sortie')
     carte.add_argument('--volume', help='URI du volume (sinon retrouvé dans le catalogue)')
-    carte.add_argument('--pixel-size-um', type=float, default=None)
+    carte.add_argument('--pixel-size-um', type=_positive, default=None)
     carte.add_argument('--catalogue', nargs='?', const='', default=None,
                        help="retrouver le segment, son volume et la taille de voxel dans le "
                        "catalogue officiel (ou un metadata.json local)")
@@ -67,13 +87,13 @@ def main(argv=None):
                        help='écrire une copie recalée du segment dans <dossier>/recale')
     carte.add_argument('--tuile', type=int, default=8, help='points par côté de tuile')
     carte.add_argument('--max-bytes', type=int, default=512 * 2**20)
-    carte.add_argument('--derive-max', type=float, default=30.0,
+    carte.add_argument('--derive-max', type=_non_negative, default=30.0,
                        help='dérive signalée au-delà de cette valeur (µm)')
     carte.add_argument('--sans-rendu', action='store_true', help='pas de rendu aplati')
     carte.add_argument('--cible', type=float, default=None,
                        help="décalage visé par le recalage (µm) ; par défaut, le décalage "
                        "habituel du segment (une dérive d'ensemble est alors conservée)")
-    carte.add_argument('--deplacement-max', type=float, default=50.0,
+    carte.add_argument('--deplacement-max', type=_non_negative, default=50.0,
                        help='au-delà (µm), une tuile n\'est pas déplacée mais signalée')
     ink = commands.add_parser('encre', help="comparer deux cartes d'encre déjà calculées")
     ink.add_argument('manifest', help='manifeste TOML du benchmark')
@@ -108,11 +128,11 @@ def main(argv=None):
                                  volume=volume, pixel_size_um=args.pixel_size_um, sampling=sampling)
         document = json.dumps(report, indent=2, ensure_ascii=False, allow_nan=False) + '\n'
         if args.output:
-            Path(args.output).write_text(document, encoding='utf-8')
+            _write(args.output, document)
         else:
             sys.stdout.write(document)
         if args.html:
-            Path(args.html).write_text(render_html(report), encoding='utf-8')
+            _write(args.html, render_html(report))
         for warning in report['parameters']['warnings']:
             print(warning, file=sys.stderr)
         return int(bool(report['summary']['fail'] or report['summary']['error']))

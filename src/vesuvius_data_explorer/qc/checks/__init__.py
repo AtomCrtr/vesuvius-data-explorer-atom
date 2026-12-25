@@ -135,9 +135,14 @@ def background(context, thresholds):
     if not total:
         return CheckResult(key, 'skipped', None, threshold, 'Aucun voxel échantillonné.')
     count = sum(np.count_nonzero(data == threshold['value']) for _, data in samples)
-    return CheckResult(key, 'pass', 100 * count / total, threshold,
-                       f'Information : pourcentage de voxels de fond (valeur {threshold["value"]:g}), '
-                       'exclus des contrôles de saturation, de zones vides et de contraste.')
+    message = (f'Information : pourcentage de voxels de fond (valeur {threshold["value"]:g}), '
+               'exclus des contrôles de saturation, de zones vides et de contraste.')
+    if count < total:
+        return CheckResult(key, 'pass', 100 * count / total, threshold, message)
+    # A missing or truncated upload reads as fill value everywhere: nothing was checked.
+    return CheckResult(key, 'warn', 100.0, threshold,
+                       f'Toutes les ROI échantillonnées sont du fond (valeur {threshold["value"]:g}) : '
+                       'saturation, zones vides et contraste non vérifiés.')
 
 
 @register('samples', 'volume.saturation')
@@ -185,6 +190,9 @@ def low_contrast(context, thresholds):
 def surface_valid(context, thresholds):
     # Informational since T5: the irregular outline of a healthy segment lowers this ratio.
     value = context['metrics']['valid_pct']
+    if value == 0:
+        return CheckResult('surface.valid', 'warn', 0.0, {},
+                           'Aucun point valide : la géométrie de ce segment n\'est pas vérifiable.')
     return CheckResult('surface.valid', 'pass', float(value) if isfinite(value) else None, {},
                        'Pourcentage de points valides (informatif : les bords irréguliers du '
                        'segment le font baisser sans défaut ; voir surface.holes).')
@@ -223,6 +231,9 @@ def surface_bounds(context, thresholds):
         return CheckResult(key, 'skipped', None, threshold,
                            'Forme du volume inconnue : points hors volume non évalués.')
     message = f'{outside:.4g} % des points valides hors du volume'
+    if outside >= 100:
+        return CheckResult(key, 'warn', float(outside), threshold,
+                           'Aucun point valide dans le volume : mauvais volume ou mauvais segment ?')
     overlap = context.get('overlap_ratio')
     if overlap is None:
         return CheckResult(key, 'pass', float(outside), threshold,

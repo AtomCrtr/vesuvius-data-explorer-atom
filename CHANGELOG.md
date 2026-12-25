@@ -1,5 +1,13 @@
 # Journal des versions
 
+## Non publié
+
+- **Contrôle qualité : plus de « tout va bien » quand rien n'a pu être vérifié.** `warn` pour un volume dont
+  toutes les ROI échantillonnées sont du fond, pour une surface sans point valide et pour une surface
+  entièrement hors du volume. Le code de sortie reste 0 (`warn` n'est pas un échec).
+- `vesuvius-qc` refuse une taille de voxel nulle ou négative et des limites de dérive ou de déplacement négatives.
+- Les dossiers manquants de `-o` et `--html` sont créés, au lieu de perdre le contrôle à l'écriture.
+
 ## 0.2.1 (24 décembre 2026)
 
 Publiée sur [GitHub](https://github.com/AtomCrtr/vesuvius-data-explorer-atom/releases/tag/v0.2.1).
