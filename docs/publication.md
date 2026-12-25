@@ -9,7 +9,7 @@ bien du workflow de ce dépôt. **Aucun mot de passe ni jeton n'est stocké** da
    double authentification (obligatoire pour publier).
 2. **Éditeur de confiance en attente.** Sur PyPI : menu du compte → **Publishing** → **Add a new
    pending publisher** → onglet GitHub, puis saisir :
-   - PyPI Project Name : `vesuvius-data-explorer` (nom libre au 18 novembre 2026) ;
+   - PyPI Project Name : `vesuvius-data-explorer` (nom encore libre au 24 décembre 2026) ;
    - Owner : `AtomCrtr` ;
    - Repository name : `vesuvius-data-explorer-atom` ;
    - Workflow name : `publish.yml` ;
@@ -31,6 +31,20 @@ bien du workflow de ce dépôt. **Aucun mot de passe ni jeton n'est stocké** da
    publie sur PyPI (après votre approbation si l'environnement l'exige).
 4. Vérifier sur `https://pypi.org/project/vesuvius-data-explorer/`, puis dans un environnement neuf :
    `pip install "vesuvius-data-explorer[napari]"`.
+
+5. Remplacer l'ancien tag par le nouveau dans les commandes d'installation du README, du guide et
+   de [la page en anglais](en/alignment-map.md), tant que le paquet n'est pas sur PyPI.
+
+## Si l'envoi à PyPI échoue
+
+`invalid-publisher` signifie que PyPI n'a trouvé aucun éditeur de confiance correspondant au
+workflow. La release GitHub reste valable : ne pas la supprimer.
+
+1. Corriger l'éditeur sur [pypi.org](https://pypi.org/manage/account/publishing/) : les cinq valeurs
+   ci-dessus, à la lettre, sur PyPI et non TestPyPI.
+2. Dans **Actions → Publish**, ouvrir l'exécution en échec et choisir **Re-run failed jobs**.
+
+C'est le cas de la `v0.2.1` au 24 décembre 2026.
 
 ## napari hub
 

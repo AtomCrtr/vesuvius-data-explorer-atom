@@ -1,8 +1,9 @@
 # Journal des versions
 
-## 0.2.1 (à publier)
+## 0.2.1 (24 décembre 2026)
 
-Première version destinée à PyPI.
+Publiée sur [GitHub](https://github.com/AtomCrtr/vesuvius-data-explorer-atom/releases/tag/v0.2.1).
+Pas encore sur PyPI : installer depuis le tag, comme dans le [guide](docs/guide.md#1-installer).
 
 - **Recalage des segments** (`vesuvius-qc carte --recaler`). Chaque tuile fiable est désormais
   déplacée en bloc, sans atténuation à l'intérieur de la tuile. Les tuiles isolées reçoivent ainsi

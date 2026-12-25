@@ -19,7 +19,7 @@ python -m venv .venv
 Activez-le avec `source .venv/bin/activate` sous Linux ou macOS, ou `.\.venv\Scripts\Activate.ps1` sous Windows PowerShell. Installez le plugin et lancez napari.
 
 ```sh
-python -m pip install "vesuvius-data-explorer[napari] @ git+https://github.com/AtomCrtr/vesuvius-data-explorer-atom.git"
+python -m pip install "vesuvius-data-explorer[napari] @ git+https://github.com/AtomCrtr/vesuvius-data-explorer-atom.git@v0.2.1"
 napari -w vesuvius-data-explorer
 ```
 
