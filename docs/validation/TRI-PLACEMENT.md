@@ -54,8 +54,8 @@ La barre est passée de justesse. Seuil : 0,158.
 | PHerc1203 | 22 | 21 | **13** | 66 cm² | 0,202 |
 
 - **PHerc1203 passe en tête** : 13 surfaces retenues sur 22, contre 18 sur 95 pour PHerc0800.
-- **Ces 13 surfaces n'ont pas été lues.** Ce sont des surfaces tracées automatiquement, dont certaines partent de points voisins
-  et peuvent se recouvrir.
+- **Ces 13 surfaces ont été lues ensuite, sans ligne de lettres** ([bilan](LETTRES-bilan.md#ajout--les-13-surfaces-de-pherc1203)).
+  Ce sont des surfaces tracées automatiquement, dont certaines partent de points voisins et peuvent se recouvrir.
 - [`surface_watch.py`](surface_watch.py) ouvre maintenant ce sous-dossier. Sa liste de référence est
   [`surfaces_connues.txt`](surfaces_connues.txt) : surfaces et volumes publiés au 25 décembre 2026 pour les 16 rouleaux
   admissibles.
