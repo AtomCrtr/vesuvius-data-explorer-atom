@@ -6,7 +6,7 @@
 **Résultat : aucune ligne de lettres confirmée sur vingt surfaces de plus.** Les 31 surfaces retenues par le tri du
 23 décembre ont maintenant toutes été lues.
 
-**Ajout du 25 décembre 2026 :** ce tri avait manqué PHerc1203 ([correction](TRI-PLACEMENT.md#correction-pherc1203)).
+**Ajout du 25 décembre 2026 :** ce tri avait manqué PHerc1203 ([correction](TRI-PLACEMENT.md#correction--pherc1203)).
 Ses 13 surfaces retenues ont été lues à leur tour : [aucune ligne de lettres](#ajout--les-13-surfaces-de-pherc1203).
 Les 44 surfaces retenues sont donc lues.
 

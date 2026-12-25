@@ -37,7 +37,7 @@ fragment hors des volumes admissibles aux prix. Dans l'ordre :
    Toutes les surfaces retenues par le tri sont lues, sans ligne de lettres confirmée
    ([bilan](validation/LETTRES-bilan.md), 24 décembre 2026). La recherche attend de meilleures surfaces.
    **25 décembre 2026 :** 13 surfaces retenues de PHerc1203, d'abord manquées par le tri
-   ([détail](validation/TRI-PLACEMENT.md#correction-pherc1203)), sont lues à leur tour, sans ligne de lettres
+   ([détail](validation/TRI-PLACEMENT.md#correction--pherc1203)), sont lues à leur tour, sans ligne de lettres
    ([bilan](validation/LETTRES-bilan.md)).
 3. Ne reprendre le modèle A que si l'attestation d'entraînement demandée arrive.
 

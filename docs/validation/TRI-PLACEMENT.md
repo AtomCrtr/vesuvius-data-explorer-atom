@@ -7,7 +7,7 @@
 31 surfaces sur 531 atteignent le niveau des surfaces où des lettres se lisent. Le score reste un indice fragile.**
 
 **Correction du 25 décembre 2026 : ce tri avait manqué PHerc1203**, qui passe en tête. Voir
-[plus bas](#correction-pherc1203).
+[plus bas](#correction--pherc1203).
 
 ## Règle, écrite avant de mesurer les autres rouleaux
 
