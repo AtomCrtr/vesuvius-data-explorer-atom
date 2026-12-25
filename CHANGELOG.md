@@ -1,5 +1,13 @@
 # Journal des versions
 
+## Non publié
+
+- **Contrôle qualité : plus de « tout va bien » quand rien n'a pu être vérifié.** `warn` pour un volume dont
+  toutes les ROI échantillonnées sont du fond, pour une surface sans point valide et pour une surface
+  entièrement hors du volume. Le code de sortie reste 0 (`warn` n'est pas un échec).
+- `vesuvius-qc` refuse une taille de voxel nulle ou négative et des limites de dérive ou de déplacement négatives.
+- Les dossiers manquants de `-o` et `--html` sont créés, au lieu de perdre le contrôle à l'écriture.
+
 ## 0.2.1 (24 décembre 2026)
 
 Publiée sur [GitHub](https://github.com/AtomCrtr/vesuvius-data-explorer-atom/releases/tag/v0.2.1).
@@ -36,6 +44,9 @@ Pas encore sur PyPI : installer depuis le tag, comme dans le [guide](docs/guide.
   [Résultat](docs/validation/LETTRES-PHerc0800.md)
   Vingt surfaces de plus, sur trois rouleaux, sans ligne de lettres confirmée. Toutes les surfaces
   retenues par le tri sont lues. [Bilan](docs/validation/LETTRES-bilan.md)
+- **Correction du tri :** les surfaces de PHerc1203 avaient été manquées ; 13 passent le seuil et restent
+  à lire. [Détail](docs/validation/TRI-PLACEMENT.md#correction-pherc1203)
+  `surface_watch.py` signale les surfaces et volumes nouvellement publiés.
 - **Documentation.** Phases 17 à 28 indexées, feuilles de route à jour.
 
 ## 0.2.0 (21 novembre 2026, tag seulement)

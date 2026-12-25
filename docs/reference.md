@@ -190,8 +190,9 @@ chunk.
 du rouleau. Ces voxels de **fond** sont exclus de `volume.saturation`, `volume.empty` et
 `volume.low_contrast` : sinon le fond serait compté comme saturé (0 est le minimum d'un dtype non
 signé). Une ROI entièrement dans le fond est ignorée et signalée dans le message ; si toutes le sont,
-ces contrôles sont `skipped`. Le contrôle informatif `volume.background` (toujours `pass`) donne la
-part de fond échantillonnée. Sur PHerc0332, l'ancienne « saturation » de 17,59 % était exactement
+ces contrôles sont `skipped`. Le contrôle informatif `volume.background` donne la part de fond
+échantillonnée ; il passe à `warn` quand elle atteint 100 %, car rien d'autre n'a alors été vérifié
+(volume vide ou téléversement incomplet). Sur PHerc0332, l'ancienne « saturation » de 17,59 % était exactement
 la part de fond ([détails](validation/T3-donnees-reelles.md)).
 
 `volume.levels.scale_consistency` est `skipped` quand les échelles sont le repli unitaire faute de
@@ -333,9 +334,9 @@ Indicateurs (`core.tifxyz.tifxyz_metrics`, contrôles `surface.*`) :
 
 | Contrôle | Mesure | Notation |
 |---|---|---|
-| `surface.valid` | points valides | **informatif** : les bords irréguliers d'un segment sain le font baisser |
+| `surface.valid` | points valides | **informatif** : les bords irréguliers d'un segment sain le font baisser ; warn seulement s'il n'en reste aucun |
 | `surface.holes` | points manquants **non reliés au bord** de la grille | warn > 1 %, fail > 5 % |
-| `surface.bounds` | points valides hors du volume | informatif ; warn si l'écart avec la couverture du catalogue dépasse 2 points |
+| `surface.bounds` | points valides hors du volume | warn si aucun point n'est dans le volume, ou si l'écart avec la couverture du catalogue dépasse 2 points ; sinon informatif |
 | `surface.stretch` | pas p95 / pas médian | warn > 2, fail > 4 |
 | `surface.normal_flips` | cellules **voisines** aux normales opposées (replis) | warn > 0,5 %, fail > 2 % |
 | `surface.alignment` | décalage de la feuille la plus proche le long des normales (`--volume`) | warn > 30 µm, **seulement si la mesure est fiable** (proéminence ≥ 1,0) et la taille de voxel connue ; sinon non noté |
