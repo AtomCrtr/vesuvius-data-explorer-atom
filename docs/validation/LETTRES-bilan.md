@@ -6,6 +6,9 @@
 **Résultat : aucune ligne de lettres confirmée sur vingt surfaces de plus.** Les 31 surfaces retenues par le tri ont
 maintenant toutes été lues.
 
+**Ajout du 25 décembre 2026 :** le tri avait manqué les surfaces de PHerc1203. 13 d'entre elles passent le seuil et
+n'ont pas été lues ([correction](TRI-PLACEMENT.md#correction-pherc1203)).
+
 Les cartes et le détail par surface ne sont pas publiés, et rien n'est envoyé au concours.
 
 ## Ce qui a été lu
@@ -45,7 +48,8 @@ Les deux essais échouent. Le candidat est abandonné.
 
 ## Suite
 
-Arrêter la recherche sur ces surfaces jusqu'à ce que de mieux placées soient publiées.
+Arrêter la recherche sur les surfaces lues jusqu'à ce que de mieux placées soient publiées. Celles de PHerc1203 restent
+à lire.
 
 ## Limites
 

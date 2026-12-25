@@ -36,6 +36,9 @@ Pas encore sur PyPI : installer depuis le tag, comme dans le [guide](docs/guide.
   [Résultat](docs/validation/LETTRES-PHerc0800.md)
   Vingt surfaces de plus, sur trois rouleaux, sans ligne de lettres confirmée. Toutes les surfaces
   retenues par le tri sont lues. [Bilan](docs/validation/LETTRES-bilan.md)
+- **Correction du tri :** les surfaces de PHerc1203 avaient été manquées ; 13 passent le seuil et restent
+  à lire. [Détail](docs/validation/TRI-PLACEMENT.md#correction-pherc1203)
+  `surface_watch.py` signale les surfaces et volumes nouvellement publiés.
 - **Documentation.** Phases 17 à 28 indexées, feuilles de route à jour.
 
 ## 0.2.0 (21 novembre 2026, tag seulement)
