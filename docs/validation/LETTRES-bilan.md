@@ -3,11 +3,12 @@
 24 décembre 2026. Suite de [PHerc0813](LETTRES-PHerc0813.md), [du tri par placement](TRI-PLACEMENT.md) et
 [de PHerc0800](LETTRES-PHerc0800.md).
 
-**Résultat : aucune ligne de lettres confirmée sur vingt surfaces de plus.** Les 31 surfaces retenues par le tri ont
-maintenant toutes été lues.
+**Résultat : aucune ligne de lettres confirmée sur vingt surfaces de plus.** Les 31 surfaces retenues par le tri du
+23 décembre ont maintenant toutes été lues.
 
-**Ajout du 25 décembre 2026 :** le tri avait manqué les surfaces de PHerc1203. 13 d'entre elles passent le seuil et
-n'ont pas été lues ([correction](TRI-PLACEMENT.md#correction-pherc1203)).
+**Ajout du 25 décembre 2026 :** ce tri avait manqué PHerc1203 ([correction](TRI-PLACEMENT.md#correction--pherc1203)).
+Ses 13 surfaces retenues ont été lues à leur tour : [aucune ligne de lettres](#ajout--les-13-surfaces-de-pherc1203).
+Les 44 surfaces retenues sont donc lues.
 
 Les cartes et le détail par surface ne sont pas publiés, et rien n'est envoyé au concours.
 
@@ -41,15 +42,26 @@ Les deux essais échouent. Le candidat est abandonné.
 
 ## Ce que cela permet de dire
 
-- **Aucune lettre confirmée** sur les surfaces retenues de PHerc0800, PHerc0813 et PHerc0125.
-- **Cela ne veut pas dire que ces rouleaux sont sans écriture.** Le tri ne retient que 31 surfaces sur 531, son score reste
+- **Aucune lettre confirmée** sur les surfaces retenues de PHerc0800, PHerc0813, PHerc0125 et PHerc1203.
+- **Cela ne veut pas dire que ces rouleaux sont sans écriture.** Les tris ne retiennent que 44 surfaces sur 553, son score reste
   fragile, et une surface mal placée cache l'encre.
 - **Ce document n'établit pas la sensibilité de la méthode** sur ce type de surfaces : un résultat négatif reste faible.
 
+## Ajout : les 13 surfaces de PHerc1203
+
+25 décembre 2026. **Aucune ligne de lettres** selon la même règle, écrite avant les cartes : 26 cartes mélangées, notes
+écrites avant d'ouvrir la clé. Environ 61 cm² rendus.
+
+Ce lot diffère des précédents :
+
+- **Surfaces officielles tracées automatiquement** (`segments/raw/`, volume 20250820131727, 9,362 µm). Certaines peuvent
+  se recouvrir : l'aire ne représente pas forcément autant de papyrus distinct.
+- **Couches rendues par nos soins.** Le sens de lecture est fixé d'après l'axe central du rouleau, comme sur les surfaces
+  calées de PHerc0125. Aucune image publiée de PHerc1203 n'a permis de vérifier ce sens ni la profondeur.
+
 ## Suite
 
-Arrêter la recherche sur les surfaces lues jusqu'à ce que de mieux placées soient publiées. Celles de PHerc1203 restent
-à lire.
+Arrêter la recherche jusqu'à ce que des surfaces mieux placées soient publiées.
 
 ## Limites
 
