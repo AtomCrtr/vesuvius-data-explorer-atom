@@ -16,7 +16,7 @@ after snapping (bottom): the fibres come back on the right](../validation/t10-tr
 ## Install and run
 
 ```bash
-pip install "vesuvius-data-explorer @ git+https://github.com/AtomCrtr/vesuvius-data-explorer-atom.git@v0.2.1"
+pip install "vesuvius-data-explorer @ git+https://github.com/AtomCrtr/vesuvius-data-explorer-atom.git@v0.2.2"
 
 # A catalogued segment: volume and voxel size are looked up in the official catalogue
 vesuvius-qc carte 20250825181928 --catalogue --recaler -o map/

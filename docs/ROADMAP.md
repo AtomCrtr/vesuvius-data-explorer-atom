@@ -55,7 +55,7 @@ fusion après validation.
 | T5.3 | Notation de l'alignement : `warn` au-delà de 30 µm pour les mesures fiables (proéminence ≥ 1,0) | Fusionnée (PR #23) |
 | T7 | [Contrôle qualité en lot des segments d'un volume](tasks/T7-qc-en-lot.md) | Fusionnée (PR #24) |
 | T8 | [Guide d'utilisation](guide.md) et README court | Fusionnée (PR #25) |
-| T9 | [Publication PyPI et napari hub](publication.md) | Fusionnée (PR #26) ; release GitHub `v0.2.1` publiée le 24 décembre 2026 ; envoi à PyPI échoué (éditeur de confiance introuvable), mis de côté par le PO ; `v0.2.2` préparée le 25 décembre 2026, release à publier |
+| T9 | [Publication PyPI et napari hub](publication.md) | Fusionnée (PR #26) ; release GitHub `v0.2.1` publiée le 24 décembre 2026 ; envoi à PyPI échoué (éditeur de confiance introuvable), mis de côté par le PO ; release GitHub `v0.2.2` publiée le 26 décembre 2026, même échec à l'envoi à PyPI |
 | I2 | [État de l'art 2026 : communauté, IA, lois mathématiques, manques](investigations/I2-etat-de-l-art-2026.md) | Terminée |
 | T10 | [Carte d'alignement et recalage des surfaces tifxyz (Progress Prize)](tasks/T10-carte-alignement.md) | Livrée (PR #28, #29, #40), [validée](validation/T10-carte-alignement.md) avec un critère en échec (2b-2). Pas de candidature (décision du PO, 22 décembre 2026) : [dossier conservé](validation/T10-progress-prize-2026-12-en.md) |
 | T11 | [Orientation des piles à 2 µm](tasks/T11-orientation-piles-2um.md) (phase 17) | Fusionnée (PR #41) |

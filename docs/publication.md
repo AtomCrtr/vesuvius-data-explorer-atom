@@ -44,7 +44,8 @@ workflow. La release GitHub reste valable : ne pas la supprimer.
    ci-dessus, à la lettre, sur PyPI et non TestPyPI.
 2. Dans **Actions → Publish**, ouvrir l'exécution en échec et choisir **Re-run failed jobs**.
 
-C'est le cas de la `v0.2.1` au 24 décembre 2026.
+C'est le cas de la `v0.2.1` (24 décembre 2026) et de la `v0.2.2` (26 décembre 2026). Une fois l'éditeur
+corrigé, relancer seulement la plus récente : `v0.2.2`.
 
 ## napari hub
 

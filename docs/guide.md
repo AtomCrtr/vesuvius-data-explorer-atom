@@ -22,7 +22,7 @@ Il faut Python 3.11 ou plus, et une connexion internet pour les données publiqu
 ```bash
 python -m venv .venv
 source .venv/bin/activate          # Windows : .venv\Scripts\activate
-pip install "vesuvius-data-explorer[napari] @ git+https://github.com/AtomCrtr/vesuvius-data-explorer-atom.git@v0.2.1"
+pip install "vesuvius-data-explorer[napari] @ git+https://github.com/AtomCrtr/vesuvius-data-explorer-atom.git@v0.2.2"
 ```
 
 Vérifier l'installation :
