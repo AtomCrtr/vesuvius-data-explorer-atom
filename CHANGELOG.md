@@ -1,7 +1,8 @@
 # Journal des versions
 
-## 0.2.2 (25 décembre 2026)
+## 0.2.2 (26 décembre 2026)
 
+Publiée sur [GitHub](https://github.com/AtomCrtr/vesuvius-data-explorer-atom/releases/tag/v0.2.2).
 **À savoir avant de mettre à jour :** certains contrôles qui répondaient `pass` répondent maintenant `warn`.
 Pas sur PyPI : installer depuis le tag, comme dans le [guide](docs/guide.md#1-installer).
 
