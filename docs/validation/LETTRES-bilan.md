@@ -10,6 +10,10 @@
 Ses 13 surfaces retenues ont été lues à leur tour : [aucune ligne de lettres](#ajout--les-13-surfaces-de-pherc1203).
 Les 44 surfaces retenues sont donc lues.
 
+**Ajout du 1er janvier 2027 :** le [prix First Letters est clos](https://scrollprize.org/2027_first_letters), ses 10 prix ont
+été gagnés. D'après la [page des lauréats](https://scrollprize.org/winners), une équipe a notamment trouvé de l'écriture dans
+PHerc0125, où nos lectures n'avaient rien confirmé. Nos résultats négatifs ne disaient donc rien de l'absence de texte.
+
 Les cartes et le détail par surface ne sont pas publiés, et rien n'est envoyé au concours.
 
 ## Ce qui a été lu

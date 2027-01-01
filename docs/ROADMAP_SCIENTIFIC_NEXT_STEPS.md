@@ -39,6 +39,8 @@ fragment hors des volumes admissibles aux prix. Dans l'ordre :
    **25 décembre 2026 :** 13 surfaces retenues de PHerc1203, d'abord manquées par le tri
    ([détail](validation/TRI-PLACEMENT.md#correction--pherc1203)), sont lues à leur tour, sans ligne de lettres
    ([bilan](validation/LETTRES-bilan.md)).
+   **1er janvier 2027 :** le [prix First Letters est clos](https://scrollprize.org/2027_first_letters), ses 10 prix ont été
+   gagnés. Cette piste s'arrête là.
 3. Ne reprendre le modèle A que si l'attestation d'entraînement demandée arrive.
 
 ## Après la phase 11
